@@ -1,0 +1,64 @@
+0	screen	results/mehmet/01.xml	1080	2400
+1797273778	adb	shell	input	tap	910	1970
+0	screen	results/mehmet/02.xml	1080	2400
+0	screen	results/mehmet/03.xml	1080	2400
+1797273790	adb	shell	input	tap	540	548
+0	screen	results/mehmet/04.xml	1080	2400
+0	screen	results/mehmet/05.xml	1080	2400
+0	type	Ismail Saglam 
+0	screen	results/mehmet/06.xml	1080	2400
+1797273810	adb	shell	input	tap	324	2180
+0	screen	results/mehmet/07.xml	1080	2400
+1797273816	adb	shell	input	tap	778	1574
+0	screen	results/mehmet/08.xml	1080	2400
+1797273821	adb	shell	input	tap	72	1754
+1797273823	tree	<tmp>/results/mehmet/tree-14.xml
+1797273823	adb	shell	input	tap	188	1754
+0	screen	results/mehmet/09.xml	1080	2400
+0	type	Ismail Saglam cok uzun metin Ismail Saglam cok uzun metin Ismail Saglam cok uzun metin Ismail Saglam cok uzun metin Ismail Saglam cok uzun metin Ismail Saglam cok uzun metin Ismail Saglam cok uzun metin Ismail Saglam cok uzun metin
+0	screen	results/mehmet/10.xml	1080	2400
+1797273842	adb	shell	input	keyevent	66	66	66	66	66	66	66	66	66	66	66	66	66	66	66	66	66	66	66	66	66	66	66	66
+1797273842	adb	shell	input	text	SON
+0	screen	results/mehmet/11.xml	1080	2400
+1797273849	keyboard	shown
+1797273849	adb	shell	input	keyevent	KEYCODE_BACK
+0	screen	results/mehmet/12.xml	1080	2400
+1797273852	adb	shell	input	swipe	540	1900	540	600	400
+0	screen	results/mehmet/13.xml	1080	2400
+1797273859	adb	shell	input	keycombination	113	123
+1797273859	adb	shell	input	keyevent	66	66	66	66	66	66	66	66	66	66	66	66	66	66	66	66	66	66	66	66
+1797273860	adb	shell	input	text	EN_ALT
+0	screen	results/mehmet/14.xml	1080	2400
+1797273864	keyboard	shown
+1797273864	adb	shell	input	keyevent	KEYCODE_BACK
+0	screen	results/mehmet/15.xml	1080	2400
+0	screen	results/mehmet/16.xml	1080	2400
+1797273872	adb	shell	input	swipe	540	600	540	1900	400
+0	screen	results/mehmet/17.xml	1080	2400
+1797273881	adb	shell	input	keycombination	113	29
+1797273881	adb	shell	input	keyevent	67
+1797273881	adb	shell	input	text	-5abc
+0	screen	results/mehmet/18.xml	1080	2400
+1797273885	keyboard	shown
+1797273885	adb	shell	input	keyevent	KEYCODE_BACK
+0	screen	results/mehmet/19.xml	1080	2400
+1797273889	keyboard	hidden
+1797273889	adb	shell	input	keyevent	KEYCODE_BACK
+0	screen	results/mehmet/20.xml	1080	2400
+1797273893	adb	shell	input	tap	910	1970
+0	screen	results/mehmet/21.xml	1080	2400
+0	screen	results/mehmet/22.xml	1080	2400
+1797273901	adb	shell	am	force-stop	dev.devdrop.proof.settings
+1797273903	tree	<tmp>/results/mehmet/tree-51.xml
+1797273903	adb	shell	input	tap	910	1970
+0	screen	results/mehmet/23.xml	1080	2400
+0	screen	results/mehmet/24.xml	1080	2400
+1797273911	adb	shell	input	tap	540	548
+1797273911	adb	shell	input	keycombination	113	29
+1797273911	adb	shell	input	keyevent	67
+0	screen	results/mehmet/25.xml	1080	2400
+1797273916	adb	shell	am	force-stop	dev.devdrop.proof.settings
+1797273918	tree	<tmp>/results/mehmet/tree-60.xml
+1797273918	adb	shell	input	tap	910	1970
+0	screen	results/mehmet/26.xml	1080	2400
+0	screen	results/mehmet/27.xml	1080	2400

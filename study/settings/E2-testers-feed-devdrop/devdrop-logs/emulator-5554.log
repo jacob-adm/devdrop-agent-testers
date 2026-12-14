@@ -1,0 +1,365 @@
+--------- beginning of main
+12-14 13:45:55.276  3336  7746 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10144 0}
+12-14 13:45:55.276  3336  7747 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 13:45:55.276  3336  7747 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-14 13:45:55.276  3336  7748 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 13:45:55.279  3336  7748 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-14 13:45:55.291  3377  4518 I incfs-mounts: [incfs] Loaded incremental-fs mount info: 1 instances, 2 mount points
+12-14 13:45:55.291  3377  4518 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10207, packageName = null, attributionTag = null, token = android.os.Binder@503b38d, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 13:45:55.294  3896  3896 W SplitSelectStateCtor: Missing session instanceIds
+12-14 13:45:55.294  3896  3896 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-14 13:45:55.294  3377  3399 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10207, packageName = null, attributionTag = null, token = android.os.Binder@503b38d, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 13:45:55.295  3609  3672 I incfs   : Initial API level of the device: 35
+12-14 13:45:55.292  3609  3609 W ll.splashscreen: type=1400 audit(0.0:32): avc:  denied  { read } for  name="u:object_r:incremental_prop:s0" dev="tmpfs" ino=209 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:incremental_prop:s0 tclass=file permissive=0 app=com.android.systemui
+12-14 13:45:55.296  3896  3896 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=10, baseIntent=Intent { flg=0x10000000 cmp=dev.devdrop.proof.settings/.Main }
+12-14 13:45:55.296  3609  3672 W libc    : Access denied finding property "ro.incremental.enable"
+12-14 13:45:55.296  3609  3672 I incfs   : ro.incremental.enable: on
+12-14 13:45:55.292  3609  3609 W ll.splashscreen: type=1400 audit(0.0:33): avc:  denied  { read } for  name="filesystems" dev="proc" ino=4026532041 scontext=u:r:platform_app:s0:c512,c768 tcontext=u:object_r:proc_filesystems:s0 tclass=file permissive=0 app=com.android.systemui
+12-14 13:45:55.296  3609  3672 I incfs   : IncFs_Features: v2
+12-14 13:45:55.297  3609  3672 I incfs-mounts: [incfs] Loaded incremental-fs mount info: 1 instances, 2 mount points
+12-14 13:45:55.299  3329  3329 D Zygote  : Forked child process 7754
+12-14 13:45:55.300  3609  3673 D SplashScreenView: Build android.window.SplashScreenView{7589f23 V.E...... ......ID 0,0-0,0}
+12-14 13:45:55.300  3609  3673 D SplashScreenView: Icon: view: android.widget.ImageView{94a9c20 V.ED..... ......I. 0,0-0,0 #1020504 android:id/splashscreen_icon_view} drawable: com.android.wm.shell.startingsurface.SplashscreenIconDrawableFactory$ImmobileIconDrawable@11669d9 size: 420
+12-14 13:45:55.300  3609  3673 D SplashScreenView: Branding: view: android.view.View{1a15f9e G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-14 13:45:55.301   417   417 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-14 13:45:55.312  7754  7754 I .proof.settings: Using CollectorTypeCMC GC.
+12-14 13:45:55.314  7754  7754 E .proof.settings: Not starting debugger since process cannot load the jdwp agent.
+12-14 13:45:55.315  7754  7754 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-14 13:45:55.329  7754  7754 D nativeloader: Load libstats_jni.so using APEX ns com_android_os_statsd for caller /apex/com.android.os.statsd/javalib/framework-statsd.jar: ok
+12-14 13:45:55.329  7754  7754 D CompatChangeReporter: Compat change id reported: 242716250; UID 10207; state: ENABLED
+12-14 13:45:55.332  7754  7754 W ziparchive: Unable to open '/data/app/~~-cXLphOkJrrzDLjNThJtOQ==/dev.devdrop.proof.settings-_FSUkJ7gpNrMxumbM-wVlw==/base.dm': No such file or directory
+12-14 13:45:55.332  7754  7754 W ziparchive: Unable to open '/data/app/~~-cXLphOkJrrzDLjNThJtOQ==/dev.devdrop.proof.settings-_FSUkJ7gpNrMxumbM-wVlw==/base.dm': No such file or directory
+12-14 13:45:55.332  7754  7754 D nativeloader: Configuring clns-7 for other apk /data/app/~~-cXLphOkJrrzDLjNThJtOQ==/dev.devdrop.proof.settings-_FSUkJ7gpNrMxumbM-wVlw==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~-cXLphOkJrrzDLjNThJtOQ==/dev.devdrop.proof.settings-_FSUkJ7gpNrMxumbM-wVlw==/lib/arm64, permitted_path=/data:/mnt/expand:/data/user/0/dev.devdrop.proof.settings
+12-14 13:45:55.333  7754  7754 V GraphicsEnvironment: Currently set values for:
+12-14 13:45:55.333  7754  7754 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-14 13:45:55.333  7754  7754 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-14 13:45:55.333  7754  7754 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-14 13:45:55.333  7754  7754 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-14 13:45:55.349  3896  3896 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-14 13:45:55.352  3896  3896 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-14 13:45:55.362  7754  7754 W HWUI    : Unknown dataspace 0
+12-14 13:45:55.373  7754  7768 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-14 13:45:55.374  7754  7768 I EGL_emulation: Opening libGLESv2_emulation.so
+12-14 13:45:55.375  7754  7768 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-14 13:45:55.376  7754  7768 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-14 13:45:55.380   160   160 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-14 13:45:55.380  7754  7768 I Gralloc4: mapper 4.x is not supported
+12-14 13:45:55.402  3377  3396 W ziparchive: Unable to open '/data/app/~~-cXLphOkJrrzDLjNThJtOQ==/dev.devdrop.proof.settings-_FSUkJ7gpNrMxumbM-wVlw==/base.dm': No such file or directory
+12-14 13:45:55.404  3377  3396 I ActivityTaskManager: Displayed dev.devdrop.proof.settings/.Main for user 0: +111ms
+12-14 13:45:55.406  3896  3896 W FrameTracker: Missed App frame:UNKNOWN: 88, 14963, 34683839, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-14 13:45:55.406  3896  3896 W FrameTracker: Missed SF frame:UNKNOWN: 88, 14963, 34683839, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-14 13:45:55.406  3896  3896 W FrameTracker: Missed App frame:UNKNOWN: 88, 14978, 50446631, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-14 13:45:55.406  3896  3896 W FrameTracker: Missed SF frame:UNKNOWN: 88, 14978, 50446631, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-14 13:45:55.410  3896  3896 D BaseDepthController: setSurface:
+12-14 13:45:55.410  3896  3896 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-14 13:45:55.410  3896  3896 D BaseDepthController: 	mSurface: null
+12-14 13:45:55.410  3896  3896 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-14 13:45:55.411  3896  3896 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-14 13:45:55.411  3896  3896 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:4)
+12-14 13:45:55.411  3896  3896 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:1)
+12-14 13:45:55.411  3896  3896 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:34)
+12-14 13:45:55.411  3896  3896 D StatsLog: LAUNCHER_ONSTOP
+12-14 13:45:55.412  3896  4196 D OneSearchSuggestProvider: Shut down the binder channel
+12-14 13:45:55.412  3896  3896 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-14 13:45:55.425  3377  3477 I ImeTracker: dev.devdrop.proof.settings:72ce7ebb: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-14 13:45:55.425  3377  3477 I ImeTracker: dev.devdrop.proof.settings:72ce7ebb: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-14 13:45:55.426  3609  3672 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@7aca95
+12-14 13:45:55.426  3377  3769 W InputManager-JNI: Input channel object '9eeeeeb Splash Screen dev.devdrop.proof.settings (client)' was disposed without first being removed with the input manager!
+12-14 13:45:55.427  4070  4070 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-14 13:45:55.428  4070  4070 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-14 13:45:55.428  4070  4070 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=dev.devdrop.proof.settings, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-14 13:45:55.428  4070  4070 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-14 13:45:55.428  4070  4070 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-14 13:45:55.467  3336  7652 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:55.468  3336  7651 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:55.471  3336  7671 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:55.473  3336  7672 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:55.475  3336  7673 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:55.475  3336  7674 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:55.530  4085  4085 W MediaProvider: WorkProfileOwnerApps cache is empty
+12-14 13:45:55.530  4096  4096 I GsaVoiceInteractionSrv: (REDACTED) O received %s
+12-14 13:45:55.531  4085  4085 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@4724e1d[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 13:45:55.531  4085  4085 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@4724e1d[Locked by thread main]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 13:45:55.531  4085  4085 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@4724e1d[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 13:45:55.531  3609  3609 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-14 13:45:55.531  4096  4096 I GsaVoiceInteractionSrv: (REDACTED) O received %s
+12-14 13:45:55.531  3609  3609 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-14 13:45:55.531  4096  4096 I GsaVoiceInteractionSrv: (REDACTED) O received %s
+12-14 13:45:55.531  3609  3609 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-14 13:45:55.545  4125  4429 W SearchServiceCore: Abort, client detached.
+12-14 13:45:55.545  4125  4429 W SearchServiceCore: Abort, client detached.
+12-14 13:45:55.545  4125  4429 W SearchServiceCore: Abort, client detached.
+12-14 13:45:55.548  4188  7796 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.PACKAGE_ADDED
+12-14 13:45:55.548  4188  7796 I Auth    : [SupervisedAccountIntentOperation] This operation is disabled
+12-14 13:45:55.548  4188  7782 V Backup  : [PhotosPackagedAddedIO] Flag is disabled.
+12-14 13:45:55.550  4091  4650 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:45:55.552  4091  4650 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:45:55.553  4091  4650 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:45:55.553  4091  4650 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:45:55.553  3835  7784 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_REMOVED [CONTEXT service_id=17 ]
+12-14 13:45:55.553  4091  4650 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:45:55.554  4091  4650 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:45:55.554  4091  4650 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:45:55.557  3835  7784 I FontLog : Package dev.devdrop.proof.settings has no metadata [CONTEXT service_id=132 ]
+12-14 13:45:55.558  4188  4188 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 13:45:55.558  4188  4188 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+12-14 13:45:55.563  4091  4650 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:45:55.564  4091  4650 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:45:55.570  4091  4111 W ogle.android.as: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/SafetyHubPrebuilt/SafetyHubPrebuilt.apk' with 1 weak references
+12-14 13:45:55.570  4091  4111 W ogle.android.as: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/SettingsGoogle/SettingsGoogle.apk' with 1 weak references
+12-14 13:45:55.571  4091  4111 W ogle.android.as: ApkAssets: Deleting an ApkAssets object '/product/overlay/SettingsGoogle__sdk_gphone64_arm64__auto_generated_rro_product.apk' with 1 weak references
+12-14 13:45:55.575  3336  7667 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:55.579  3336  7668 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:55.579  3336  7676 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:55.583  3336  7677 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:55.591  4188  7789 W SQLiteLog: (28) double-quoted string literal: "dev.devdrop.proof.settings"
+12-14 13:45:55.663  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/YouTube/YouTube.apk' with 1 weak references
+12-14 13:45:55.663  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/DisplayCutoutEmulationCorner/DisplayCutoutEmulationCornerOverlay.apk' with 1 weak references
+12-14 13:45:55.663  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.extservices/priv-app/GoogleExtServices@350820300/GoogleExtServices.apk' with 1 weak references
+12-14 13:45:55.663  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/DisplayCutoutEmulationDouble/DisplayCutoutEmulationDoubleOverlay.apk' with 1 weak references
+12-14 13:45:55.663  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/TelephonyProvider/TelephonyProvider.apk' with 1 weak references
+12-14 13:45:55.663  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/TelephonyProvider__sdk_gphone64_arm64__auto_generated_rro_product.apk' with 1 weak references
+12-14 13:45:55.663  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk' with 1 weak references
+12-14 13:45:55.663  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/Velvet/Velvet.apk' with 1 weak references
+12-14 13:45:55.663  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/CalendarProvider/CalendarProvider.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/GoogleOneTimeInitializer/GoogleOneTimeInitializer.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/GoogleExtShared/GoogleExtShared.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/HTMLViewer/HTMLViewer.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/CompanionDeviceManager/CompanionDeviceManager.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DownloadProvider/DownloadProvider.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/PrebuiltBugle/PrebuiltBugle.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/SoundPickerPrebuilt/SoundPickerPrebuilt.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.mediaprovider/priv-app/MediaProviderGoogle@350820300/MediaProviderGoogle.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/SafetyHubPrebuilt/SafetyHubPrebuilt.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DownloadProviderUi/DownloadProviderUi.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.wifi/app/OsuLoginGoogle@350820300/OsuLoginGoogle.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/PacProcessor/PacProcessor.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/SimAppDialog/SimAppDialog.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/SimAppDialog__sdk_gphone64_arm64__auto_generated_rro_product.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.adservices/priv-app/AdServicesApkGoogle@350820260/AdServicesApkGoogle.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/DisplayCutoutEmulationHole/DisplayCutoutEmulationHoleOverlay.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/DisplayCutoutEmulationTall/DisplayCutoutEmulationTallOverlay.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/CertInstaller/CertInstaller.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/talkback/talkback.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/EmulatorTalkBackOverlay/EmulatorTalkBackOverlay.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/NavigationBarMode3Button/NavigationBarMode3ButtonOverlay.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Camera2/Camera2.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/EasterEgg/EasterEgg.apk' with 1 weak references
+12-14 13:45:55.664  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/MtpService/MtpService.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@AE3A.240806.043/NfcNciApexGoogle.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/Stk/Stk.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PrebuiltDeskClockGoogle/PrebuiltDeskClockGoogle.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/NavigationBarMode2Button/NavigationBarMode2ButtonOverlay.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/DevicePersonalizationPrebuiltPixel2021-aiai_20240329.00_RC16/DevicePersonalizationPrebuiltPixel2021-aiai_20240329.00_RC16.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PrebuiltGmail/PrebuiltGmail.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.permission/priv-app/GooglePermissionController@350820360/GooglePermissionController.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/GooglePermissionControllerOverlay.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.btservices/app/BluetoothGoogle@342010060/BluetoothGoogle.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/SettingsProvider/SettingsProvider.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/LargeScreenSettingsProviderOverlay.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/SettingsProvider__sdk_gphone64_arm64__auto_generated_rro_product.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/PrintSpooler/PrintSpooler.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/BasicDreams/BasicDreams.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/DeviceIntelligenceNetworkPrebuilt-astrea_20240329.00_RC02/DeviceIntelligenceNetworkPrebuilt-astrea_20240329.00_RC02.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/InputDevices/InputDevices.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.devicelock/priv-app/DeviceLockControllerGoogle@AE3A.240806.043/DeviceLockControllerGoogle.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/GoogleDialer/GoogleDialer.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/BuiltInPrintService/BuiltInPrintService.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/BuiltInPrintService__sdk_gphone64_arm64__auto_generated_rro_product.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/CaptivePortalLoginGoogle/CaptivePortalLoginGoogle.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/MusicFX/MusicFX.apk' with 1 weak references
+12-14 13:45:55.665  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Drive/Drive.apk' with 1 weak references
+12-14 13:45:55.666  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Maps/Maps.apk' with 1 weak references
+12-14 13:45:55.666  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/ModuleMetadataGoogle/ModuleMetadataGoogle.apk' with 1 weak references
+12-14 13:45:55.666  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/DisplayCutoutEmulationEmu01/DisplayCutoutEmulationEmu01Overlay.apk' with 1 weak references
+12-14 13:45:55.666  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/AvatarPickerGoogle/AvatarPickerGoogle.apk' with 1 weak references
+12-14 13:45:55.666  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/MarkupGoogle_v2/MarkupGoogle_v2.apk' with 1 weak references
+12-14 13:45:55.666  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/NetworkStackGoogle/NetworkStackGoogle.apk' with 1 weak references
+12-14 13:45:55.666  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.rkpd/priv-app/rkpdapp.google@350820300/rkpdapp.google.apk' with 1 weak references
+12-14 13:45:55.666  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/GoogleContacts/GoogleContacts.apk' with 1 weak references
+12-14 13:45:55.666  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/Telecom/Telecom.apk' with 1 weak references
+12-14 13:45:55.666  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/Telecom__sdk_gphone64_arm64__auto_generated_rro_product.apk' with 1 weak references
+12-14 13:45:55.666  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/KeyChain/KeyChain.apk' with 1 weak references
+12-14 13:45:55.666  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~8kp31clzKZRdcmMXHYvFkA==/com.android.chrome-kkPa2EnRRUQPMrI1aQxc_Q==/Chrome.apk' with 1 weak references
+12-14 13:45:55.666  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~R7VpsvZzw-6Xcvz4WvM4cg==/com.google.android.trichromelibrary_636771932-Dsy5WMzjOyYN77N_5w-4OA==/TrichromeLibrary.apk' with 1 weak references
+12-14 13:45:55.666  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/GooglePackageInstaller/GooglePackageInstaller.apk' with 1 weak references
+12-14 13:45:55.666  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PixelThemesStub/PixelThemesStub.apk' with 1 weak references
+12-14 13:45:55.666  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk' with 1 weak references
+12-14 13:45:55.666  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/TagGoogle/TagGoogle.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/GoogleTTS/GoogleTTS.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/CallLogBackup/CallLogBackup.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/PartnerSetupPrebuilt/PartnerSetupPrebuilt.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/CameraExtensionsProxy/CameraExtensionsProxy.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/NexusWallpapersStubPrebuilt2018/NexusWallpapersStubPrebuilt2018.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/NexusLauncherRelease/NexusLauncherRelease.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/CarrierDefaultApp/CarrierDefaultApp.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/CredentialManager/CredentialManager.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/FontNotoSerifSource/FontNotoSerifSourceOverlay.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DeviceAsWebcam/DeviceAsWebcam.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/ProxyHandler/ProxyHandler.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.permission/priv-app/GoogleSafetyCenterResources@350820360/GoogleSafetyCenterResources.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/DisplayCutoutEmulationWaterfall/DisplayCutoutEmulationWaterfallOverlay.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/IntentResolver/IntentResolver.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/TransparentNavigationBar/TransparentNavigationBarOverlay.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/E2eeContactKeysProvider/E2eeContactKeysProvider.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.tethering/priv-app/ServiceConnectivityResourcesGoogle@350820300/ServiceConnectivityResourcesGoogle.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/goldfish_overlay_connectivity_google.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/GoogleFeedback/GoogleFeedback.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/GooglePrintRecommendationService/GooglePrintRecommendationService.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Photos/Photos.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk' with 1 weak references
+12-14 13:45:55.667  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/ManagedProvisioning/ManagedProvisioning.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/SoundPicker/SoundPicker.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PrebuiltGoogleTelemetryTvp/PrebuiltGoogleTelemetryTvp.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/MultiDisplayProvider/MultiDisplayProvider.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DeviceDiagnostics/DeviceDiagnostics.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/DeviceDiagnostics__sdk_gphone64_arm64__auto_generated_rro_product.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/NotesRoleEnabled/NotesRoleEnabledOverlay.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/LiveWallpapersPicker/LiveWallpapersPicker.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PrebuiltGoogleAdservicesTvp/PrebuiltGoogleAdservicesTvp.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.healthfitness/priv-app/HealthConnectControllerGoogle@350820300/HealthConnectControllerGoogle.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/KidsSupervisionStub/KidsSupervisionStub.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/StorageManager/StorageManager.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/StorageManager__sdk_gphone64_arm64__auto_generated_rro_product.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/BookmarkProvider/BookmarkProvider.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/SettingsGoogle/SettingsGoogle.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/SettingsGoogle__sdk_gphone64_arm64__auto_generated_rro_product.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/SettingsIntelligenceGooglePrebuilt/SettingsIntelligenceGooglePrebuilt.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.uwb/priv-app/ServiceUwbResourcesGoogle@350820300/ServiceUwbResourcesGoogle.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.wifi/priv-app/ServiceWifiResourcesGoogle@350820300/ServiceWifiResourcesGoogle.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/ThemePicker/ThemePicker.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/WallpaperPickerGoogleRelease/WallpaperPickerGoogleRelease.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/OdadPrebuilt/OdadPrebuilt.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/TeleService/TeleService.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/TeleService__sdk_gphone64_arm64__auto_generated_rro_vendor.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/TeleService__sdk_gphone64_arm64__auto_generated_rro_product.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/Shell/Shell.apk' with 1 weak references
+12-14 13:45:55.668  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/BlockedNumberProvider/BlockedNumberProvider.apk' with 1 weak references
+12-14 13:45:55.669  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/UserDictionaryProvider/UserDictionaryProvider.apk' with 1 weak references
+12-14 13:45:55.669  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/app/EmergencyInfoGoogleNoUi/EmergencyInfoGoogleNoUi.apk' with 1 weak references
+12-14 13:45:55.669  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk' with 1 weak references
+12-14 13:45:55.669  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/FusedLocation/FusedLocation.apk' with 1 weak references
+12-14 13:45:55.669  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/SystemUIGoogle/SystemUIGoogle.apk' with 1 weak references
+12-14 13:45:55.669  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/SystemUIGoogle__sdk_gphone64_arm64__auto_generated_rro_vendor.apk' with 1 weak references
+12-14 13:45:55.669  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/SystemUIGoogle__sdk_gphone64_arm64__auto_generated_rro_product.apk' with 1 weak references
+12-14 13:45:55.669  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/YouTubeMusicPrebuilt/YouTubeMusicPrebuilt.apk' with 1 weak references
+12-14 13:45:55.669  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/BluetoothMidiService/BluetoothMidiService.apk' with 1 weak references
+12-14 13:45:55.669  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/Traceur/Traceur.apk' with 1 weak references
+12-14 13:45:55.669  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.cellbroadcast/priv-app/GoogleCellBroadcastApp@350820300/GoogleCellBroadcastApp.apk' with 1 weak references
+12-14 13:45:55.669  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/ContactsProvider/ContactsProvider.apk' with 1 weak references
+12-14 13:45:55.669  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/ContactsProvider__sdk_gphone64_arm64__auto_generated_rro_product.apk' with 1 weak references
+12-14 13:45:55.669  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk' with 1 weak references
+12-14 13:45:55.669  4054  4063 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/GoogleRestorePrebuilt-v526684/GoogleRestorePrebuilt-v526684.apk' with 1 weak references
+12-14 13:45:55.750  3835  4636 I NearbyDiscovery: FastPair: isDestroyable: Scanner is alive. [CONTEXT service_id=265 ]
+12-14 13:45:55.750  3835  4636 I NearbyDiscovery: DiscoveryService: Skip stopSelf(), fast pair controller is not destroyable. [CONTEXT service_id=265 ]
+12-14 13:45:55.853  3336  7643 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:55.854  3336  7643 I resolv  : doQuery: rcode=255, ancount=0, return value=-110
+12-14 13:45:55.856  3336  7686 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-14 13:45:55.856  3336  7665 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-14 13:45:55.856  3336  7680 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-14 13:45:55.966  3336  7645 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:55.966  3336  7646 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:55.966  3336  7646 I resolv  : doQuery: rcode=255, ancount=0, return value=-110
+12-14 13:45:55.967  3336  7645 I resolv  : doQuery: rcode=255, ancount=0, return value=-110
+12-14 13:45:55.984  3377  3424 I incfs-dataloaderconnector: Reported status back to IncrementalService. DataLoaderId=1, status=0
+12-14 13:45:55.984  3336  7654 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:55.984  3336  7655 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:55.984  3336  7655 I resolv  : doQuery: rcode=255, ancount=0, return value=-110
+12-14 13:45:55.985  3336  7685 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-14 13:45:55.985  3336  7654 I resolv  : doQuery: rcode=255, ancount=0, return value=-110
+12-14 13:45:55.988  3336  7807 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10144 0}
+12-14 13:45:55.988  3336  7808 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 13:45:55.988  3336  7808 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-14 13:45:55.989  3336  7809 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 13:45:55.991  3336  7809 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-14 13:45:56.013  3377  4518 W BestClock: java.time.DateTimeException: Missing network time fix
+12-14 13:45:56.014  3377  4518 W BestClock: java.time.DateTimeException: Missing network time fix
+12-14 13:45:56.015  3377  4518 W BestClock: java.time.DateTimeException: Missing network time fix
+12-14 13:45:56.028  3336  7660 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:56.029  3336  7660 I resolv  : doQuery: rcode=255, ancount=0, return value=-110
+12-14 13:45:56.029  3336  7682 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-14 13:45:56.030  3336  7661 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:56.030  3336  7661 I resolv  : doQuery: rcode=255, ancount=0, return value=-110
+12-14 13:45:56.033  3336  7683 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-14 13:45:56.033  3336  7810 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10144 0}
+12-14 13:45:56.034  3336  7811 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 13:45:56.034  3336  7811 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-14 13:45:56.034  3336  7812 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 13:45:56.037  3336  7812 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-14 13:45:56.579  3336  7813 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10144 0}
+12-14 13:45:56.580  3336  7815 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 13:45:56.580  3336  7814 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 13:45:56.580  3336  7814 I resolv  : resolv_cache_lookup: Waiting for previous request
+12-14 13:45:56.580  4188  7800 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-14 13:45:56.580  3336  7815 I resolv  : resolv_cache_lookup: Waiting for previous request
+12-14 13:45:56.586  4188  7800 I Icing   : Indexing done com.google.android.gms-apps
+12-14 13:45:56.587  4188  7800 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-14 13:45:56.590  4188  7800 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-14 13:45:56.951  3336  7664 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:56.984  3336  7679 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:45:57.016  3377  3892 W BestClock: java.time.DateTimeException: Missing network time fix
+12-14 13:45:57.016  3377  3892 W BestClock: java.time.DateTimeException: Missing network time fix
+12-14 13:45:57.017  3377  3892 W BestClock: java.time.DateTimeException: Missing network time fix
+12-14 13:45:57.052  4125  4352 W A       : CompleteServer request has failed and can't show offline suggestions.
+12-14 13:45:57.052  4125  4352 W A       : kotlinx.coroutines.dt: Timed out waiting for 2000 ms
+12-14 13:45:57.052  4125  4352 W A       : 	at kotlinx.coroutines.du.run(PG:42)
+12-14 13:45:57.052  4125  4352 W A       : 	at com.google.apps.tiktok.f.y.run(PG:3)
+12-14 13:45:57.052  4125  4352 W A       : 	at com.google.apps.tiktok.tracing.fk.run(PG:24)
+12-14 13:45:57.052  4125  4352 W A       : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-14 13:45:57.052  4125  4352 W A       : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-14 13:45:57.052  4125  4352 W A       : 	at com.google.common.n.c.c.run(PG:50)
+12-14 13:45:57.052  4125  4352 W A       : 	at com.google.android.libraries.k.e.run(PG:8)
+12-14 13:45:57.052  4125  4352 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-14 13:45:57.052  4125  4352 W A       : 	at com.google.android.libraries.k.d.b.run(PG:74)
+12-14 13:45:57.053  3896  7716 E OneSearchSuggestProvider: Unable to get suggestions from AGA
+12-14 13:45:57.053  3896  7716 E OneSearchSuggestProvider: io.grpc.StatusRuntimeException: CANCELLED
+12-14 13:45:57.053  3896  7716 E OneSearchSuggestProvider: 	at k3.e.a(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:77)
+12-14 13:45:57.053  3896  7716 E OneSearchSuggestProvider: 	at i3.l.b(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:43)
+12-14 13:45:57.053  3896  7716 E OneSearchSuggestProvider: 	at i3.l.a(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:27)
+12-14 13:45:57.053  3896  7716 E OneSearchSuggestProvider: 	at i3.z.run(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:7)
+12-14 13:45:57.053  3896  7716 E OneSearchSuggestProvider: 	at i3.m2.run(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:19)
+12-14 13:45:57.053  3896  7716 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 13:45:57.053  3896  7716 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 13:45:57.053  3896  7716 E OneSearchSuggestProvider: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 13:45:57.054  3896  5681 I IPCThreadState: oneway function results for code 2 on binder at 0xb400006f0876fc80 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-14 13:45:57.060  3896  3896 D SearchTargetUtil: query= size=0
+12-14 13:45:57.076  3336  3366 I netd    : tetherGetStats() -> {[]} <0.34ms>
+12-14 13:45:58.020  3377  4518 W BestClock: java.time.DateTimeException: Missing network time fix
+12-14 13:45:58.021  3377  4518 W BestClock: java.time.DateTimeException: Missing network time fix
+12-14 13:45:58.022  3377  4518 W BestClock: java.time.DateTimeException: Missing network time fix
+12-14 13:45:59.025  3377  4518 W BestClock: java.time.DateTimeException: Missing network time fix
+12-14 13:45:59.025  3377  4518 W BestClock: java.time.DateTimeException: Missing network time fix
+12-14 13:45:59.026  3377  4518 W BestClock: java.time.DateTimeException: Missing network time fix
+12-14 13:45:59.238  3336  7818 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10144 0}
+12-14 13:45:59.238  3336  7819 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 13:45:59.239  3336  7819 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-14 13:45:59.239  3336  7820 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 13:45:59.241  3336  7820 I resolv  : res_stats_usable_server: too many resolution errors, ignoring server
+12-14 13:46:00.006  4091  4332 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:00.007  4091  4332 I AiAiEcho: EchoTargets: 
+12-14 13:46:00.007  4091  4332 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:00.007  4091  4332 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:00.007  4091  4332 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:00.007  4091  4332 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:00.007  4091  4332 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:00.007  4091  4332 I AiAiEcho: EchoTargets: 
+12-14 13:46:00.007  4091  4332 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:00.007  4091  4332 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:00.007  4091  4332 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:00.007  4091  4332 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:00.008  4091  4332 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 13:46:00.008  4091  4332 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:00.009  3896  3896 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:00.009  3896  3896 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:00.009  3896  3896 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:00.009  3896  3896 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:00.009  3896  3896 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:00.023  3609  3609 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 13:46:00.028  3609  3714 D EGL_emulation: app_time_stats: avg=5854.76ms min=5854.76ms max=5854.76ms count=1
+12-14 13:46:00.029  3377  3892 W BestClock: java.time.DateTimeException: Missing network time fix
+12-14 13:46:00.030  3377  3892 W BestClock: java.time.DateTimeException: Missing network time fix
+12-14 13:46:00.031  3377  3892 W BestClock: java.time.DateTimeException: Missing network time fix
+12-14 13:46:00.284  3336  7748 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:46:00.284  3336  7747 I resolv  : res_nsend: used send_dg 0 terrno: 110

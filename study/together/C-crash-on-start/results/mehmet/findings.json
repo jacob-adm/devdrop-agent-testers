@@ -1,0 +1,14 @@
+{
+  "score": 0,
+  "reproduced": "yes",
+  "evidence": ["03", "04"],
+  "note": "Opened the app from the launcher twice; it crashed both times in Main.onCreate (\"crash at launch\"), and the second time Android showed the \"keeps stopping\" dialog.",
+  "issues": [
+    {
+      "title": "App crashes at launch: RuntimeException \"crash at launch\" in Main.onCreate",
+      "severity": "blocker",
+      "screen": "Launch",
+      "screens": ["02", "03", "04"]
+    }
+  ]
+}

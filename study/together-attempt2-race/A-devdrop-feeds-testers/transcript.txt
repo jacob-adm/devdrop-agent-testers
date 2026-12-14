@@ -1,0 +1,31 @@
+$ devdrop install apks/update-old.apk --to android --clean --launch
+ok       emulator-5554 devdrop_api35  launch  (1.2s)
+1 ok, 0 skipped, 0 failed
+[exit 0]
+
+$ devdrop install apks/update-new.apk --to android --launch --logs together/A-devdrop-feeds-testers/devdrop-logs --json > together/A-devdrop-feeds-testers/devdrop.json
+[exit 0]
+
+$ python3 -I feed.py together/A-devdrop-feeds-testers/devdrop.json together/bug_report.md
+devdrop reported no failure: nothing to reproduce
+[exit 1]
+
+# devdrop puts the old version back, opened once, so the tester's install goes over it
+$ devdrop install apks/update-old.apk --to android --clean --launch
+ok       emulator-5554 devdrop_api35  launch  (1.8s)
+1 ok, 0 skipped, 0 failed
+[exit 0]
+
+$ adb shell pm list packages -3 | tr -d '\r' | grep -c .   # apps on the emulator
+1
+package:dev.devdrop.proof.update
+
+$ PERSONA=mehmet ... BRIEF=briefs/reproduce.md bash scripts/android/run_agent.sh   # mobile-agent-testers, with bug_report.md from devdrop
+Performing Streamed Install
+Success
+Night mode: yes
+mehmet: finished (18 turns, $0.16)
+trace: 4 steps, 0 typed texts kept apart, 0 commands left out, the app opened again 3 times after the agent left it
+trace: 0 taps: 0 by name, 0 by id, 0 by position, 0 at a place inside the element
+Agent finished (exit 0),       14 files
+[exit 0]

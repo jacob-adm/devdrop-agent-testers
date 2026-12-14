@@ -1,0 +1,935 @@
+--------- beginning of main
+12-14 13:46:46.905  1204  1204 D StatsLog: LAUNCHER_ALLAPPS_COUNT
+12-14 13:46:46.914  1478  1708 I AiAiEcho: EchoSearch: WidgetFetcherImpl is initialized with [33] widgets [reason=package added for userId: 0]
+12-14 13:46:46.924   571   586 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk' with 1 weak references
+12-14 13:46:46.925   571   586 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/talkback/talkback.apk' with 1 weak references
+12-14 13:46:46.925   571   586 W system_server: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/EmulatorTalkBackOverlay/EmulatorTalkBackOverlay.apk' with 1 weak references
+12-14 13:46:46.925   571   586 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk' with 1 weak references
+12-14 13:46:46.925   571   586 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/InputDevices/InputDevices.apk' with 1 weak references
+12-14 13:46:46.925   571   586 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/GoogleTTS/GoogleTTS.apk' with 1 weak references
+12-14 13:46:46.936   951   951 D TileServices: Couldn't find tile for ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.focusmode.quicksettings.FocusModeTileService}(0)
+12-14 13:46:46.982   571  1721 I incfs-mounts: [incfs] Loaded incremental-fs mount info: 1 instances, 2 mount points
+12-14 13:46:46.982   571  1721 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10208, packageName = null, attributionTag = null, token = android.os.Binder@339f270, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 13:46:46.985   951  1052 I incfs-mounts: [incfs] Loaded incremental-fs mount info: 1 instances, 2 mount points
+12-14 13:46:46.985   571   595 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10208, packageName = null, attributionTag = null, token = android.os.Binder@339f270, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 13:46:46.986  1204  1204 W SplitSelectStateCtor: Missing session instanceIds
+12-14 13:46:46.986  1204  1204 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-14 13:46:46.989   951  1053 D SplashScreenView: Build android.window.SplashScreenView{5a5a1a2 V.E...... ......ID 0,0-0,0}
+12-14 13:46:46.989   951  1053 D SplashScreenView: Icon: view: android.widget.ImageView{4115e33 V.ED..... ......I. 0,0-0,0 #1020504 android:id/splashscreen_icon_view} drawable: com.android.wm.shell.startingsurface.SplashscreenIconDrawableFactory$ImmobileIconDrawable@48ad5f0 size: 420
+12-14 13:46:46.989   951  1053 D SplashScreenView: Branding: view: android.view.View{3ec6769 G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-14 13:46:46.995  1204  1204 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=10, baseIntent=Intent { flg=0x10000000 cmp=dev.devdrop.proof.update/.Main }
+12-14 13:46:46.998   374   374 D Zygote  : Forked child process 3617
+12-14 13:46:47.002   436   436 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-14 13:46:47.009  3617  3617 I op.proof.update: Using CollectorTypeCMC GC.
+12-14 13:46:47.011  3617  3617 E op.proof.update: Not starting debugger since process cannot load the jdwp agent.
+12-14 13:46:47.011  3617  3617 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-14 13:46:47.025  3617  3617 W ziparchive: Unable to open '/data/app/~~tr2CZA0VjE7r51sQAKA4nA==/dev.devdrop.proof.update--S3UZ-TQ4ZP0ToJc98VY2A==/base.dm': No such file or directory
+12-14 13:46:47.025  3617  3617 W ziparchive: Unable to open '/data/app/~~tr2CZA0VjE7r51sQAKA4nA==/dev.devdrop.proof.update--S3UZ-TQ4ZP0ToJc98VY2A==/base.dm': No such file or directory
+12-14 13:46:47.025  3617  3617 D nativeloader: Configuring clns-7 for other apk /data/app/~~tr2CZA0VjE7r51sQAKA4nA==/dev.devdrop.proof.update--S3UZ-TQ4ZP0ToJc98VY2A==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~tr2CZA0VjE7r51sQAKA4nA==/dev.devdrop.proof.update--S3UZ-TQ4ZP0ToJc98VY2A==/lib/arm64, permitted_path=/data:/mnt/expand:/data/user/0/dev.devdrop.proof.update
+12-14 13:46:47.025  3617  3617 D CompatChangeReporter: Compat change id reported: 202956589; UID 10208; state: ENABLED
+12-14 13:46:47.027  3617  3617 V GraphicsEnvironment: Currently set values for:
+12-14 13:46:47.027  3617  3617 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-14 13:46:47.027  3617  3617 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-14 13:46:47.027  3617  3617 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-14 13:46:47.027  3617  3617 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-14 13:46:47.032   951  1100 D EGL_emulation: app_time_stats: avg=1329.30ms min=3.72ms max=5245.66ms count=4
+12-14 13:46:47.046  3617  3617 D CompatChangeReporter: Compat change id reported: 279646685; UID 10208; state: ENABLED
+12-14 13:46:47.047  3617  3617 D CompatChangeReporter: Compat change id reported: 63938206; UID 10208; state: ENABLED
+12-14 13:46:47.048  3617  3617 D CompatChangeReporter: Compat change id reported: 309578419; UID 10208; state: ENABLED
+12-14 13:46:47.051  1204  1837 D EGL_emulation: app_time_stats: avg=1901.53ms min=205.88ms max=5283.94ms count=3
+12-14 13:46:47.055  1204  1204 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-14 13:46:47.063  3617  3617 W HWUI    : Unknown dataspace 0
+12-14 13:46:47.070  1204  1204 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-14 13:46:47.079   436   506 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10208 pid=0
+12-14 13:46:47.079   436   506 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10208 => denied (93 us)
+12-14 13:46:47.079   436   623 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10208 pid=3617
+12-14 13:46:47.079   436   623 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10208 => denied (150 us)
+12-14 13:46:47.080   436   506 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10208 pid=0
+12-14 13:46:47.080   436   506 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10208 => denied (158 us)
+12-14 13:46:47.080   436   623 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10208 pid=3617
+12-14 13:46:47.080   436   623 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10208 => denied (111 us)
+12-14 13:46:47.080   436   506 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10208 pid=0
+12-14 13:46:47.080   436   506 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10208 => denied (216 us)
+12-14 13:46:47.080   436   623 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10208 pid=3617
+12-14 13:46:47.080   436   623 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10208 => denied (191 us)
+12-14 13:46:47.080  3617  3630 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-14 13:46:47.080  3617  3630 I EGL_emulation: Opening libGLESv2_emulation.so
+12-14 13:46:47.082  3617  3630 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-14 13:46:47.083  3617  3630 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-14 13:46:47.099   161   161 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-14 13:46:47.099  3617  3630 I Gralloc4: mapper 4.x is not supported
+12-14 13:46:47.119   571  2569 W ServiceManagerCppClient: Permission failure: android.permission.ACCESS_SURFACE_FLINGER from uid=10208 pid=0
+12-14 13:46:47.119   571  2569 D PermissionCache: checking android.permission.ACCESS_SURFACE_FLINGER for uid=10208 => denied (59 us)
+12-14 13:46:47.119   571  2569 W ServiceManagerCppClient: Permission failure: android.permission.ROTATE_SURFACE_FLINGER from uid=10208 pid=0
+12-14 13:46:47.119   571  2569 D PermissionCache: checking android.permission.ROTATE_SURFACE_FLINGER for uid=10208 => denied (5 us)
+12-14 13:46:47.119   571  2569 W ServiceManagerCppClient: Permission failure: android.permission.INTERNAL_SYSTEM_WINDOW from uid=10208 pid=0
+12-14 13:46:47.119   571  2569 D PermissionCache: checking android.permission.INTERNAL_SYSTEM_WINDOW for uid=10208 => denied (3 us)
+12-14 13:46:47.123   571   592 W ziparchive: Unable to open '/data/app/~~tr2CZA0VjE7r51sQAKA4nA==/dev.devdrop.proof.update--S3UZ-TQ4ZP0ToJc98VY2A==/base.dm': No such file or directory
+12-14 13:46:47.123   571   592 I ActivityTaskManager: Displayed dev.devdrop.proof.update/.Main for user 0: +141ms
+12-14 13:46:47.126  1204  1204 D BaseDepthController: setSurface:
+12-14 13:46:47.126  1204  1204 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-14 13:46:47.126  1204  1204 D BaseDepthController: 	mSurface: null
+12-14 13:46:47.126  1204  1204 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-14 13:46:47.126  1204  1204 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-14 13:46:47.126  1204  1204 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:4)
+12-14 13:46:47.126  1204  1204 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:1)
+12-14 13:46:47.126  1204  1204 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:34)
+12-14 13:46:47.127  1204  1204 D StatsLog: LAUNCHER_ONSTOP
+12-14 13:46:47.128  1204  2021 D OneSearchSuggestProvider: Shut down the binder channel
+12-14 13:46:47.130  1204  3478 I IPCThreadState: oneway function results for code 2 on binder at 0xb400007137123e60 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-14 13:46:47.130  1204  1204 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-14 13:46:47.140   951  1052 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@61dc2fa
+12-14 13:46:47.140   571  2569 W InputManager-JNI: Input channel object 'efbf4f Splash Screen dev.devdrop.proof.update (client)' was disposed without first being removed with the input manager!
+12-14 13:46:47.155   571   689 I ImeTracker: dev.devdrop.proof.update:a699f087: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-14 13:46:47.156   571   689 I ImeTracker: dev.devdrop.proof.update:a699f087: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-14 13:46:47.158  1427  1427 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-14 13:46:47.159  1427  1427 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-14 13:46:47.159  1427  1427 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=dev.devdrop.proof.update, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-14 13:46:47.159  1427  1427 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-14 13:46:47.159  1427  1427 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-14 13:46:47.180  1498  1498 I GsaVoiceInteractionSrv: (REDACTED) O received %s
+12-14 13:46:47.183  1568  2144 W SearchServiceCore: Abort, client detached.
+12-14 13:46:47.183  1568  2144 W SearchServiceCore: Abort, client detached.
+12-14 13:46:47.195  1478  2020 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:46:47.196  1478  2020 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:46:47.197  1478  2020 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:46:47.214  1067  1076 W rkstack.process: ApkAssets: Deleting an ApkAssets object '/data/resource-cache/com.android.systemui-neutral-ELsi.frro' with 4 weak references
+12-14 13:46:47.214  1067  1076 W rkstack.process: ApkAssets: Deleting an ApkAssets object '/data/resource-cache/com.android.systemui-accent-VXYm.frro' with 4 weak references
+12-14 13:46:47.214  1067  1076 W rkstack.process: ApkAssets: Deleting an ApkAssets object '/data/resource-cache/com.android.systemui-dynamic-73K0.frro' with 4 weak references
+12-14 13:46:47.288   373  2769 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:46:47.340   951   951 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-14 13:46:47.341  1498  1498 I GsaVoiceInteractionSrv: (REDACTED) O received %s
+12-14 13:46:47.343   951   951 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-14 13:46:47.345  1271  2005 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-14 13:46:47.345  1568  2144 W SearchServiceCore: Abort, client detached.
+12-14 13:46:47.345  1568  2144 W SearchServiceCore: Abort, client detached.
+12-14 13:46:47.351   373   420 I netd    : setProcSysNet(4, 2, wlan0, retrans_time_ms, 750) <0.28ms>
+12-14 13:46:47.351   373   420 I netd    : setProcSysNet(4, 2, wlan0, ucast_solicit, 10) <0.01ms>
+12-14 13:46:47.351   373   420 I netd    : setProcSysNet(6, 2, wlan0, retrans_time_ms, 750) <0.02ms>
+12-14 13:46:47.351   373   420 I netd    : setProcSysNet(6, 2, wlan0, ucast_solicit, 10) <0.00ms>
+12-14 13:46:47.351  1568  1881 W NamedFutures: (REDACTED) Timeout future task has been cancelled: %d milliseconds
+12-14 13:46:47.352  1568  1757 I GsaConfigFlagsSyncer: Flag sync cancelled.
+12-14 13:46:47.353  1271  1999 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-14 13:46:47.353  1522  3592 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.PACKAGE_ADDED
+12-14 13:46:47.353  1522  3592 I Auth    : [SupervisedAccountIntentOperation] This operation is disabled
+12-14 13:46:47.353  1271  2007 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-14 13:46:47.354  1271  3529 W NetworkScheduler: Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package: flg=0x4000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-14 13:46:47.354  1522  3593 V Backup  : [PhotosPackagedAddedIO] Flag is disabled.
+12-14 13:46:47.355  1271  1999 I FontLog : Package dev.devdrop.proof.update has no metadata [CONTEXT service_id=132 ]
+12-14 13:46:47.355  1522  3592 I Blockstore: [DataStoreImpl] Clearing Blockstore Data for package dev.devdrop.proof.update [CONTEXT service_id=258 ]
+12-14 13:46:47.355  1522  3592 I Blockstore: [DataStoreImpl] Keyless data not found or its IsLastInstallationData = false. [CONTEXT service_id=258 ]
+12-14 13:46:47.356  1522  2458 I Dck     : disableDckSupport: false [CONTEXT service_id=289 ]
+12-14 13:46:47.356  1522  2458 I Dck     : doesDeviceHaveSupportedWirelessCapabilities: wccSysProp:0, wccMendel:3, deviceWccOverride:false [CONTEXT service_id=289 ]
+12-14 13:46:47.356  1522  2458 I Dck     : Dck module condition - hasWccSupport: false [CONTEXT service_id=289 ]
+12-14 13:46:47.356  1522  2458 I Dck     : Dck module condition - downloadAllowed: false [CONTEXT service_id=289 ]
+12-14 13:46:47.356  1522  2458 W Dck     : Dck module not eligible for asynchronous downloading [CONTEXT service_id=289 ]
+12-14 13:46:47.358  1271  2005 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x5000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-14 13:46:47.362  1271  2005 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-14 13:46:47.369  1478  2020 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:46:47.371  1478  2020 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:46:47.373  1478  2020 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:46:47.389  1271  1281 W .gms.persistent: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/Velvet/Velvet.apk' with 1 weak references
+12-14 13:46:47.429   373  2835 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:46:47.432   373  2836 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:46:47.501  1271  1698 I NearbyConnections: Client 0p:com.google.android.gms.nearby.sharing disconnecting
+12-14 13:46:47.501  1271  1698 I Nearby  : Successfully shutdown executor ClientBridge.alarmExecutor. [CONTEXT service_id=49 ]
+12-14 13:46:47.501  1271  2080 I NearbyConnections: Because they unbound from our service, all state for client 165475176 will now be cleaned up.
+12-14 13:46:47.502  1271  2080 I Nearby  : Successfully shutdown executor AnalyticsRecorder.analyticsExecutor. [CONTEXT service_id=49 ]
+12-14 13:46:47.503  1271  2080 I Nearby  : Successfully shutdown executor AnalyticsRecorder.analyticsExecutor. [CONTEXT service_id=49 ]
+12-14 13:46:47.504  1271  2080 I Nearby  : Successfully shutdown executor AnalyticsRecorder.analyticsExecutor. [CONTEXT service_id=49 ]
+12-14 13:46:47.504  1271  2080 I Nearby  : Successfully shutdown executor PayloadManager.streamPayloadExecutor. [CONTEXT service_id=49 ]
+12-14 13:46:47.504  1271  2080 I Nearby  : Successfully shutdown executor PayloadManager.filePayloadExecutor. [CONTEXT service_id=49 ]
+12-14 13:46:47.504  1271  2080 I Nearby  : Successfully shutdown executor PayloadManager.bytesPayloadExecutor. [CONTEXT service_id=49 ]
+12-14 13:46:47.504  1271  2080 I Nearby  : Successfully shutdown executor ClientProxy.endpointRotationAlarmExecutor. [CONTEXT service_id=49 ]
+12-14 13:46:47.504  1271  2080 I Nearby  : Successfully shutdown executor AnalyticsRecorder.analyticsExecutor. [CONTEXT service_id=49 ]
+12-14 13:46:47.695   571   672 I RoleService: Granting default roles...
+12-14 13:46:47.696   571  1083 W Role    : Default holder doesn't have required signing certificate: com.google.android.retaildemo:6547c73dee150c103980bfdffe55cc9a011d785dd694a5f99afd8205bcaf1f80
+12-14 13:46:47.696   571  1083 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-14 13:46:47.697   571  1083 W Role    : Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+12-14 13:46:47.704   571  1083 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.WALLET
+12-14 13:46:47.705   571   616 I incfs-dataloaderconnector: Reported status back to IncrementalService. DataLoaderId=5, status=0
+12-14 13:46:47.706   571  1083 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.devicelockcontroller, role: android.app.role.SYSTEM_FINANCED_DEVICE_CONTROLLER
+12-14 13:46:47.734  1522  1874 D TrafficStats: tagSocket(5) with statsTag=0x30001803, statsUid=-1
+12-14 13:46:47.798   373  2967 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:46:47.824  1522  2198 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-14 13:46:47.826   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 13:46:47.826   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 13:46:47.826   571   871 D InetDiagMessage: Destroyed live tcp sockets for uids={10152} in 2ms
+12-14 13:46:47.832  1522  2198 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-14 13:46:47.832  1522  2198 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-14 13:46:47.835  1522  2198 I Icing   : Indexing done com.google.android.gms-apps
+12-14 13:46:48.169   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 13:46:48.169   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 13:46:48.169   571   871 D InetDiagMessage: Destroyed live tcp sockets for uids={10114} in 1ms
+12-14 13:46:48.377  1522  1699 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-14 13:46:48.378  1522  1699 I Icing   : Indexing done com.google.android.gms-apps
+12-14 13:46:48.379  1522  1699 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-14 13:46:48.380  1522  1699 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-14 13:46:48.380  1522  1699 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-14 13:46:48.380  1522  1699 I Icing   : Indexing done com.google.android.gms-apps
+12-14 13:46:48.382  1522  1699 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-14 13:46:48.383  1522  1699 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-14 13:46:48.383  1522  1699 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-14 13:46:48.383  1522  1699 I Icing   : Indexing done com.google.android.gms-apps
+12-14 13:46:48.641  3072  3125 D WM-NetworkStateTracker: Network capabilities changed: [ Transports: WIFI Capabilities: NOT_METERED&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_ROAMING&FOREGROUND&NOT_CONGESTED&NOT_SUSPENDED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED LinkUpBandwidth>=12000Kbps LinkDnBandwidth>=30000Kbps TransportInfo: <SSID: <unknown ssid>, BSSID: 02:00:00:00:00:00, MAC: 02:00:00:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 2Mbps, Tx Link speed: 2Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: -1, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: -1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none><none>MLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>> SignalStrength: -50 UnderlyingNetworks: Null]
+12-14 13:46:48.642  1271  1751 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-14 13:46:48.642  1271  1751 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+12-14 13:46:48.768  1067  2030 D NetworkMonitor/100: PROBE_FALLBACK http://www.google.com/gen_204 time=11987ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Content-Security-Policy=[object-src 'none';base-uri 'self';script-src 'nonce-rorsh9d3-JG_2WW2jA5s0w' 'strict-dynamic' 'report-sample' 'unsafe-eval' 'unsafe-inline' https: http:;report-uri https://csp.withgoogle.com/csp/gws/other], Content-Type=[text/html; charset=UTF-8], Date=[Mon, 14 Dec 2026 18:46:49 GMT], Permissions-Policy=[unload=()], Server=[gws], Set-Cookie=[__Secure-STRP=ABNhA6ib60K4ysV4-fmF9ArleEdUtS4-ryOgpeV1rYDKY_u9v5tXSuYd37nTZLgSjDZ6VEapQL9UZcH11Lt2ko-ub0nr5U8RBBHv; expires=Mon, 14-Dec-2026 18:51:49 GMT; path=/; domain=.google.com; Secure; HttpOnly; SameSite=strict, SEARCH_SAMESITE=CgQIwaIB; expires=Sat, 12-Jun-2027 18:46:49 GMT; path=/; domain=.google.com; SameSite=strict], X-Android-Received-Millis=[1797274008768], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1797274007205], X-Frame-Options=[SAMEORIGIN], X-XSS-Protection=[0]}
+12-14 13:46:48.793   373  3548 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:46:48.794   373  3549 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:46:48.813  1067  2031 D NetworkMonitor/100: PROBE_HTTPS https://www.google.com/generate_204 time=5018ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Mon, 14 Dec 2026 18:46:49 GMT], X-Android-Received-Millis=[1797274008811], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1797274008752]}
+12-14 13:46:49.049  2075  2118 W ziparchive: Unable to open '/data/user/0/com.google.android.gms/app_dg_cache/4649CC62441432C82B6AB570127A388D61F331E7/the.dm': No such file or directory
+12-14 13:46:49.053  2075  2118 D nativeloader: Configuring clns-12 for other apk . target_sdk_version=34, uses_libraries=ALL, library_path=, permitted_path=/data:/mnt/expand
+12-14 13:46:49.053  2075  2118 D nativeloader: Load /data/user/0/com.google.android.gms/app_dg_cache/4649CC62441432C82B6AB570127A388D61F331E7/the.apk!/libdF3C3742283BF.so using isolated ns clns-12 (caller=/data/user/0/com.google.android.gms/app_dg_cache/4649CC62441432C82B6AB570127A388D61F331E7/the.apk): ok
+12-14 13:46:49.059   571  1721 I RemoteProvisionSysSvc: getRegistration(android.hardware.security.keymint.IRemotelyProvisionedComponent/default)
+12-14 13:46:49.061   571   571 I RegistrationProxy: onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+12-14 13:46:49.063  1407  1412 W .apps.wellbeing: Missing inline cache for boolean gzv.handleMessage(android.os.Message)
+12-14 13:46:49.064   571   640 I RegistrationProxy: IGetRegistrationCallback.onSuccess
+12-14 13:46:49.065   571  1721 I RemoteProvisionSysSvc: Fetching key 10144 for client 168882671
+12-14 13:46:49.065   571  1721 I RegistrationProxy: getKeyAsync operation started with callback 13108476
+12-14 13:46:49.066  3072  3658 I RkpdRegistrationBinder: Key requested for : android.hardware.security.keymint.IRemotelyProvisionedComponent/default, clientUid: 1017, keyId: 10144, callback: 62058180
+12-14 13:46:49.070  3072  3658 I RkpdRegistrationBinder: No key assigned, looking for an available key with expiry of 2026-12-17T18:46:49.070385Z
+12-14 13:46:49.070  3072  3658 I RkpdRegistrationBinder: No key assigned, looking for an available key with expiry of 2026-12-14T19:46:49.066459Z
+12-14 13:46:49.070  3072  3658 I RkpdRegistrationBinder: No keys are available, kicking off provisioning
+12-14 13:46:49.071   571  1721 I RegistrationProxy: Provisioning required before keys are available for android.security.rkp.service.RegistrationProxy$2@c804fc
+12-14 13:46:49.071  3072  3658 E RkpdRegistrationBinder: RKPD failed to provision keys
+12-14 13:46:49.071  3072  3658 E RkpdRegistrationBinder: com.android.rkpdapp.RkpdException: No network detected.
+12-14 13:46:49.071  3072  3658 E RkpdRegistrationBinder: 	at com.android.rkpdapp.interfaces.ServerInterface.fetchGeek(ServerInterface.java:242)
+12-14 13:46:49.071  3072  3658 E RkpdRegistrationBinder: 	at com.android.rkpdapp.interfaces.ServerInterface.fetchGeekAndUpdate(ServerInterface.java:317)
+12-14 13:46:49.071  3072  3658 E RkpdRegistrationBinder: 	at com.android.rkpdapp.service.RegistrationBinder.fetchGeekAndProvisionKeys(RegistrationBinder.java:144)
+12-14 13:46:49.071  3072  3658 E RkpdRegistrationBinder: 	at com.android.rkpdapp.service.RegistrationBinder.getKeyWorker(RegistrationBinder.java:117)
+12-14 13:46:49.071  3072  3658 E RkpdRegistrationBinder: 	at com.android.rkpdapp.service.RegistrationBinder.getKeyThreadWorker(RegistrationBinder.java:235)
+12-14 13:46:49.071  3072  3658 E RkpdRegistrationBinder: 	at com.android.rkpdapp.service.RegistrationBinder.lambda$getKey$3(RegistrationBinder.java:223)
+12-14 13:46:49.071  3072  3658 E RkpdRegistrationBinder: 	at com.android.rkpdapp.service.RegistrationBinder.$r8$lambda$3tjqw_fbETEHa8OE8G7aQdQksF8(RegistrationBinder.java:0)
+12-14 13:46:49.071  3072  3658 E RkpdRegistrationBinder: 	at com.android.rkpdapp.service.RegistrationBinder$$ExternalSyntheticLambda12.run(R8$$SyntheticClass:0)
+12-14 13:46:49.071  3072  3658 E RkpdRegistrationBinder: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-14 13:46:49.071  3072  3658 E RkpdRegistrationBinder: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-14 13:46:49.071  3072  3658 E RkpdRegistrationBinder: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 13:46:49.071  3072  3658 E RkpdRegistrationBinder: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 13:46:49.071  3072  3658 E RkpdRegistrationBinder: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 13:46:49.072   571   571 E RemoteProvisionSysSvc: RKP error fetching key for client 168882671: ERROR_PENDING_INTERNET_CONNECTIVITY: No network detected.
+12-14 13:46:49.075   189   189 D SoftKeymaster: system/keymaster/km_openssl/certificate_utils.cpp, Line 148: Using TAG_CERTIFICATE_NOT_BEFORE: 0
+12-14 13:46:49.075   189   189 D SoftKeymaster: system/keymaster/km_openssl/certificate_utils.cpp, Line 154: Using TAG_CERTIFICATE_NOT_AFTER: 2461449600000
+12-14 13:46:49.075   189   189 D SoftKeymaster: system/keymaster/km_openssl/certificate_utils.cpp, Line 159: Got certificate date params:  NotBefore = 0, NotAfter = 2461449600000
+12-14 13:46:49.075   189   189 D SoftKeymaster: system/keymaster/km_openssl/certificate_utils.cpp, Line 273: Setting notBefore to 0
+12-14 13:46:49.075   189   189 D SoftKeymaster: system/keymaster/km_openssl/certificate_utils.cpp, Line 282: Setting notAfter to 2461449600
+12-14 13:46:49.078   373   420 I netd    : tetherGetStats() -> {[]} <0.34ms>
+12-14 13:46:49.091   571  1801 W ParceledListSlice: Element #14 is 37900 bytes.
+12-14 13:46:49.091   571  1801 W ParceledListSlice: Element #15 is 18188 bytes.
+12-14 13:46:49.091   571  1801 W ParceledListSlice: Element #22 is 30408 bytes.
+12-14 13:46:49.091   571  1801 W ParceledListSlice: Overly large reply size: 88140
+12-14 13:46:49.120  1522  2443 W DataCollectionRegistryC: missing CollectionDefinition for digitalassetlinks.googleapis.com/google.digitalassetlinks.v1.AssetLinks/Check
+12-14 13:46:49.120  1522  2723 W DataCollectionRegistryC: missing CollectionDefinition for digitalassetlinks.googleapis.com/google.digitalassetlinks.v1.AssetLinks/Check
+12-14 13:46:49.161  2075  2118 W SystemServiceRegistry: No service published for: persistent_data_block
+12-14 13:46:49.168  2075  2118 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-14 13:46:49.168  2075  2118 I EGL_emulation: Opening libGLESv2_emulation.so
+12-14 13:46:49.218  1271  1979 W DroidguardProvider: droidguard took a lot of time : 15172 millis [CONTEXT service_id=257 ]
+12-14 13:46:49.220   373  3670 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10144 0}
+12-14 13:46:49.221   373  3671 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 13:46:49.221   373  3672 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 13:46:49.235   373  3673 I resolv  : GetAddrInfoHandler::run: {100 100 100 983140 10165 0}
+12-14 13:46:49.236   373  3675 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 13:46:49.236   373  3674 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 13:46:49.244  1427  1727 I SP      : Successfully got manifest for gboard-small-speech-packs-manifest: manifests:gboard-small-speech-packs-758538843
+12-14 13:46:49.247  1427  1760 I SpeechPackManager: SpeechPackManager$3.onSuccess():459 updatePackSetCacheAsync() : Updated the PackSet cache
+12-14 13:46:49.287   373  3674 I resolv  : res_nsend: used send_dg 257 terrno: 0
+12-14 13:46:49.287   373  3675 I resolv  : res_nsend: used send_dg 161 terrno: 0
+12-14 13:46:49.287   373  3671 I resolv  : res_nsend: used send_dg 273 terrno: 0
+12-14 13:46:49.287   373  3671 I resolv  : doQuery: rcode=0, ancount=8, return value=273
+12-14 13:46:49.287   373  3675 I resolv  : doQuery: rcode=0, ancount=8, return value=161
+12-14 13:46:49.287   373  3672 I resolv  : res_nsend: used send_dg 177 terrno: 0
+12-14 13:46:49.287   373  3672 I resolv  : doQuery: rcode=0, ancount=8, return value=177
+12-14 13:46:49.287   373  3674 I resolv  : doQuery: rcode=0, ancount=8, return value=257
+12-14 13:46:49.287  1427  2383 D TrafficStats: tagSocket(150) with statsTag=0xffffffff, statsUid=-1
+12-14 13:46:49.288  1522  1522 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.chimera.container.moduleinstall.ModuleInstallService.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-14 13:46:49.290  1271  2193 D TrafficStats: tagSocket(86) with statsTag=0x30008100, statsUid=-1
+12-14 13:46:49.336   373  2769 I resolv  : res_nsend: used send_dg 274 terrno: 0
+12-14 13:46:49.336   373  2769 I resolv  : doQuery: rcode=0, ancount=8, return value=274
+12-14 13:46:49.337   373  2836 I resolv  : res_nsend: used send_dg 173 terrno: 0
+12-14 13:46:49.337   373  2836 I resolv  : doQuery: rcode=0, ancount=8, return value=173
+12-14 13:46:49.337   373  2835 I resolv  : res_nsend: used send_dg 269 terrno: 0
+12-14 13:46:49.337   373  2835 I resolv  : doQuery: rcode=0, ancount=8, return value=269
+12-14 13:46:49.337   373  2967 I resolv  : res_nsend: used send_dg 264 terrno: 0
+12-14 13:46:49.338   373  2967 I resolv  : doQuery: rcode=0, ancount=8, return value=264
+12-14 13:46:49.338   373  3539 I resolv  : res_nsend: used send_dg 272 terrno: 0
+12-14 13:46:49.338   373  3539 I resolv  : doQuery: rcode=0, ancount=8, return value=272
+12-14 13:46:49.338  1271  2326 D TrafficStats: tagSocket(88) with statsTag=0x34000609, statsUid=10132
+12-14 13:46:49.338   373  3540 I resolv  : res_nsend: used send_dg 176 terrno: 0
+12-14 13:46:49.338   373  3540 I resolv  : doQuery: rcode=0, ancount=8, return value=176
+12-14 13:46:49.339  1522  1885 D TrafficStats: tagSocket(81) with statsTag=0x30000408, statsUid=-1
+12-14 13:46:49.339  1271  2193 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
+12-14 13:46:49.339  1271  2193 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:1 and remote module com.google.android.gms.providerinstaller.dynamite:0
+12-14 13:46:49.339  1271  2193 I DynamiteModule: Selected local version of com.google.android.gms.providerinstaller.dynamite
+12-14 13:46:49.340  1522  2341 D TrafficStats: tagSocket(83) with statsTag=0x30004901, statsUid=10144
+12-14 13:46:49.340  1522  1824 D TrafficStats: tagSocket(102) with statsTag=0x30002500, statsUid=-1
+12-14 13:46:49.341  1271  2193 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-14 13:46:49.341  1271  2193 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):204)
+12-14 13:46:49.341  1271  2193 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):4)
+12-14 13:46:49.351  1478  1478 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.apps.messaging.
+12-14 13:46:49.351  1204  1243 D PackageUpdatedTask: Package updated: mOp=UPDATE packages=[com.google.android.apps.messaging]
+12-14 13:46:49.351  1478  2487 I AiAiEcho: AppIndexer Package:[com.google.android.apps.messaging] UserProfile:[0] Enabled:[true].
+12-14 13:46:49.351  1478  2487 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.apps.messaging], userId:[0], reason:[package is updated.].
+12-14 13:46:49.352   951   951 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-14 13:46:49.353   951   951 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-14 13:46:49.353  1142  1142 D CarrierSvcBindHelper: onPackageModified: com.google.android.apps.messaging
+12-14 13:46:49.353  1142  1142 D CarrierSvcBindHelper: No carrier app for: 0
+12-14 13:46:49.356   951   951 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-14 13:46:49.357   968  2624 I PermissionControllerServiceImpl: Updating user sensitive for uid 10137
+12-14 13:46:49.358   968  2624 I PermissionControllerServiceImpl: Updating user sensitive for uid 10136
+12-14 13:46:49.358  1142  1142 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-14 13:46:49.359   571   571 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 13:46:49.361  1478  1478 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.apps.safetyhub.
+12-14 13:46:49.361  1142  1142 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
+12-14 13:46:49.361  1478  2578 I AiAiEcho: AppIndexer Package:[com.google.android.apps.safetyhub] UserProfile:[0] Enabled:[true].
+12-14 13:46:49.361  1478  2578 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.apps.safetyhub], userId:[0], reason:[package is updated.].
+12-14 13:46:49.362   968  2624 I PermissionControllerServiceImpl: Updating user sensitive for uid 10144
+12-14 13:46:49.362   571   571 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 13:46:49.362  1142  1142 D CarrierSvcBindHelper: onPackageModified: com.google.android.apps.safetyhub
+12-14 13:46:49.362  1142  1142 D CarrierSvcBindHelper: No carrier app for: 0
+12-14 13:46:49.362  1142  1353 D ImsResolver: maybeAddedImsService, packageName: com.google.android.apps.messaging
+12-14 13:46:49.364  3371  3371 I CarrierServices: SystemBindingService onCreate
+12-14 13:46:49.364  1478  1478 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-14 13:46:49.364   571   915 E system_server: No package ID 7f found for resource ID 0x7f0803ff.
+12-14 13:46:49.364   571   915 E system_server: No package ID 7f found for resource ID 0x7f1510ad.
+12-14 13:46:49.364   571   915 E system_server: No package ID 7f found for resource ID 0x7f1510ad.
+12-14 13:46:49.364   571   915 E system_server: No package ID 7f found for resource ID 0x7f1510ac.
+12-14 13:46:49.365  1478  2485 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-14 13:46:49.365  1478  2485 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-14 13:46:49.365   571   640 D ConnectivityService: requestNetwork for uid/pid:10137/3371 activeRequest: null callbackRequest: 107 [NetworkRequest [ TRACK_DEFAULT id=108, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ], NetworkRequest [ REQUEST id=109, [ Transports: SATELLITE Capabilities: INTERNET&TRUSTED&NOT_VCN_MANAGED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false
+12-14 13:46:49.366   571   871 D ConnectivityService: NetReassign [108 : null → 100] [c 0] [a 0] [i 1]
+12-14 13:46:49.366  3371  3402 I CarrierServices: SystemBindingService: Starting JibeService
+12-14 13:46:49.366   571   571 W IPCThreadState: Sending oneway calls to frozen process.
+12-14 13:46:49.368  3371  3402 I BugleRcsEngine: Broadcasting provisioning intent rcs.intent.action.rcsSystemBinding to Bugle with extras redacted-pii:[null] from source SYSTEM_BINDING_SERVICE [CONTEXT log_prefix="EngineBroadcaster" thread_id=59 ]
+12-14 13:46:49.368  1142  1142 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-14 13:46:49.368   571   915 W ShortcutService: Invalid tag 'capability' found at depth 2
+12-14 13:46:49.368   571   915 E ShortcutService: Ignoring excessive intent tag.
+12-14 13:46:49.368   571   915 W ShortcutService: Invalid tag 'capability' found at depth 2
+12-14 13:46:49.368   571   915 E ShortcutService: Ignoring excessive intent tag.
+12-14 13:46:49.368   571   915 W ShortcutService: Invalid tag 'capability' found at depth 2
+12-14 13:46:49.368   571   915 W ShortcutService: Invalid tag 'service' found at depth 3
+12-14 13:46:49.368   571   915 W ShortcutService: Invalid tag 'parameter' found at depth 4
+12-14 13:46:49.368   571   915 W ShortcutService: Invalid tag 'service' found at depth 3
+12-14 13:46:49.368   571   915 W ShortcutService: Invalid tag 'parameter' found at depth 4
+12-14 13:46:49.368   571   915 W ShortcutService: Invalid tag 'service' found at depth 3
+12-14 13:46:49.368   571   915 W ShortcutService: Invalid tag 'capability' found at depth 2
+12-14 13:46:49.368   571   915 W ShortcutService: Invalid tag 'service' found at depth 3
+12-14 13:46:49.368   571   915 W ShortcutService: Invalid tag 'capability' found at depth 2
+12-14 13:46:49.368   571   915 W ShortcutService: Invalid tag 'service' found at depth 3
+12-14 13:46:49.368   571   915 W ShortcutService: Invalid tag 'capability' found at depth 2
+12-14 13:46:49.368   571   915 W ShortcutService: Invalid tag 'service' found at depth 3
+12-14 13:46:49.368  1142  1142 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
+12-14 13:46:49.369  3371  3679 I BugleRcsEngine: Creating JibeServiceComponent [CONTEXT thread_id=64 ]
+12-14 13:46:49.370  1142  1142 D CarrierSvcBindHelper: onPackageModified: com.google.android.gms
+12-14 13:46:49.370  1142  1353 D ImsResolver: maybeAddedImsService, packageName: com.google.android.apps.safetyhub
+12-14 13:46:49.370  1142  1142 D CarrierSvcBindHelper: No carrier app for: 0
+12-14 13:46:49.370   571   601 I AppBindingService: Connected: com.google.android.apps.messaging/com.google.android.ims.binding.SystemBindingService u0
+12-14 13:46:49.371  3371  3389 W BugleRcsEngine: Unable to send diagnostic log [CONTEXT thread_id=46 ]
+12-14 13:46:49.372  3371  3679 I BugleRcsEngine: Processing an intent [CONTEXT log_prefix="(Sim)" thread_id=64 ]
+12-14 13:46:49.372  3168  3332 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of buoi@bbd21ae
+12-14 13:46:49.372  3371  3679 I BugleRcsEngine: Ignoring duplicate SIM state: LOADED [CONTEXT log_prefix="(Sim)" thread_id=64 ]
+12-14 13:46:49.372  3371  3679 I BugleRcsEngine: Initializing Carrier Services Logging. [CONTEXT thread_id=64 ]
+12-14 13:46:49.372  3371  3679 D BugleRcsEngine: log_saver already enabled
+12-14 13:46:49.372  3371  3679 I BugleRcsEngine: Initializing RCS Engine for Bugle host. [CONTEXT log_prefix="RcsEngineProxyImpl:[4ee588d2-1fde]" thread_id=64 ]
+12-14 13:46:49.373  3168  3333 I BugleTransport: onSystemBound: kicking off updateActiveTransport
+12-14 13:46:49.373  3371  3679 I BugleRcsEngine: Processing an intent [CONTEXT log_prefix="(Sim)" thread_id=64 ]
+12-14 13:46:49.373  3168  3333 I BugleRcsProvisioning: RcsProvisioningTrigger: System bound to :rcs process. Schedule provisioning.
+12-14 13:46:49.373  3371  3679 I BugleRcsEngine: Ignoring duplicate SIM state: LOADED [CONTEXT log_prefix="(Sim)" thread_id=64 ]
+12-14 13:46:49.373  3168  3346 W BugleAction: Failed to get msisdn from Bugle
+12-14 13:46:49.373  1142  1142 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-14 13:46:49.374  3168  3346 W Bugle   : Bugle: SubscriptionMetadataUtils get: unexpected subId = -2, replacing with -1
+12-14 13:46:49.374  3168  3303 I BugleTransport: isChatAvailable: RcsAvailability is DISABLED_SIM_ABSENT (RCS is disabled due to SIM absent)
+12-14 13:46:49.374  3168  3346 W Bugle   : Bugle: SubscriptionMetadataUtils get: unexpected subId = -2, replacing with -1
+12-14 13:46:49.374  3168  3346 W Bugle   : Bugle: SubscriptionMetadataUtils get: unexpected subId = -2, replacing with -1
+12-14 13:46:49.375  1142  1142 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
+12-14 13:46:49.375  3168  3346 I Bugle   : getRawTelephonyPhoneNumber redacted-pii[0-chars] [CONTEXT sub_id=-1 ]
+12-14 13:46:49.375  3168  3346 W Bugle   : Bugle: SubscriptionMetadataUtils get: unexpected subId = -1, replacing with -1
+12-14 13:46:49.375  3168  3333 I BugleRcsProvisioning: scheduleProvisioning using legacy code path
+12-14 13:46:49.375  3168  3333 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: -1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=57 ]
+12-14 13:46:49.375  3168  3333 I BugleRcsProvisioning: RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
+12-14 13:46:49.376  3168  3355 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: -1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=67 ]
+12-14 13:46:49.376  3168  3346 W BugleAction: No default number, returning empty msisdn
+12-14 13:46:49.376  3168  3355 I BugleRcsEngine: Skipping provisioning scheduling since RCS is disabled [CONTEXT thread_id=67 ]
+12-14 13:46:49.376  3168  3332 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.rcsprovisioning.RcsProvisioningBroadcastReceiver@e0ca3c1
+12-14 13:46:49.376  3168  3346 I BugleRcsEngine: isRcsAvailableForSubId called with an invalid sub id: -2 [CONTEXT log_prefix="RcsProvisioningManager" thread_id=65 ]
+12-14 13:46:49.376  3168  3355 I BugleTransport: updateActiveTransport: refreshing chat transport
+12-14 13:46:49.376  3168  3355 I BugleTransport: Tachygram is disabled because the RCS Configuration is empty [CONTEXT ratelimit_period="5 SECONDS" ]
+12-14 13:46:49.377  3168  3355 I BugleTransport: Enabled chat transport is TRANSPORT_RCS [CONTEXT group_by="TRANSPORT_RCS" ratelimit_period="5 SECONDS" ]
+12-14 13:46:49.377  3168  3355 I BugleTransport: refreshChatTransport: isChatAvailable: false, enabledTransport: 1, configuration: <empty>
+12-14 13:46:49.377  1142  1353 D ImsResolver: maybeAddedImsService, packageName: com.google.android.gms
+12-14 13:46:49.378  3168  3333 I RcsClientLib: Connecting RcsEngineLifecycleService
+12-14 13:46:49.378  3371  3679 W BugleRcsEngine: enableRcsEngineInitializationByBugle is disabled, directly initializing new DUAL_REG RcsEngine [CONTEXT log_prefix="RcsEngineProxyImpl:[4ee588d2-1fde]" thread_id=64 ]
+12-14 13:46:49.378  3371  3680 I BugleRcsEngine: SIM delay is not enabled [CONTEXT thread_id=65 ]
+12-14 13:46:49.378  3168  3333 W RcsClientLib: No CS.apk RCS service found. Is RCS running in Bugle?
+12-14 13:46:49.378  3168  3333 I RcsClientLib: shouldUseCarrierServicesJibeService: false, CarrierServices rcs service found: false
+12-14 13:46:49.378  1522  1885 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
+12-14 13:46:49.378  1522  1885 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:1 and remote module com.google.android.gms.providerinstaller.dynamite:0
+12-14 13:46:49.378  1522  1885 I DynamiteModule: Selected local version of com.google.android.gms.providerinstaller.dynamite
+12-14 13:46:49.379  1271  2326 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-14 13:46:49.379  1271  2326 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):204)
+12-14 13:46:49.379  1271  2326 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):4)
+12-14 13:46:49.379  3371  3371 I BugleRcsEngine: onBind in state STARTING, intent action = com.google.android.ims.rcs.engine.IRcsEngineTemporaryController [CONTEXT log_prefix="JibeService" thread_id=2 ]
+12-14 13:46:49.380  3371  3679 I BugleRcsEngine: Initializing Carrier Services Logging. [CONTEXT thread_id=64 ]
+12-14 13:46:49.380  3371  3679 D BugleRcsEngine: log_saver already enabled
+12-14 13:46:49.380  3371  3679 I BugleRcsEngine: RcsEngine SipConnectionType set to DUAL_REG [CONTEXT thread_id=64 ]
+12-14 13:46:49.380  3371  3679 I BugleRcsEngine: instantiated in package: com.google.android.apps.messaging [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[a19e3701-4231]" thread_id=64 ]
+12-14 13:46:49.380  3168  3333 I RcsClientLib: com.google.android.rcs.client.lifecycle.RcsEngineLifecycleService connected
+12-14 13:46:49.380  3371  3679 I BugleRcsEngine: setting active RCS Engine to DUAL_REG instance [CONTEXT log_prefix="RcsEngineProxyImpl:[4ee588d2-1fde]" thread_id=64 ]
+12-14 13:46:49.380  3371  3679 I BugleRcsEngine: Initializing RcsEngine. [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[a19e3701-4231]" thread_id=64 ]
+12-14 13:46:49.381  1522  1885 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-14 13:46:49.381  3371  3402 I BugleRcsEngine: SIM delay is not enabled [CONTEXT thread_id=59 ]
+12-14 13:46:49.381  3371  3402 I BugleRcsEngine: process intent: android.intent.action.SIM_STATE_CHANGED [CONTEXT log_prefix="(Sim)" thread_id=59 ]
+12-14 13:46:49.381  1522  1885 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):204)
+12-14 13:46:49.381  1522  1885 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):4)
+12-14 13:46:49.381   571  1916 D ConnectivityService: requestNetwork for uid/pid:10137/3371 activeRequest: null callbackRequest: 110 [NetworkRequest [ TRACK_DEFAULT id=111, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ], NetworkRequest [ REQUEST id=112, [ Transports: SATELLITE Capabilities: INTERNET&TRUSTED&NOT_VCN_MANAGED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false
+12-14 13:46:49.381  3371  3680 I BugleRcsEngine: Processing an intent [CONTEXT log_prefix="(Sim)" thread_id=65 ]
+12-14 13:46:49.381  3371  3380 I BugleRcsEngine: triggerStopRcsStack for msisdn:redacted-pii:phone_number[chars:0,last2:] [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[a19e3701-4231]" thread_id=37 ]
+12-14 13:46:49.382  3371  3679 I BugleRcsEngine: Initializing RBM resource permissions. [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[a19e3701-4231]" thread_id=64 ]
+12-14 13:46:49.382  3371  3681 I BugleRcsEngine: handleMessage processing message:[STOP_RCS_STACK] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[a19e3701-4231]>Handler" thread_id=66 ]
+12-14 13:46:49.382  3371  3681 I BugleRcsEngine: RCS engine STOP RCS stack [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[a19e3701-4231]>Handler" thread_id=66 ]
+12-14 13:46:49.382  3371  3680 I BugleRcsEngine: Ignoring duplicate SIM state: LOADED [CONTEXT log_prefix="(Sim)" thread_id=65 ]
+12-14 13:46:49.382  3371  3681 I BugleRcsEngine: imsModule is null, shutdown not required [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[a19e3701-4231]" thread_id=66 ]
+12-14 13:46:49.382  3371  3681 I BugleRcsEngine: skipping imsModule.stop [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[a19e3701-4231]" thread_id=66 ]
+12-14 13:46:49.382  3371  3681 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[a19e3701-4231]>Handler" thread_id=66 ]
+12-14 13:46:49.382   571   871 D ConnectivityService: NetReassign [111 : null → 100] [c 0] [a 0] [i 0]
+12-14 13:46:49.383  3168  3332 I RcsClientLib: Disconnecting RcsEngineLifecycleService
+12-14 13:46:49.383  3371  3681 I BugleRcsEngine: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist() [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=66 ]
+12-14 13:46:49.383  3371  3679 D BugleRcsEngine: log_saver already enabled
+12-14 13:46:49.383  3371  3680 I BugleRcsEngine: Processing an intent [CONTEXT log_prefix="(Sim)" thread_id=65 ]
+12-14 13:46:49.383  3371  3681 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[a19e3701-4231]>Handler" thread_id=66 ]
+12-14 13:46:49.383  3371  3404 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=61 ]
+12-14 13:46:49.384  3371  3680 I BugleRcsEngine: Ignoring duplicate SIM state: LOADED [CONTEXT log_prefix="(Sim)" thread_id=65 ]
+12-14 13:46:49.384  3371  3404 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=61 ]
+12-14 13:46:49.384  3371  3681 I BugleRcsEngine: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist() [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=66 ]
+12-14 13:46:49.384  3371  3681 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[a19e3701-4231]>Handler" thread_id=66 ]
+12-14 13:46:49.385  3371  3679 W BugleRcsEngine: Ignoring start action: com.google.android.ims.SIM_LOADED [CONTEXT log_prefix="JibeService" thread_id=64 ]
+12-14 13:46:49.385  3371  3681 I BugleRcsEngine: RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist() [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=66 ]
+12-14 13:46:49.390  1522  1824 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-14 13:46:49.390  1522  1824 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):204)
+12-14 13:46:49.390  1522  1824 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):4)
+12-14 13:46:49.396  1204  1204 D StatsLog: LAUNCHER_ALLAPPS_COUNT
+12-14 13:46:49.403  1204  1243 D PackageUpdatedTask: Package updated: mOp=UPDATE packages=[com.google.android.apps.safetyhub]
+12-14 13:46:49.405  1271  2193 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-14 13:46:49.405  1271  2193 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):204)
+12-14 13:46:49.405  1271  2193 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):4)
+12-14 13:46:49.413  1204  1243 D PackageUpdatedTask: Package updated: mOp=UPDATE packages=[com.google.android.gms]
+12-14 13:46:49.414  1204  1243 W AllAppsList: updatePromiseInstallInfo: no Activities matched updated package, removing all apps from package=com.google.android.gms
+12-14 13:46:49.419  1204  1204 D StatsLog: LAUNCHER_ALLAPPS_COUNT
+12-14 13:46:49.444  1522  1885 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-14 13:46:49.444  1522  1885 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):204)
+12-14 13:46:49.444  1522  1885 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):4)
+12-14 13:46:49.449  1522  1824 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-14 13:46:49.449  1522  1824 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):204)
+12-14 13:46:49.449  1522  1824 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):4)
+12-14 13:46:49.453  1271  2326 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-14 13:46:49.453  1271  2326 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):204)
+12-14 13:46:49.453  1271  2326 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):4)
+12-14 13:46:49.526  1427  1727 I SP      : Successfully got manifest for delight-manifest: manifests:delight-2024043000
+12-14 13:46:49.534  1271  1288 W FontLog : Fetch {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} failed due to timeout [CONTEXT service_id=132 ]
+12-14 13:46:49.534  1271  1288 W FontLog : java.util.concurrent.TimeoutException: Waited 10000 milliseconds (plus 103963 nanoseconds delay) for etzo@61633d8[status=PENDING]
+12-14 13:46:49.534  1271  1288 W FontLog : 	at etvr.get(:com.google.android.gms@242335038@24.23.35 (190400-646585959):52)
+12-14 13:46:49.534  1271  1288 W FontLog : 	at bblk.query(:com.google.android.gms@242335038@24.23.35 (190400-646585959):132)
+12-14 13:46:49.534  1271  1288 W FontLog : 	at ajjb.query(:com.google.android.gms@242335038@24.23.35 (190400-646585959):3)
+12-14 13:46:49.534  1271  1288 W FontLog : 	at android.content.ContentProvider.query(ContentProvider.java:1620)
+12-14 13:46:49.534  1271  1288 W FontLog : 	at pgr.superQuery(:com.google.android.gms@242335038@24.23.35 (190400-646585959):2)
+12-14 13:46:49.534  1271  1288 W FontLog : 	at com.google.android.chimera.ContentProvider.query(:com.google.android.gms@242335038@24.23.35 (190400-646585959):2)
+12-14 13:46:49.534  1271  1288 W FontLog : 	at ajjb.query(:com.google.android.gms@242335038@24.23.35 (190400-646585959):13)
+12-14 13:46:49.534  1271  1288 W FontLog : 	at android.content.ContentProvider.query(ContentProvider.java:1716)
+12-14 13:46:49.534  1271  1288 W FontLog : 	at pgr.superQuery(:com.google.android.gms@242335038@24.23.35 (190400-646585959):1)
+12-14 13:46:49.534  1271  1288 W FontLog : 	at com.google.android.chimera.ContentProvider.query(:com.google.android.gms@242335038@24.23.35 (190400-646585959):1)
+12-14 13:46:49.534  1271  1288 W FontLog : 	at pgr.query(:com.google.android.gms@242335038@24.23.35 (190400-646585959):2)
+12-14 13:46:49.534  1271  1288 W FontLog : 	at android.content.ContentProvider$Transport.query(ContentProvider.java:295)
+12-14 13:46:49.534  1271  1288 W FontLog : 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
+12-14 13:46:49.534  1271  1288 W FontLog : 	at android.os.Binder.execTransactInternal(Binder.java:1500)
+12-14 13:46:49.534  1271  1288 W FontLog : 	at android.os.Binder.execTransact(Binder.java:1444)
+12-14 13:46:49.534  1271  2018 W FontLog : Fetch {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} failed due to timeout [CONTEXT service_id=132 ]
+12-14 13:46:49.534  1271  2018 W FontLog : java.util.concurrent.TimeoutException: Waited 10000 milliseconds (plus 145630 nanoseconds delay) for etzo@be962bb[status=PENDING]
+12-14 13:46:49.534  1271  2018 W FontLog : 	at etvr.get(:com.google.android.gms@242335038@24.23.35 (190400-646585959):52)
+12-14 13:46:49.534  1271  2018 W FontLog : 	at bblk.query(:com.google.android.gms@242335038@24.23.35 (190400-646585959):132)
+12-14 13:46:49.534  1271  2018 W FontLog : 	at ajjb.query(:com.google.android.gms@242335038@24.23.35 (190400-646585959):3)
+12-14 13:46:49.534  1271  2018 W FontLog : 	at android.content.ContentProvider.query(ContentProvider.java:1620)
+12-14 13:46:49.534  1271  2018 W FontLog : 	at pgr.superQuery(:com.google.android.gms@242335038@24.23.35 (190400-646585959):2)
+12-14 13:46:49.534  1271  2018 W FontLog : 	at com.google.android.chimera.ContentProvider.query(:com.google.android.gms@242335038@24.23.35 (190400-646585959):2)
+12-14 13:46:49.534  1271  2018 W FontLog : 	at ajjb.query(:com.google.android.gms@242335038@24.23.35 (190400-646585959):13)
+12-14 13:46:49.534  1271  2018 W FontLog : 	at android.content.ContentProvider.query(ContentProvider.java:1716)
+12-14 13:46:49.534  1271  2018 W FontLog : 	at pgr.superQuery(:com.google.android.gms@242335038@24.23.35 (190400-646585959):1)
+12-14 13:46:49.534  1271  2018 W FontLog : 	at com.google.android.chimera.ContentProvider.query(:com.google.android.gms@242335038@24.23.35 (190400-646585959):1)
+12-14 13:46:49.534  1271  2018 W FontLog : 	at pgr.query(:com.google.android.gms@242335038@24.23.35 (190400-646585959):2)
+12-14 13:46:49.534  1271  2018 W FontLog : 	at android.content.ContentProvider$Transport.query(ContentProvider.java:295)
+12-14 13:46:49.534  1271  2018 W FontLog : 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
+12-14 13:46:49.534  1271  2018 W FontLog : 	at android.os.Binder.execTransactInternal(Binder.java:1500)
+12-14 13:46:49.534  1271  2018 W FontLog : 	at android.os.Binder.execTransact(Binder.java:1444)
+12-14 13:46:49.535  1427  1727 I SuperDelight: SuperDelightDownloadMetadataParser.parse():187 SuperDelightDownloadMetadataParser#parse(delight): Manifest parsed with 885 packs
+12-14 13:46:49.537  3168  3168 W Bugle   : emoji2 EmojiCompat initialization failed
+12-14 13:46:49.537  3168  3168 W Bugle   : java.lang.RuntimeException: fetchFonts result is not OK. (2)
+12-14 13:46:49.537  3168  3168 W Bugle   : 	at kdk.run(PG:396)
+12-14 13:46:49.537  3168  3168 W Bugle   : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 13:46:49.537  3168  3168 W Bugle   : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 13:46:49.537  3168  3168 W Bugle   : 	at java.lang.Thread.run(Thread.java:1012)
+12-14 13:46:49.537  3168  3168 W Bugle   : EmojiCompat initialization failed
+12-14 13:46:49.537  3168  3168 W Bugle   : java.lang.RuntimeException: fetchFonts result is not OK. (2)
+12-14 13:46:49.537  3168  3168 W Bugle   : 	at kbr.b(PG:444)
+12-14 13:46:49.537  3168  3168 W Bugle   : 	at kbo.run(PG:7)
+12-14 13:46:49.537  3168  3168 W Bugle   : 	at android.os.Handler.handleCallback(Handler.java:959)
+12-14 13:46:49.537  3168  3168 W Bugle   : 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-14 13:46:49.537  3168  3168 W Bugle   : 	at android.os.Looper.loopOnce(Looper.java:232)
+12-14 13:46:49.537  3168  3168 W Bugle   : 	at android.os.Looper.loop(Looper.java:317)
+12-14 13:46:49.537  3168  3168 W Bugle   : 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-14 13:46:49.539  1427  1724 I SuperDelight: SuperDelightManager.lambda$syncDownloadableLanguageModels$8():566 SuperDelightManager#syncDownloadableLanguageModels(delight): [OnDevice] Syncing for version 2024043000
+12-14 13:46:49.540  1427  1727 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():70 DownloadSlicing#getSlices() : Locale = [en_US]
+12-14 13:46:49.540  1427  1727 I SuperDelight: SuperDelightDownloadSlicingStrategy.getSlices():127 DownloadSlicing#getSlices(): result {slices=[{delight:main_en_us_2024051500_1, m:*:*:*, fg}], last batch=true, sync metadata=false}
+12-14 13:46:49.540  1427  1727 I SP      : Syncing delight (2024043000) with slices: [{main_en_us_2024051500_1, m:*:*:*, fg}], metadata: false
+12-14 13:46:49.542  3168  3175 W .apps.messaging: Missing inline cache for void cffk.<init>(cffj)
+12-14 13:46:49.542  3168  3175 W .apps.messaging: Missing inline cache for void cffk.<init>(cffj)
+12-14 13:46:49.542  3168  3175 W .apps.messaging: Missing inline cache for void cffk.<init>(cffj)
+12-14 13:46:49.542  3168  3175 W .apps.messaging: Missing inline cache for void cffk.<init>(cffj)
+12-14 13:46:49.550  1427  1727 I SP      : Scheduling job with delay of 0s for {m:b:u:l, fg}, 1 candidates
+12-14 13:46:49.553  1427  1427 I SuperpacksForegroundTaskService: SuperpacksForegroundTaskService.onStartCommand():43 SuperpacksForegroundTaskService.onStartCommand(): 1
+12-14 13:46:49.556  1427  1427 I SP      : ====> Starting job {m:b:u:l, fg}
+12-14 13:46:49.559  1427  1727 I SP      : Scheduling: download registered, 0 started, 0 paused, 1 scheduled, 2 pending: manifests:emoticon_content_description-2022081613 {W:b:u:l, bg}, delight:main_en_us_2024051500_1 * {m:b:u:l, fg}
+12-14 13:46:49.563  1427  1727 I SP      : Scheduling: job start ({m:b:u:l, fg}), 1 started, 0 paused, 0 scheduled, 2 pending: manifests:emoticon_content_description-2022081613 {W:b:u:l, bg}, delight:main_en_us_2024051500_1 @ * {m:b:u:l, fg}
+12-14 13:46:49.563  1427  1727 I SP      : Requesting download of URL https://www.gstatic.com/android/keyboard/dictionarypack/prod/en-us_d3_2024051500_hev6cwnmin6m2bgfmain.dict to main_en_us_2024051500_1.fst-decompress.fetched (constraints: m:b:u:l)
+12-14 13:46:49.564  1427  3685 D TrafficStats: tagSocket(154) with statsTag=0xffffffff, statsUid=-1
+12-14 13:46:49.579  1271  2255 W GlsClientGrpc: Voilatile gRPC failure INVALID_ARGUMENT: Application credential header not valid. Please fix the client to pass a valid application credential header. [CONTEXT service_id=6 ]
+12-14 13:46:49.579  1271  2255 W GlsClientGrpc: gbzz: INVALID_ARGUMENT: Application credential header not valid. Please fix the client to pass a valid application credential header.
+12-14 13:46:49.579  1271  2255 W GlsClientGrpc: 	at gbzy.h(:com.google.android.gms@242335038@24.23.35 (190400-646585959):3)
+12-14 13:46:49.579  1271  2255 W GlsClientGrpc: 	at anbi.u(:com.google.android.gms@242335038@24.23.35 (190400-646585959):29)
+12-14 13:46:49.579  1271  2255 W GlsClientGrpc: 	at anbi.g(:com.google.android.gms@242335038@24.23.35 (190400-646585959):97)
+12-14 13:46:49.579  1271  2255 W GlsClientGrpc: 	at efkz.b(:com.google.android.gms@242335038@24.23.35 (190400-646585959):39)
+12-14 13:46:49.579  1271  2255 W GlsClientGrpc: 	at efkr.a(:com.google.android.gms@242335038@24.23.35 (190400-646585959):274)
+12-14 13:46:49.579  1271  2255 W GlsClientGrpc: 	at ehaz.call(:com.google.android.gms@242335038@24.23.35 (190400-646585959):1026)
+12-14 13:46:49.579  1271  2255 W GlsClientGrpc: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-14 13:46:49.579  1271  2255 W GlsClientGrpc: 	at angs.c(:com.google.android.gms@242335038@24.23.35 (190400-646585959):50)
+12-14 13:46:49.579  1271  2255 W GlsClientGrpc: 	at angs.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):76)
+12-14 13:46:49.579  1271  2255 W GlsClientGrpc: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 13:46:49.579  1271  2255 W GlsClientGrpc: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 13:46:49.579  1271  2255 W GlsClientGrpc: 	at anmg.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):8)
+12-14 13:46:49.579  1271  2255 W GlsClientGrpc: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 13:46:49.590  1568  1757 I A       : (REDACTED) Device Compliance Fetch time taken = %sms
+12-14 13:46:49.590  1568  1757 I A       : Device is compliant!
+12-14 13:46:49.590  1568  1757 I A       : Invoking "compliant" action...
+12-14 13:46:49.632  1522  2224 I IntentFilterIntentOp: Verification 3 complete. Success:true. Failed hosts:. [CONTEXT service_id=244 ]
+12-14 13:46:49.632  1522  2224 I IntentFilterIntentOp: Verifying IntentFilter. verificationId:4 scheme:"https" hosts:"gmail.app.goo.gl dynamite-autopush.sandbox.google.com tel.meet d.meet chat.google.com t.meet dynamite-preprod.sandbox.google.com enterprise.google.com stream.meet.google.com client-side-encryption.google.com dial.meet meet.google.com krahsc.google.com" package:"com.google.android.gm". [CONTEXT service_id=244 ]
+12-14 13:46:49.633  1522  2224 I AppLinksUtilsV1: Legacy cross-profile verification enabled [CONTEXT service_id=244 ]
+12-14 13:46:49.635  1522  2443 W DataCollectionRegistryC: missing CollectionDefinition for digitalassetlinks.googleapis.com/google.digitalassetlinks.v1.AssetLinks/Check
+12-14 13:46:49.635  1522  2344 D TrafficStats: tagSocket(109) with statsTag=0x30002500, statsUid=-1
+12-14 13:46:49.635  1522  2723 W DataCollectionRegistryC: missing CollectionDefinition for digitalassetlinks.googleapis.com/google.digitalassetlinks.v1.AssetLinks/Check
+12-14 13:46:49.636  1522  1913 W DataCollectionRegistryC: missing CollectionDefinition for digitalassetlinks.googleapis.com/google.digitalassetlinks.v1.AssetLinks/Check
+12-14 13:46:49.636  1522  1973 W DataCollectionRegistryC: missing CollectionDefinition for digitalassetlinks.googleapis.com/google.digitalassetlinks.v1.AssetLinks/Check
+12-14 13:46:49.637  1522  2035 W DataCollectionRegistryC: missing CollectionDefinition for digitalassetlinks.googleapis.com/google.digitalassetlinks.v1.AssetLinks/Check
+12-14 13:46:49.637  1522  1810 W DataCollectionRegistryC: missing CollectionDefinition for digitalassetlinks.googleapis.com/google.digitalassetlinks.v1.AssetLinks/Check
+12-14 13:46:49.638  1522  2426 W DataCollectionRegistryC: missing CollectionDefinition for digitalassetlinks.googleapis.com/google.digitalassetlinks.v1.AssetLinks/Check
+12-14 13:46:49.638  1522  2444 W DataCollectionRegistryC: missing CollectionDefinition for digitalassetlinks.googleapis.com/google.digitalassetlinks.v1.AssetLinks/Check
+12-14 13:46:49.639  1522  3686 W DataCollectionRegistryC: missing CollectionDefinition for digitalassetlinks.googleapis.com/google.digitalassetlinks.v1.AssetLinks/Check
+12-14 13:46:49.640  1522  3687 W DataCollectionRegistryC: missing CollectionDefinition for digitalassetlinks.googleapis.com/google.digitalassetlinks.v1.AssetLinks/Check
+12-14 13:46:49.640  1522  3688 W DataCollectionRegistryC: missing CollectionDefinition for digitalassetlinks.googleapis.com/google.digitalassetlinks.v1.AssetLinks/Check
+12-14 13:46:49.640  1522  3689 W DataCollectionRegistryC: missing CollectionDefinition for digitalassetlinks.googleapis.com/google.digitalassetlinks.v1.AssetLinks/Check
+12-14 13:46:49.641  1522  3690 W DataCollectionRegistryC: missing CollectionDefinition for digitalassetlinks.googleapis.com/google.digitalassetlinks.v1.AssetLinks/Check
+12-14 13:46:49.687  1522  2344 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-14 13:46:49.687  1522  2344 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):204)
+12-14 13:46:49.687  1522  2344 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):4)
+12-14 13:46:49.722  3168  3361 E FirebaseInstanceId: Topic sync or token retrieval failed on hard failure exceptions: AUTHENTICATION_FAILED. Won't retry the operation.
+12-14 13:46:49.747  1522  2344 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-14 13:46:49.747  1522  2344 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):204)
+12-14 13:46:49.747  1522  2344 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@242335038@24.23.35 (190400-646585959):4)
+12-14 13:46:49.807  1271  1979 I FontLog : Download finished for https://fonts.gstatic.com/s/a/directory025.pb; checking size and hash [CONTEXT service_id=132 ]
+12-14 13:46:49.821  1271  2080 I FontLog : Updating from directory version 0 to 25 from disk [CONTEXT service_id=132 ]
+12-14 13:46:49.823  1271  2121 D TrafficStats: tagSocket(246) with statsTag=0x6001, statsUid=10137
+12-14 13:46:49.829  1271  1979 I FontLog : Using directory in FlatBuffer format [CONTEXT service_id=132 ]
+12-14 13:46:49.845  1522  1885 I GoogleSettingsUtils: Updated ID in checkin_id_token file [CONTEXT service_id=130 ]
+12-14 13:46:49.846  1522  1885 I CheckinResponseProcess: From server: 659 gservices [full] [CONTEXT service_id=130 ]
+12-14 13:46:49.854  1522  2939 I PeopleGalProvider: Gal directories started.
+12-14 13:46:49.854  1522  2939 I PeopleGalProvider: Method 1 completed.
+12-14 13:46:49.854  1522  2939 I PeopleGalProvider: Method 1 finished successfully.
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.858  1271  1278 W .gms.persistent: Missing inline cache for fowt anht.k(android.content.Context, boolean, int, java.lang.Integer, anic, eqdz)
+12-14 13:46:49.860  1478  1491 I AiAiEcho: Settings changed for uri: content://settings/secure/autofill_user_data_max_category_count
+12-14 13:46:49.860  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.860  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.860  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.860  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.860  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.860  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.860  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 13:46:49.861  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.861  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.861  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.861  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.861  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.861  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.861  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:49.861   951   951 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 13:46:49.861  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:49.861  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.861  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.861  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.861  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:49.864  1478  1491 I AiAiEcho: Settings changed for uri: content://settings/secure/config_update_certificate
+12-14 13:46:49.864   373  3548 I resolv  : res_nsend: used send_dg 75 terrno: 0
+12-14 13:46:49.864   373  3548 I resolv  : doQuery: rcode=0, ancount=1, return value=75
+12-14 13:46:49.865  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.865  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.865  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.865  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.865  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.865  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.865  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 13:46:49.865  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.865  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.865  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.865  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.865  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.865  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.865  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:49.866   951   951 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 13:46:49.866  1478  1491 I AiAiEcho: Settings changed for uri: content://settings/secure/print_service_search_uri
+12-14 13:46:49.867  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.867  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.867  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.867  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.867  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.867  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.867  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 13:46:49.867  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.867  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.867  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.867  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.867  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.867  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.867  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:49.867   951   951 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 13:46:49.869  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:49.869  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.869  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.869  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.869  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:49.869  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:49.869  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.869  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.869  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.869  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:49.869  1478  1491 I AiAiEcho: Settings changed for uri: content://settings/secure/autofill_service_search_uri
+12-14 13:46:49.870  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.870  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.870  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.870  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.870  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.870  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.870  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 13:46:49.870  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.870  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.870  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.870  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.870  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.870  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.870   951   951 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 13:46:49.870  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:49.870  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:49.870  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.870  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.870  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.870  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:49.874  1478  1491 I AiAiEcho: Settings changed for uri: content://settings/secure/facelock_detection_threshold
+12-14 13:46:49.875  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.875  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.875  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.875  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.875  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.875  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.875  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 13:46:49.875  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.875  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.875  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.875  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.875  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.875  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.875  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:49.875   951   951 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 13:46:49.875  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:49.875  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.875  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.875  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.875  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:49.878  1478  1491 I AiAiEcho: Settings changed for uri: content://settings/secure/pubkey_blacklist
+12-14 13:46:49.878  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.878  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.878  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.878  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.878  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.878  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.878  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.878  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.878  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.878  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.878  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.878  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.879  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 13:46:49.879  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:49.879  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:49.879  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.879  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.879  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.879  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:49.880   951   951 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 13:46:49.881  1478  1491 I AiAiEcho: Settings changed for uri: content://settings/secure/serial_blacklist
+12-14 13:46:49.882  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.882  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.882  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.882  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.882  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.882  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.882  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.882  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.882  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.882  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.882  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.882  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.882  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 13:46:49.882  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:49.882  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:49.882  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.882  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.882  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.882  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:49.883   951   951 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 13:46:49.885  1478  1491 I AiAiEcho: Settings changed for uri: content://settings/secure/facelock_liveliness_recognition_threshold
+12-14 13:46:49.885  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.885  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.885  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.885  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.885  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.885  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.885  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.885  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.885  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.885  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.885  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.885  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.885  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 13:46:49.886  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:49.886  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:49.886  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.886  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.886  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.886  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:49.886   951   951 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 13:46:49.888  1478  1491 I AiAiEcho: Settings changed for uri: content://settings/secure/autofill_field_classification
+12-14 13:46:49.889  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.889  1271  1271 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.account.workaccount.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-14 13:46:49.889  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.889  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.889  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.889  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.889  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.889  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.889  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.889  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.889  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.889  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.889  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.889  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 13:46:49.889  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:49.889  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:49.889  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.889  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.889  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.889  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:49.890   951   951 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 13:46:49.892  1478  1491 I AiAiEcho: Settings changed for uri: content://settings/secure/dropbox:data_app_crash
+12-14 13:46:49.892  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.892  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.892  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.892  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.892  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.892  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.892  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.892  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.892  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.892  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.892  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.892  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.893  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 13:46:49.893  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:49.893  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:49.893  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.893  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.893  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.893  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:49.893   951   951 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 13:46:49.895  1478  1491 I AiAiEcho: Settings changed for uri: content://settings/secure/lockscreen.options
+12-14 13:46:49.895  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.895  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.895  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.895  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.895  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.895  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.895  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.895  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.895  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.895  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.895  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.896  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.897  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 13:46:49.897   951   951 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 13:46:49.897  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:49.898  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:49.898  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.898  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.898  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.898  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:49.899  1478  1491 I AiAiEcho: Settings changed for uri: content://settings/secure/ssl_session_cache
+12-14 13:46:49.899  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.899  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.899  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.899  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.899  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.899  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.899  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.899  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.899  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.899  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.899  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.899  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.900  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 13:46:49.901  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:49.901   951   951 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 13:46:49.901  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:49.901  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.901  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.901  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.901  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:49.903  1478  1491 I AiAiEcho: Settings changed for uri: content://settings/secure/dropbox:data_app_wtf
+12-14 13:46:49.903  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.904  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.904  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.904  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.904  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.904  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.904  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.904  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.904  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.904  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.904  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.904  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.904  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 13:46:49.904  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:49.904   951   951 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 13:46:49.904  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:49.904  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.904  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.904  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.904  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:49.907  1478  1491 I AiAiEcho: Settings changed for uri: content://settings/secure/send_action_app_error
+12-14 13:46:49.907  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.907  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.907  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.907  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.907  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.908  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.909  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.909  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.909  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.909  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.909  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.909  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.909  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 13:46:49.909   951   951 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 13:46:49.910  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:49.911  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:49.911  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.911  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.911  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.911  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:49.911  1478  1491 I AiAiEcho: Settings changed for uri: content://settings/secure/dropbox:data_app_anr
+12-14 13:46:49.911  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.911  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.911  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.911  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.911  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.911  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.911  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.911  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.911  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.911  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.911  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.911  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.911  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 13:46:49.911  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:49.911   951   951 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 13:46:49.911  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:49.911  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.911  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.911  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.911  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:49.914  1478  1491 I AiAiEcho: Settings changed for uri: content://settings/secure/facelock_max_center_movement
+12-14 13:46:49.914  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.914  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.914  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.914  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.914  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.914  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.914  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:49.914  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:49.914  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:49.914  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.914  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:49.914  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:49.914  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-14 13:46:49.914  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:49.914   951   951 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-14 13:46:49.915  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:49.915  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.915  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.915  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:49.915  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:49.928  1204  1211 W System  : A resource failed to call release. 
+12-14 13:46:49.928  1204  1211 W System  : A resource failed to call release. 
+12-14 13:46:49.928  1204  1211 W System  : A resource failed to call release. 
+12-14 13:46:49.928  1204  1211 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/Velvet/Velvet.apk' with 1 weak references
+12-14 13:46:49.928  1204  1211 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/GoogleContacts/GoogleContacts.apk' with 1 weak references
+12-14 13:46:49.928  1204  1211 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/SettingsGoogle/SettingsGoogle.apk' with 1 weak references
+12-14 13:46:49.929  1204  1211 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '/product/overlay/SettingsGoogle__sdk_gphone64_arm64__auto_generated_rro_product.apk' with 1 weak references
+12-14 13:46:49.929  1204  1211 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PrebuiltGmail/PrebuiltGmail.apk' with 1 weak references
+12-14 13:46:49.929  1204  1211 W System  : A resource failed to call release. 
+12-14 13:46:49.929  1204  1211 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/SettingsIntelligenceGooglePrebuilt/SettingsIntelligenceGooglePrebuilt.apk' with 1 weak references
+12-14 13:46:49.929  1204  1211 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~wjbf6FOFhY0rE7LQ2rGKZA==/com.android.chrome-d_UAWiqbi9xfd2GwlsxzlA==/Chrome.apk' with 1 weak references
+12-14 13:46:49.929  1204  1211 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1AZTyG3ejLIm9VWm_v5vpA==/com.google.android.trichromelibrary_636771932-m5Q_IKqutZrlVc6KP0nzmQ==/TrichromeLibrary.apk' with 1 weak references
+12-14 13:46:49.929  1204  1211 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk' with 1 weak references
+12-14 13:46:49.929  1204  1211 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PrebuiltDeskClockGoogle/PrebuiltDeskClockGoogle.apk' with 1 weak references
+12-14 13:46:49.929  1204  1211 W System  : A resource failed to call release. 
+12-14 13:46:49.929  1204  1211 W System  : A resource failed to call release. 
+12-14 13:46:49.929  1204  1211 W System  : A resource failed to call release. 
+12-14 13:46:49.929  1204  1211 W System  : A resource failed to call release. 
+12-14 13:46:49.930  1204  1211 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/PrebuiltBugle/PrebuiltBugle.apk' with 1 weak references
+12-14 13:46:49.930  1204  1211 W s.nexuslauncher: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/SafetyHubPrebuilt/SafetyHubPrebuilt.apk' with 1 weak references
+12-14 13:46:49.944  1271  2018 I GservicesProvider: main update completed
+12-14 13:46:49.948  1522  1885 I Checkin : [CheckinRequestProcessor] Default Task : Checkin Succeeded: https://android.googleapis.com/checkin (fragment #1).
+12-14 13:46:49.953  1271  2005 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Updating password complexity components state.
+12-14 13:46:49.953  1271  2005 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.admin.DeviceAdminReceiver
+12-14 13:46:49.953  1271  2005 I Auth    : [AuthManaged, PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
+12-14 13:46:49.954  1271  1979 I ebvk$a  : Unable to retrieve flag snapshot for com.google.android.gms.auth_managed, using defaults.
+12-14 13:46:49.954  1522  2224 I IntentFilterIntentOp: Verification 4 complete. Success:tr

@@ -1,0 +1,12 @@
+$ adb shell pm list packages -3 | tr -d '\r' | grep -c .   # apps on the emulator
+0
+
+$ PERSONA=mehmet ... BRIEF=briefs/reproduce.md bash scripts/android/run_agent.sh   # mobile-agent-testers, with bug_report.md from devdrop
+Performing Streamed Install
+Success
+Night mode: yes
+mehmet: finished (22 turns, $0.20)
+trace: 8 steps, 0 typed texts kept apart, 2 commands left out (am force-stop, keyevent KEYCODE_APP_SWITCH), the app opened again 1 time after the agent left it
+trace: 3 taps: 3 by name, 0 by id, 0 by position, 0 at a place inside the element
+Agent finished (exit 0),       32 files
+[exit 0]

@@ -1,0 +1,245 @@
+{
+  "schema": "ecr.trace/0",
+  "id": "mehmet-20261214T182316",
+  "adapter": {
+    "id": "mobile-maestro"
+  },
+  "persona": {
+    "id": "mehmet",
+    "profile": "Engineer, 33, reads Turkish, types names with İ, ş and ğ, tries odd input.",
+    "goal": "Fill every text field with Turkish characters, emoji and very long text.",
+    "locale": "tr-TR",
+    "context": {
+      "platform": "android",
+      "device": "Pixel 8, Android 15",
+      "fontScale": 1.0,
+      "theme": "dark"
+    }
+  },
+  "params": [],
+  "invariants": [],
+  "steps": [
+    {
+      "id": "s1",
+      "action": {
+        "kind": "launchApp",
+        "appId": "dev.devdrop.proof.update",
+        "clearState": true
+      },
+      "checkpoints": []
+    },
+    {
+      "id": "s2",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "update-new"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "01",
+        "point": [
+          910,
+          1970
+        ],
+        "bounds": [
+          824,
+          1873,
+          997,
+          2068
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "action": {
+        "kind": "pressKey",
+        "key": "Back"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "03"
+      }
+    },
+    {
+      "id": "s4",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "update-new"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "04",
+        "point": [
+          910,
+          1970
+        ],
+        "bounds": [
+          824,
+          1873,
+          997,
+          2068
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "action": {
+        "kind": "swipe",
+        "direction": "UP",
+        "from": "50%,54%",
+        "to": "50%,8%"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "06",
+        "from": [
+          540,
+          1300
+        ],
+        "to": [
+          540,
+          200
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "action": {
+        "kind": "swipe",
+        "direction": "UP",
+        "from": "50%,62%",
+        "to": "50%,2%"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "07",
+        "from": [
+          540,
+          1500
+        ],
+        "to": [
+          540,
+          50
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s7",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "update-new"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "08",
+        "point": [
+          910,
+          1970
+        ],
+        "bounds": [
+          824,
+          1873,
+          997,
+          2068
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s8",
+      "action": {
+        "kind": "pressKey",
+        "key": "Home"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s9",
+      "action": {
+        "kind": "swipe",
+        "direction": "UP",
+        "from": "50%,71%",
+        "to": "50%,17%"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10",
+        "from": [
+          540,
+          1700
+        ],
+        "to": [
+          540,
+          400
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s10",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "update-new"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "11",
+        "point": [
+          169,
+          2143
+        ],
+        "bounds": [
+          46,
+          1979,
+          293,
+          2307
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    }
+  ],
+  "evidence": {
+    "lastScreen": "13"
+  },
+  "provenance": {
+    "exploredAt": "2026-12-14T18:23:16Z",
+    "agent": "mobile-agent-testers",
+    "model": "claude-sonnet-5-5"
+  }
+}

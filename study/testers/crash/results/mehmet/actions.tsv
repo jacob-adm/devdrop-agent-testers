@@ -1,0 +1,5 @@
+0	screen	results/mehmet/01.xml	1080	2400
+1797271542	adb	shell	input	tap	910	1970
+0	screen	results/mehmet/02.xml	1080	2400
+1797271550	adb	shell	input	tap	910	1970
+0	screen	results/mehmet/03.xml	1080	2400

@@ -1,0 +1,10 @@
+$ devdrop install apks/update-new.apk --to android --clean --launch --screenshot together/D-hidden-text/devdrop-shots --logs together/D-hidden-text/devdrop-logs --json > together/D-hidden-text/devdrop.json
+[exit 0]
+
+$ python3 -I feed.py together/D-hidden-text/devdrop.json together/D-hidden-text/bug_report.md --clean-install
+devdrop reported no failure: nothing to reproduce
+[exit 1]
+
+$ ls together/D-hidden-text/bug_report.md
+ls: together/D-hidden-text/bug_report.md: No such file or directory
+[exit 1]

@@ -1,0 +1,20 @@
+$ devdrop install apks/crash.apk --to android --clean --launch --logs together/C-crash-on-start/devdrop-logs --json > together/C-crash-on-start/devdrop.json
+[exit 1]
+
+$ python3 -I feed.py together/C-crash-on-start/devdrop.json together/C-crash-on-start/bug_report.md --clean-install
+bug_report.md written from devdrop's record for emulator-5554
+[exit 0]
+
+$ adb shell pm list packages -3 | tr -d '\r' | grep -c .   # apps on the emulator
+1
+package:dev.devdrop.proof.crash
+
+$ PERSONA=mehmet ... BRIEF=briefs/reproduce.md bash scripts/android/run_agent.sh   # mobile-agent-testers, with bug_report.md from devdrop
+Performing Streamed Install
+Success
+Night mode: yes
+mehmet: finished (15 turns, $0.18)
+trace: 3 steps, 0 typed texts kept apart, 0 commands left out
+trace: 1 taps: 1 by name, 0 by id, 0 by position, 0 at a place inside the element
+Agent finished (exit 0),       11 files
+[exit 0]

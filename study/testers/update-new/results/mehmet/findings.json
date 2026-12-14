@@ -1,0 +1,4 @@
+{"score": 2, "issues": [
+  {"title": "The only content, \"update 2.0\", is not visible: the body below the title bar is blank", "severity": "blocker", "screen": "Main", "screens": ["03", "04", "05", "06", "09"]},
+  {"title": "Dark theme only partly applied: app body stays very light", "severity": "minor", "screen": "Main", "screens": ["03", "04", "05", "06", "09"]}
+]}

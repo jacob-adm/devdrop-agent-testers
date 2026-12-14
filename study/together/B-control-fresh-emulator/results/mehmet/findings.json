@@ -1,0 +1,11 @@
+{
+  "score": 2,
+  "reproduced": "unclear",
+  "evidence": ["02", "03", "09", "13"],
+  "note": "4 launches of versionCode 2, no crash. The update over versionCode 1 could not be confirmed: firstInstallTime equals lastUpdateTime, which looks like a fresh install.",
+  "issues": [
+    {"title": "Main screen looks blank: the \"update 2.0\" text is not visible", "severity": "major", "screen": "Main", "screens": ["03", "06", "09", "13"]},
+    {"title": "Content area stays light while the system theme is dark", "severity": "minor", "screen": "Main", "screens": ["03", "06", "09", "13"]},
+    {"title": "Launcher label and title read \"update-new\"", "severity": "cosmetic", "screen": "Launcher, Main", "screens": ["01", "03"]}
+  ]
+}

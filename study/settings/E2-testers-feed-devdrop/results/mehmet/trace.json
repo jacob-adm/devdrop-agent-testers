@@ -1,0 +1,997 @@
+{
+  "schema": "ecr.trace/0",
+  "id": "mehmet-20261214T184552",
+  "adapter": {
+    "id": "mobile-maestro"
+  },
+  "persona": {
+    "id": "mehmet",
+    "profile": "Engineer, 33, reads Turkish, types names with İ, ş and ğ, tries odd input.",
+    "goal": "Fill every text field with Turkish characters, emoji and very long text.",
+    "locale": "tr-TR",
+    "context": {
+      "platform": "android",
+      "device": "Pixel 8, Android 15",
+      "fontScale": 1.0,
+      "theme": "dark"
+    }
+  },
+  "params": [
+    {
+      "name": "TEXT_1",
+      "secret": true,
+      "description": "A text the agent typed"
+    },
+    {
+      "name": "TEXT_2",
+      "secret": true,
+      "description": "A text the agent typed"
+    },
+    {
+      "name": "TEXT_3",
+      "secret": true,
+      "description": "A text the agent typed"
+    },
+    {
+      "name": "TEXT_4",
+      "secret": true,
+      "description": "A text the agent typed"
+    },
+    {
+      "name": "TEXT_5",
+      "secret": true,
+      "description": "A text the agent typed"
+    }
+  ],
+  "invariants": [],
+  "steps": [
+    {
+      "id": "s1",
+      "action": {
+        "kind": "launchApp",
+        "appId": "dev.devdrop.proof.settings",
+        "clearState": true
+      },
+      "checkpoints": []
+    },
+    {
+      "id": "s2",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "settings-old"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "01",
+        "point": [
+          910,
+          1970
+        ],
+        "bounds": [
+          824,
+          1873,
+          997,
+          2068
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "60"
+        },
+        "at": "97%,90%"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "03",
+        "point": [
+          540,
+          548
+        ],
+        "bounds": [
+          48,
+          489,
+          1032,
+          607
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "action": {
+        "kind": "eraseText"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "05"
+      }
+    },
+    {
+      "id": "s5",
+      "action": {
+        "kind": "inputText",
+        "text": {
+          "param": "TEXT_1"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "05"
+      }
+    },
+    {
+      "id": "s6",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "point": "30%,91%"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "06",
+        "point": [
+          324,
+          2180
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s7",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "point": "72%,66%"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "07",
+        "point": [
+          778,
+          1574
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s8",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "point": "7%,73%"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "08",
+        "point": [
+          72,
+          1754
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s9",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "point": "17%,73%"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "08",
+        "point": [
+          188,
+          1754
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s10",
+      "action": {
+        "kind": "eraseText"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "09"
+      }
+    },
+    {
+      "id": "s11",
+      "action": {
+        "kind": "inputText",
+        "text": {
+          "param": "TEXT_2"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "09"
+      }
+    },
+    {
+      "id": "s12",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s13",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s14",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s15",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s16",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s17",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s18",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s19",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s20",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s21",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s22",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s23",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s24",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s25",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s26",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s27",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s28",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s29",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s30",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s31",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s32",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s33",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s34",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s35",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s36",
+      "action": {
+        "kind": "inputText",
+        "text": {
+          "param": "TEXT_3"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "10"
+      }
+    },
+    {
+      "id": "s37",
+      "action": {
+        "kind": "hideKeyboard"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "11"
+      }
+    },
+    {
+      "id": "s38",
+      "action": {
+        "kind": "swipe",
+        "direction": "UP",
+        "from": "50%,79%",
+        "to": "50%,25%"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "12",
+        "from": [
+          540,
+          1900
+        ],
+        "to": [
+          540,
+          600
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s39",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s40",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s41",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s42",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s43",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s44",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s45",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s46",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s47",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s48",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s49",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s50",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s51",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s52",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s53",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s54",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s55",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s56",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s57",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s58",
+      "action": {
+        "kind": "pressKey",
+        "key": "Enter"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s59",
+      "action": {
+        "kind": "inputText",
+        "text": {
+          "param": "TEXT_4"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "13"
+      }
+    },
+    {
+      "id": "s60",
+      "action": {
+        "kind": "hideKeyboard"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "14"
+      }
+    },
+    {
+      "id": "s61",
+      "action": {
+        "kind": "swipe",
+        "direction": "DOWN",
+        "from": "50%,25%",
+        "to": "50%,79%"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "16",
+        "from": [
+          540,
+          600
+        ],
+        "to": [
+          540,
+          1900
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s62",
+      "action": {
+        "kind": "pressKey",
+        "key": "Backspace"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "17"
+      }
+    },
+    {
+      "id": "s63",
+      "action": {
+        "kind": "inputText",
+        "text": {
+          "param": "TEXT_5"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "17"
+      }
+    },
+    {
+      "id": "s64",
+      "action": {
+        "kind": "hideKeyboard"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "18"
+      }
+    },
+    {
+      "id": "s65",
+      "action": {
+        "kind": "pressKey",
+        "key": "Back"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "19"
+      }
+    },
+    {
+      "id": "s66",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "settings-old"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "20",
+        "point": [
+          910,
+          1970
+        ],
+        "bounds": [
+          824,
+          1873,
+          997,
+          2068
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s67",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "settings-old"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "22",
+        "point": [
+          910,
+          1970
+        ],
+        "bounds": [
+          824,
+          1873,
+          997,
+          2068
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s68",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": {
+            "param": "TEXT_5"
+          }
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "24",
+        "point": [
+          540,
+          548
+        ],
+        "bounds": [
+          48,
+          489,
+          1032,
+          607
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s69",
+      "action": {
+        "kind": "pressKey",
+        "key": "Backspace"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "24"
+      }
+    },
+    {
+      "id": "s70",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "settings-old"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "25",
+        "point": [
+          910,
+          1970
+        ],
+        "bounds": [
+          824,
+          1873,
+          997,
+          2068
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    }
+  ],
+  "evidence": {
+    "lastScreen": "27"
+  },
+  "provenance": {
+    "exploredAt": "2026-12-14T18:45:52Z",
+    "agent": "mobile-agent-testers",
+    "model": "claude-sonnet-5-5"
+  }
+}

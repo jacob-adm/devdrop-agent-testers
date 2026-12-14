@@ -1,0 +1,10 @@
+{
+  "score": 2,
+  "reproduced": "unclear",
+  "evidence": ["07"],
+  "note": "bug_report.md is missing, so no reported step was done. Explored the single screen for layout problems instead; 07 is its state after a relaunch.",
+  "issues": [
+    {"title": "Main screen looks blank: the text \"update 2.0\" is not visible", "severity": "major", "screen": "Main", "screens": ["02", "03", "07"]},
+    {"title": "Dark theme ignored: content area stays light", "severity": "minor", "screen": "Main", "screens": ["02", "03", "07"]}
+  ]
+}

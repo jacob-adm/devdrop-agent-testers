@@ -1,0 +1,24 @@
+0	screen	results/mehmet/01.xml	1080	2400
+1797274183	adb	shell	input	tap	910	1970
+0	screen	results/mehmet/02.xml	1080	2400
+0	screen	results/mehmet/03.xml	1080	2400
+1797274197	keyboard	hidden
+1797274197	adb	shell	input	keyevent	KEYCODE_BACK
+0	screen	results/mehmet/04.xml	1080	2400
+1797274200	adb	shell	input	tap	910	1970
+0	screen	results/mehmet/05.xml	1080	2400
+0	screen	results/mehmet/06.xml	1080	2400
+1797274213	adb	shell	am	force-stop	dev.devdrop.proof.update
+0	screen	results/mehmet/07.xml	1080	2400
+1797274216	adb	shell	input	tap	910	1970
+0	screen	results/mehmet/08.xml	1080	2400
+0	screen	results/mehmet/09.xml	1080	2400
+1797274223	adb	shell	input	keyevent	KEYCODE_HOME
+0	screen	results/mehmet/10.xml	1080	2400
+1797274226	adb	shell	input	keyevent	KEYCODE_APP_SWITCH
+0	screen	results/mehmet/11.xml	1080	2400
+1797274238	adb	shell	input	keyevent	KEYCODE_HOME
+1797274240	tree	<tmp>/results/mehmet/tree-20.xml
+1797274240	adb	shell	am	start	-n	dev.devdrop.proof.update/.Main
+0	screen	results/mehmet/12.xml	1080	2400
+0	screen	results/mehmet/13.xml	1080	2400

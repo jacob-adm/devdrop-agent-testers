@@ -1,0 +1,32 @@
+{
+  "results": [
+    {
+      "installed": {
+        "version_code": 1,
+        "cert_ids": [
+          "5d2d679a"
+        ]
+      },
+      "running": false,
+      "log": "together/C-crash-on-start/devdrop-logs/emulator-5554.log",
+      "id": "emulator-5554",
+      "name": "devdrop_api35",
+      "platform": "android",
+      "kind": "emulator",
+      "manufacturer": "Google",
+      "model": "sdk_gphone64_arm64",
+      "os_version": "15",
+      "api": 35,
+      "page_size": 4096,
+      "result": "failed",
+      "stage": "running",
+      "reason": "app exited within 5s: java.lang.RuntimeException: crash at launch",
+      "warnings": [],
+      "seconds": 6.3,
+      "artifact": "apks/crash.apk"
+    }
+  ],
+  "ok": 0,
+  "skipped": 0,
+  "failed": 1
+}

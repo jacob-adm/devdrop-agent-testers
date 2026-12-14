@@ -1,0 +1,725 @@
+--------- beginning of main
+12-14 13:46:41.312  1142  1142 D CarrierSvcBindHelper: onPackageUpdateFinished: dev.devdrop.proof.update
+12-14 13:46:41.312  1142  1142 D CarrierSvcBindHelper: No carrier app for: 0
+12-14 13:46:41.312  1142  1142 D CarrierSvcBindHelper: onPackageModified: dev.devdrop.proof.update
+12-14 13:46:41.312  1142  1142 D CarrierSvcBindHelper: No carrier app for: 0
+12-14 13:46:41.312   571   594 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10187, packageName = null, attributionTag = null, token = android.os.Binder@339f270, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 13:46:41.314  1204  1204 I OverviewComponentObserver: updateOverviewTargets: mIsHomeDisabled=false, isDefaultHomeNull=false, mIsDefaultHome=true
+12-14 13:46:41.314  1204  1204 D OverviewActionsView: updateActionButtonsVisibility() called: showSingleTaskActions = [true], showGroupActions = [false]
+12-14 13:46:41.314  1142  1142 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-14 13:46:41.315  1142  1142 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
+12-14 13:46:41.316  1142  1142 E SmsApplication: com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+12-14 13:46:41.316  1142  1142 E CellBroadcastUtils: getDefaultCellBroadcastReceiverPackageName: no package found
+12-14 13:46:41.317  1204  1204 D ModelCallbacks: startBinding: hotseat layout was vertical: false and is setting to false
+12-14 13:46:41.318  1204  1204 D Launcher.Workspace: addInScreenFromBind: hotseat inflation with x = 0 and y = 0
+12-14 13:46:41.318  1204  1204 D Launcher.Workspace: addInScreenFromBind: hotseat inflation with x = 1 and y = 0
+12-14 13:46:41.318  1204  1204 D Launcher.Workspace: addInScreenFromBind: hotseat inflation with x = 2 and y = 0
+12-14 13:46:41.318  1204  1204 D Launcher.Workspace: addInScreenFromBind: hotseat inflation with x = 3 and y = 0
+12-14 13:46:41.323  1142  1353 D ImsResolver: maybeAddedImsService, packageName: dev.devdrop.proof.update
+12-14 13:46:41.324   374   374 D Zygote  : Forked child process 3466
+12-14 13:46:41.324  1204  1204 D OverviewActionsView: updateActionButtonsVisibility() called: showSingleTaskActions = [true], showGroupActions = [false]
+12-14 13:46:41.325  1478  1478 I AiAiEcho: SearchContextManagerImpl::setSearchContext resultTypes=[141151] extras=[Bundle[{launcher.maxInlineIcons=3, dynamic_ranking_m3_enabled=true, qs_tiles_asi_enabled=true, allowlist_enabled=false, one_search_enabled=true, system_clock=true, version_code=12, gms_play_query_lower_bound=2, gms_play_query_upper_bound=20, recent_search_block_enabled=true, gms_play_feature_supported=true, launcher.gridSize=4, showhiddentargets_enabled=false, ose_info=1}]] sessionId=[com.google.android.apps.nexuslauncher:eeb51573-88e2-4301-be58-492d2ab9c8f2,0]
+12-14 13:46:41.335  1204  1204 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=7, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity }
+12-14 13:46:41.342  1204  1241 D InputMonitorCompat: Input monitor (minus-one-disp0) created
+12-14 13:46:41.343  3466  3466 I id.ext.services: Using CollectorTypeCMC GC.
+12-14 13:46:41.343  1204  1204 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-14 13:46:41.344  3466  3466 E id.ext.services: Not starting debugger since process cannot load the jdwp agent.
+12-14 13:46:41.345  3466  3466 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-14 13:46:41.346  1204  1837 D EGL_emulation: app_time_stats: avg=3126.20ms min=3126.20ms max=3126.20ms count=1
+12-14 13:46:41.347  1204  1204 D OverviewActionsView: updateActionButtonsVisibility() called: showSingleTaskActions = [true], showGroupActions = [false]
+12-14 13:46:41.352  1204  1241 D InputMonitorCompat: Input event receiver for monitor (minus-one-disp0) created
+12-14 13:46:41.360   571   585 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-14 13:46:41.360   571   585 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-14 13:46:41.361  1204  1204 I SsCardPagerAdapter: [rmv] Rendering flag - enabled: false 
+12-14 13:46:41.361  1204  1204 I SsCardPagerAdapter: Use UI template for the feature: 1
+12-14 13:46:41.361  1204  1241 D SearchTargetUtil: query= size=1
+12-14 13:46:41.361  1204  1241 D SearchTargetUtil: layoutType=icon_row resultType=4096 packageName= extras=Bundle{aiai_settings_enabled=true,icon_container_enabled=true,zero_state_query_ready=true,zero_state_all_apps_web_suggest_count=3,rank=1.0,toast_settings_toggle_values=16777476,key_ipc_start=22884,hide_subtitle=true,enable_launch_animations=true,zero_state_qsb_web_suggest_count=10,}ParentID: null targetID: SESSION_INFO:0::zero_state_flags
+12-14 13:46:41.363   571   586 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk' with 1 weak references
+12-14 13:46:41.363   571   586 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/GoogleTTS/GoogleTTS.apk' with 1 weak references
+12-14 13:46:41.363   571   586 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/LicenseChecker/LicenseChecker.apk' with 1 weak references
+12-14 13:46:41.363   571   586 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk' with 1 weak references
+12-14 13:46:41.363   571   586 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.permission/priv-app/GooglePermissionController@350820360/GooglePermissionController.apk' with 1 weak references
+12-14 13:46:41.363   571   586 W system_server: ApkAssets: Deleting an ApkAssets object '/product/overlay/GooglePermissionControllerOverlay.apk' with 1 weak references
+12-14 13:46:41.364   571   586 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/Velvet/Velvet.apk' with 1 weak references
+12-14 13:46:41.364   571   586 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/InputDevices/InputDevices.apk' with 1 weak references
+12-14 13:46:41.364   571   586 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/app/AccessibilityMenu/AccessibilityMenu.apk' with 1 weak references
+12-14 13:46:41.364   571   586 W system_server: ApkAssets: Deleting an ApkAssets object '/product/overlay/AccessibilityMenu__sdk_gphone64_arm64__auto_generated_rro_product.apk' with 1 weak references
+12-14 13:46:41.364   571   586 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/talkback/talkback.apk' with 1 weak references
+12-14 13:46:41.364   571   586 W system_server: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/EmulatorTalkBackOverlay/EmulatorTalkBackOverlay.apk' with 1 weak references
+12-14 13:46:41.366  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:41.366  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:41.366  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:41.366  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:41.366  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:41.369  3446  3446 D nativeloader: Configuring clns-shared-7 for other apk /system/app/KeyChain/KeyChain.apk. target_sdk_version=35, uses_libraries=, library_path=/system/app/KeyChain/lib/arm64:/system/app/KeyChain/KeyChain.apk!/lib/arm64-v8a:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.android.keychain:/system/app/KeyChain:/system/lib64:/system_ext/lib64
+12-14 13:46:41.374  1204  1204 D BaseDepthController: setSurface:
+12-14 13:46:41.374  1204  1204 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-14 13:46:41.374  1204  1204 D BaseDepthController: 	mSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0x12e66e7
+12-14 13:46:41.378  3446  3446 D CompatChangeReporter: Compat change id reported: 202956589; UID 1000; state: ENABLED
+12-14 13:46:41.382  3446  3446 V GraphicsEnvironment: Currently set values for:
+12-14 13:46:41.382  3446  3446 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-14 13:46:41.382  3446  3446 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-14 13:46:41.382  3446  3446 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-14 13:46:41.382  3446  3446 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-14 13:46:41.386  3466  3466 D nativeloader: Configuring clns-shared-7 for other apk /apex/com.android.extservices/priv-app/GoogleExtServices@350820300/GoogleExtServices.apk. target_sdk_version=35, uses_libraries=, library_path=/apex/com.android.extservices/priv-app/GoogleExtServices@350820300/lib/arm64:/apex/com.android.extservices/priv-app/GoogleExtServices@350820300/GoogleExtServices.apk!/lib/arm64-v8a:/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.ext.services:/apex/com.android.extservices/priv-app/GoogleExtServices@350820300:/system/lib64:/system_ext/lib64
+12-14 13:46:41.386  3466  3466 D nativeloader: InitApexLibraries:
+12-14 13:46:41.386  3466  3466 D nativeloader:   com_android_adservices: libhpke_jni.so:libtflite_support_classifiers_native.so
+12-14 13:46:41.386  3466  3466 D nativeloader:   com_android_appsearch: libicing.so
+12-14 13:46:41.386  3466  3466 D nativeloader:   com_android_art: libartservice.so
+12-14 13:46:41.386  3466  3466 D nativeloader:   com_android_btservices: libbluetooth_jni.so
+12-14 13:46:41.386  3466  3466 D nativeloader:   com_android_conscrypt: libjavacrypto.so
+12-14 13:46:41.386  3466  3466 D nativeloader:   com_android_mediaprovider: libpdfclient.so
+12-14 13:46:41.386  3466  3466 D nativeloader:   com_android_nfcservices: libnfc_nci_jni.so
+12-14 13:46:41.386  3466  3466 D nativeloader:   com_android_ondevicepersonalization: libfcp_cpp_dep_jni.so:libfcp_hpke_jni.so
+12-14 13:46:41.386  3466  3466 D nativeloader:   com_android_os_statsd: libstats_jni.so
+12-14 13:46:41.386  3466  3466 D nativeloader:   com_android_tethering: libandroid_net_connectivity_com_android_net_module_util_jni.so:libcrypto.so:libframework-connectivity-jni.so:libframework-connectivity-tiramisu-jni.so:libmainlinecronet.121.0.6167.71.so:libservice-connectivity.so:libservice-thread-jni.so:libssl.so
+12-14 13:46:41.386  3466  3466 D nativeloader:   com_android_uwb: libuwb_uci_jni_rust.so
+12-14 13:46:41.386  3466  3466 D nativeloader:   com_android_virt: libvirtualizationservice_jni.so:libvirtualmachine_jni.so
+12-14 13:46:41.393  3466  3466 D CompatChangeReporter: Compat change id reported: 202956589; UID 10187; state: ENABLED
+12-14 13:46:41.395  3466  3466 V GraphicsEnvironment: Currently set values for:
+12-14 13:46:41.395  3466  3466 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-14 13:46:41.395  3466  3466 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-14 13:46:41.395  3466  3466 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-14 13:46:41.395  3466  3466 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-14 13:46:41.401  3446  3485 W KeyChain: Creating new DB.
+12-14 13:46:41.409   571  1916 I incfs-mounts: [incfs] Loaded incremental-fs mount info: 1 instances, 2 mount points
+12-14 13:46:41.409   571  1916 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10207, packageName = null, attributionTag = null, token = android.os.Binder@339f270, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 13:46:41.414   951  1052 I incfs-mounts: [incfs] Loaded incremental-fs mount info: 1 instances, 2 mount points
+12-14 13:46:41.414   571   595 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10207, packageName = null, attributionTag = null, token = android.os.Binder@339f270, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 13:46:41.421   374   374 D Zygote  : Forked child process 3494
+12-14 13:46:41.421   951  1053 D SplashScreenView: Build android.window.SplashScreenView{5e3c30e V.E...... ......ID 0,0-0,0}
+12-14 13:46:41.421   951  1053 D SplashScreenView: Icon: view: android.widget.ImageView{23c812f V.ED..... ......I. 0,0-0,0 #1020504 android:id/splashscreen_icon_view} drawable: com.android.wm.shell.startingsurface.SplashscreenIconDrawableFactory$ImmobileIconDrawable@c79833c size: 420
+12-14 13:46:41.421   951  1053 D SplashScreenView: Branding: view: android.view.View{22158c5 G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-14 13:46:41.423  3494  3494 I op.proof.update: Using CollectorTypeCMC GC.
+12-14 13:46:41.425  3494  3494 E op.proof.update: Not starting debugger since process cannot load the jdwp agent.
+12-14 13:46:41.426  3494  3494 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-14 13:46:41.442  3494  3494 W ziparchive: Unable to open '/data/app/~~HipGvB10Kg4RMWF58-VKMg==/dev.devdrop.proof.update-8YnQlKFddl0SRwpX7_6tgA==/base.dm': No such file or directory
+12-14 13:46:41.443  3494  3494 W ziparchive: Unable to open '/data/app/~~HipGvB10Kg4RMWF58-VKMg==/dev.devdrop.proof.update-8YnQlKFddl0SRwpX7_6tgA==/base.dm': No such file or directory
+12-14 13:46:41.443  3494  3494 D nativeloader: Configuring clns-7 for other apk /data/app/~~HipGvB10Kg4RMWF58-VKMg==/dev.devdrop.proof.update-8YnQlKFddl0SRwpX7_6tgA==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~HipGvB10Kg4RMWF58-VKMg==/dev.devdrop.proof.update-8YnQlKFddl0SRwpX7_6tgA==/lib/arm64, permitted_path=/data:/mnt/expand:/data/user/0/dev.devdrop.proof.update
+12-14 13:46:41.443  3494  3494 D CompatChangeReporter: Compat change id reported: 202956589; UID 10207; state: ENABLED
+12-14 13:46:41.446  3494  3494 V GraphicsEnvironment: Currently set values for:
+12-14 13:46:41.446  3494  3494 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-14 13:46:41.446  3494  3494 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-14 13:46:41.446  3494  3494 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-14 13:46:41.446  3494  3494 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-14 13:46:41.497  1204  1204 D InputMonitorCompat: Input event receiver for monitor (minus-one-disp0) disposed
+12-14 13:46:41.498   571  1048 W InputManager-JNI: Input channel object '[Gesture Monitor] minus-one (client)' was disposed without first being removed with the input manager!
+12-14 13:46:41.498  1204  1204 D InputMonitorCompat: Input monitor (minus-one-disp0) disposed
+12-14 13:46:41.499  1204  1204 D TISBindHelper: TIS service connected
+12-14 13:46:41.499  1204  1243 D PackageUpdatedTask: Package updated: mOp=UPDATE packages=[dev.devdrop.proof.update]
+12-14 13:46:41.499  1204  1204 D b/254119092: Set mActivity=com.google.android.apps.nexuslauncher.NexusLauncherActivity@abd68bb
+12-14 13:46:41.499  1204  1204 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+12-14 13:46:41.499  1204  1204 D b/254119092: registering activity lifecycle callbacks from setActivity().
+12-14 13:46:41.511   571  1542 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-14 13:46:41.522   571  1048 W JobInfo : Job 'com.google.android.settings.intelligence/.modules.routines.impl.RoutinesJobIntentService#1728' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: AppSearch 0-state cache not available, fallback to AGA
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: java.util.concurrent.CompletionException: java.util.NoSuchElementException: No value present
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:308)
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:323)
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:684)
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:67)
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:144)
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$CEk3q8sDAQVhU3rQwVueB8FAj_M(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:1)
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:22)
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: 	at android.os.Looper.loop(Looper.java:317)
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: 	at java.util.Optional.get(Optional.java:143)
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:28)
+12-14 13:46:41.543  1204  2021 D OneSearchSuggestProvider: 	... 8 more
+12-14 13:46:41.545  1204  2021 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=i1{delegate=f{logId=9, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=l2.Z@e3bc248
+12-14 13:46:41.552  1204  1204 D StatsLog: LAUNCHER_ALLAPPS_COUNT
+12-14 13:46:41.557  1204  1204 W SplitSelectStateCtor: Missing session instanceIds
+12-14 13:46:41.557  1204  1204 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-14 13:46:41.563  1204  1204 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=9, baseIntent=Intent { flg=0x10000000 cmp=dev.devdrop.proof.update/.Main }
+12-14 13:46:41.577  1204  1204 D StatsLog: LAUNCHER_ALLAPPS_COUNT
+12-14 13:46:41.579  3494  3494 D AndroidRuntime: Shutting down VM
+--------- beginning of crash
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: FATAL EXCEPTION: main
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: Process: dev.devdrop.proof.update, PID: 3494
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: java.lang.RuntimeException: Unable to start activity ComponentInfo{dev.devdrop.proof.update/dev.devdrop.proof.update.Main}: java.lang.NumberFormatException: For input string: "hourly"
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4048)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4235)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:112)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:174)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:109)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:81)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2636)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:107)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:317)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:8705)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:886)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: Caused by: java.lang.NumberFormatException: For input string: "hourly"
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at java.lang.Integer.parseInt(Integer.java:790)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at java.lang.Integer.parseInt(Integer.java:908)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at dev.devdrop.proof.update.Main.onCreate(Main.java:6)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:9002)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:8980)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1526)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4030)
+12-14 13:46:41.580  3494  3494 E AndroidRuntime: 	... 13 more
+12-14 13:46:41.590  1407  1421 W DynamiteModule: Local module descriptor class for com.google.android.gms.googlecertificates not found.
+12-14 13:46:41.592  1407  1421 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.uncompressed.dm': No such file or directory
+12-14 13:46:41.592  1407  1421 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.uncompressed.dm': No such file or directory
+12-14 13:46:41.596  1407  1421 I DynamiteModule: Considering local module com.google.android.gms.googlecertificates:0 and remote module com.google.android.gms.googlecertificates:7
+12-14 13:46:41.596  1407  1421 I DynamiteModule: Selected remote version of com.google.android.gms.googlecertificates, version >= 7
+12-14 13:46:41.601  1407  1421 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.dm': No such file or directory
+12-14 13:46:41.601  1407  1421 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.dm': No such file or directory
+12-14 13:46:41.607   373  2294 I resolv  : res_nsend: used send_dg 182 terrno: 0
+12-14 13:46:41.607   373  2294 I resolv  : doQuery: rcode=0, ancount=8, return value=182
+12-14 13:46:41.607   373  3248 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb40000752ac67770
+12-14 13:46:41.607   373  3248 I resolv  : doQuery: rcode=0, ancount=8, return value=182
+12-14 13:46:41.607   373  3370 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb40000752ac67770
+12-14 13:46:41.607   373  3370 I resolv  : doQuery: rcode=0, ancount=8, return value=182
+12-14 13:46:41.607   373  2736 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb40000752ac67770
+12-14 13:46:41.607   373  2736 I resolv  : doQuery: rcode=0, ancount=8, return value=182
+12-14 13:46:41.608  3104  3112 W gs.intelligence: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/talkback/talkback.apk' with 1 weak references
+12-14 13:46:41.608  3104  3112 W gs.intelligence: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/EmulatorTalkBackOverlay/EmulatorTalkBackOverlay.apk' with 1 weak references
+12-14 13:46:41.609   373  2292 W resolv  : GetAddrInfoHandler::run: Error writing DNS result to client uid 10194 pid 2243: Broken pipe
+12-14 13:46:41.611   373  2734 W resolv  : GetAddrInfoHandler::run: Error writing DNS result to client uid 10194 pid 2696: Broken pipe
+12-14 13:46:41.614  3168  3364 D TrafficStats: tagSocket(118) with statsTag=0x8001, statsUid=-1
+12-14 13:46:41.614  3183  3244 D TrafficStats: tagSocket(82) with statsTag=0x8001, statsUid=-1
+12-14 13:46:41.618  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:41.618  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:41.618  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:41.618  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:41.618  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:41.618  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:41.621   397   397 I RanchuHwc: logCompositionFallbackIfChanged: layer 12 CompositionType fallback from 2 to 1
+12-14 13:46:41.621   397   397 I RanchuHwc: logCompositionFallbackIfChanged: layer 13 CompositionType fallback from 2 to 1
+12-14 13:46:41.621   397   397 I RanchuHwc: logCompositionFallbackIfChanged: layer 14 CompositionType fallback from 2 to 1
+12-14 13:46:41.621   397   397 I RanchuHwc: logCompositionFallbackIfChanged: layer 17 CompositionType fallback from 2 to 1
+12-14 13:46:41.621   397   397 I RanchuHwc: logCompositionFallbackIfChanged: layer 18 CompositionType fallback from 3 to 1
+12-14 13:46:41.621  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:41.629   571  1059 E IPCThreadState: Binder transaction failure. id: 156997, BR_*: 29189, error: -22 (Invalid argument)
+12-14 13:46:41.630  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:41.630  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:41.630  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:41.630  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:41.630  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:41.632   571  1059 W Process : Unable to open /proc/2581/status
+12-14 13:46:41.641  1204  1204 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=7, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity }
+12-14 13:46:41.650  3494  3494 I Process : Sending signal. PID: 3494 SIG: 9
+12-14 13:46:41.650  1204  1204 I TopTaskTracker: onTaskRemoved: taskId=8
+12-14 13:46:41.650  1204  1204 I TopTaskTracker: onTaskRemoved: taskId=8
+12-14 13:46:41.652   436   436 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-14 13:46:41.668   374   374 I Zygote  : Process 3494 exited due to signal 9 (Killed)
+12-14 13:46:41.668  1204  1204 D StatsLog: LAUNCHER_ONRESUME
+12-14 13:46:41.669   571   604 I libprocessgroup: Removed cgroup /sys/fs/cgroup/uid_10207/pid_3494
+12-14 13:46:41.674   571  1542 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: AppSearch 0-state cache not available, fallback to AGA
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: java.util.concurrent.CompletionException: java.util.NoSuchElementException: No value present
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:308)
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:323)
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:684)
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:67)
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:144)
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$CEk3q8sDAQVhU3rQwVueB8FAj_M(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:1)
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:22)
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: 	at android.os.Looper.loop(Looper.java:317)
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: 	at java.util.Optional.get(Optional.java:143)
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:28)
+12-14 13:46:41.675  1204  2021 D OneSearchSuggestProvider: 	... 8 more
+12-14 13:46:41.676  1204  2021 D OneSearchSuggestProvider: Established or reuse existing binder channel authority=com.google.android.googlequicksearchbox
+12-14 13:46:41.676  1204  1243 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-14 13:46:41.678  1478  1627 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-14 13:46:41.678  1478  1627 I AiAiEcho: EchoTargets: 
+12-14 13:46:41.678  1478  1627 I AiAiEcho: Filtered by AiAi flag check: 
+12-14 13:46:41.678  1478  1627 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:41.678  1478  1627 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-14 13:46:41.678  1478  1627 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-14 13:46:41.678  1478  1627 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-14 13:46:41.687  1204  1204 D SsBaseTemplateCard: No text view can be set up
+12-14 13:46:41.687  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:41.687  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:41.687  1204  1204 D SsBaseTemplateCard: Passed-in item info is null
+12-14 13:46:41.687  1204  1204 I SsBaseTemplateCard: Secondary card pane is null
+12-14 13:46:41.689  3168  3364 W DynamiteModule: Local module descriptor class for com.google.android.gms.providerinstaller.dynamite not found.
+12-14 13:46:41.690  1271  3083 W ProviderHelper: Unknown dynamite feature providerinstaller.dynamite
+12-14 13:46:41.691  3168  3364 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:0 and remote module com.google.android.gms.providerinstaller.dynamite:0
+12-14 13:46:41.691  3168  3364 W ProviderInstaller: Failed to load providerinstaller module: No acceptable module com.google.android.gms.providerinstaller.dynamite found. Local version is 0 and remote version is 0.
+12-14 13:46:41.691   951  1100 D EGL_emulation: app_time_stats: avg=607.47ms min=3.03ms max=4046.53ms count=8
+12-14 13:46:41.692  3168  3364 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/org.apache.http.legacy.jar
+12-14 13:46:41.693  3168  3364 D nativeloader: Configuring clns-9 for other apk /system/framework/com.android.media.remotedisplay.jar. target_sdk_version=34, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/arm64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-14 13:46:41.693  3168  3364 D nativeloader: Configuring clns-10 for other apk /system/framework/com.android.location.provider.jar. target_sdk_version=34, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/arm64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-14 13:46:41.693  3168  3364 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-14 13:46:41.693  3168  3364 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-14 13:46:41.694   571   689 I ImeTracker: com.google.android.apps.nexuslauncher:2da444f3: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-14 13:46:41.694   571   689 I ImeTracker: com.google.android.apps.nexuslauncher:2da444f3: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-14 13:46:41.695  3168  3364 D nativeloader: Configuring product-clns-11 for unbundled product apk /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk. target_sdk_version=34, uses_libraries=, library_path=/product/priv-app/PrebuiltGmsCore/lib/arm64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/arm64-v8a:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms:/product/lib64:/system/product/lib64
+12-14 13:46:41.699  1427  1427 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-14 13:46:41.700  3168  3364 D nativeloader: Load /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/arm64-v8a/libconscrypt_gmscore_jni.so using ns product-clns-11 from class loader (caller=/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!classes3.dex): ok
+12-14 13:46:41.701  3168  3364 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 305 native methods...
+12-14 13:46:41.702   436   436 E BpTransactionCompletedListener: Failed to transact (-32)
+12-14 13:46:41.703  1427  1427 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-14 13:46:41.703  1427  1427 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-14 13:46:41.703  1427  1427 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-14 13:46:41.704  1427  1427 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-14 13:46:41.705  3168  3364 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
+12-14 13:46:41.714   571   596 W InputManager-JNI: Input channel object 'ff8e913 Splash Screen dev.devdrop.proof.update (client)' was disposed without first being removed with the input manager!
+12-14 13:46:41.742  1204  1204 I TopTaskTracker: onTaskRemoved: taskId=9
+12-14 13:46:41.742  1204  1204 I TopTaskTracker: onTaskRemoved: taskId=9
+12-14 13:46:41.758  1456  1456 W MediaProvider: WorkProfileOwnerApps cache is empty
+12-14 13:46:41.758  1456  1456 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@6f24707[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 13:46:41.758  1456  1456 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@6f24707[Locked by thread main]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 13:46:41.758  1456  1456 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@6f24707[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 13:46:41.760  1498  1498 I GsaVoiceInteractionSrv: (REDACTED) O received %s
+12-14 13:46:41.762  1498  1498 I GsaVoiceInteractionSrv: (REDACTED) O received %s
+12-14 13:46:41.762  1498  1498 I GsaVoiceInteractionSrv: (REDACTED) O received %s
+12-14 13:46:41.764   571   871 I ConnectivityService: Update score for net 100 : +EVER_EVALUATED
+12-14 13:46:41.765   571   871 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 1]
+12-14 13:46:41.765   951   951 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-14 13:46:41.768   951   951 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-14 13:46:41.776   951   951 D ControlsListingControllerImpl: ServiceConfig reloaded, count: 0
+12-14 13:46:41.778   571  3524 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-14 13:46:41.779   571  3524 I EGL_emulation: Opening libGLESv2_emulation.so
+12-14 13:46:41.781   571  3524 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-14 13:46:41.782   571  3524 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-14 13:46:41.784  1568  1572 I earchbox:search: Background concurrent mark compact GC freed 30MB AllocSpace bytes, 32(1256KB) LOS objects, 49% free, 16MB/32MB, paused 124us,529us total 103.558ms
+12-14 13:46:41.794   951  1052 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@e9d021a
+12-14 13:46:41.795  1568  1574 W earchbox:search: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~qA-EiTzm4la0Vzk_3ZOqgA==/com.google.android.webview-jo4tzsuv6kfnuJr94rMNwg==/WebViewGoogle.apk' with 2 weak references
+12-14 13:46:41.799  1271  2004 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_REMOVED [CONTEXT service_id=17 ]
+12-14 13:46:41.805  1271  2005 I FontLog : Package dev.devdrop.proof.update has no metadata [CONTEXT service_id=132 ]
+12-14 13:46:41.812  1568  2144 W SearchServiceCore: Abort, client detached.
+12-14 13:46:41.812  1568  2144 W SearchServiceCore: Abort, client detached.
+12-14 13:46:41.812  1568  2144 W SearchServiceCore: Abort, client detached.
+12-14 13:46:41.812  1568  2144 W SearchServiceCore: Abort, client detached.
+12-14 13:46:41.812  1568  2144 W SearchServiceCore: Abort, client detached.
+12-14 13:46:41.812  1568  2144 W SearchServiceCore: Abort, client detached.
+12-14 13:46:41.812  1568  2144 W SearchServiceCore: Abort, client detached.
+12-14 13:46:41.813  1568  2144 W SearchServiceCore: Abort, client detached.
+12-14 13:46:41.813  1568  2144 W SearchServiceCore: Abort, client detached.
+12-14 13:46:41.819  1522  2333 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.PACKAGE_ADDED
+12-14 13:46:41.819  1522  2333 I Auth    : [SupervisedAccountIntentOperation] This operation is disabled
+12-14 13:46:41.820  1522  2333 V Backup  : [PhotosPackagedAddedIO] Flag is disabled.
+12-14 13:46:41.850   373  3538 I resolv  : GetAddrInfoHandler::run: {100 786532 100 983140 10144 0}
+12-14 13:46:41.851   373  3539 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 13:46:41.851   373  3540 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 13:46:41.862  1522  2173 W SQLiteLog: (28) double-quoted string literal: "dev.devdrop.proof.update"
+12-14 13:46:41.866  1478  2020 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:46:41.869  1478  2020 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:46:41.869  1478  2020 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:46:41.870  1478  2020 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:46:41.871  1478  2020 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:46:41.871  1478  2020 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:46:41.872  1478  2020 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:46:41.873  1478  2020 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:46:41.873  1478  2020 I AiAiTextClassifier: [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+12-14 13:46:41.875  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk' with 1 weak references
+12-14 13:46:41.875  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/Velvet/Velvet.apk' with 1 weak references
+12-14 13:46:41.876  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Camera2/Camera2.apk' with 1 weak references
+12-14 13:46:41.876  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~wjbf6FOFhY0rE7LQ2rGKZA==/com.android.chrome-d_UAWiqbi9xfd2GwlsxzlA==/Chrome.apk' with 1 weak references
+12-14 13:46:41.876  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~1AZTyG3ejLIm9VWm_v5vpA==/com.google.android.trichromelibrary_636771932-m5Q_IKqutZrlVc6KP0nzmQ==/TrichromeLibrary.apk' with 1 weak references
+12-14 13:46:41.876  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/SettingsGoogle/SettingsGoogle.apk' with 1 weak references
+12-14 13:46:41.876  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '/product/overlay/SettingsGoogle__sdk_gphone64_arm64__auto_generated_rro_product.apk' with 1 weak references
+12-14 13:46:41.876  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Drive/Drive.apk' with 1 weak references
+12-14 13:46:41.876  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Maps/Maps.apk' with 1 weak references
+12-14 13:46:41.876  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/PrebuiltBugle/PrebuiltBugle.apk' with 1 weak references
+12-14 13:46:41.876  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Photos/Photos.apk' with 1 weak references
+12-14 13:46:41.876  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/YouTubeMusicPrebuilt/YouTubeMusicPrebuilt.apk' with 1 weak references
+12-14 13:46:41.876  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk' with 1 weak references
+12-14 13:46:41.876  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/GoogleContacts/GoogleContacts.apk' with 1 weak references
+12-14 13:46:41.876  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PrebuiltDeskClockGoogle/PrebuiltDeskClockGoogle.apk' with 1 weak references
+12-14 13:46:41.876  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/GoogleDialer/GoogleDialer.apk' with 1 weak references
+12-14 13:46:41.876  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PrebuiltGmail/PrebuiltGmail.apk' with 1 weak references
+12-14 13:46:41.876  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/YouTube/YouTube.apk' with 1 weak references
+12-14 13:46:41.876  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/Stk/Stk.apk' with 1 weak references
+12-14 13:46:41.877  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/SafetyHubPrebuilt/SafetyHubPrebuilt.apk' with 1 weak references
+12-14 13:46:41.877  1522  1528 W gle.android.gms: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle.apk' with 1 weak references
+12-14 13:46:41.967   373  2387 I resolv  : res_nsend: used send_dg 255 terrno: 0
+12-14 13:46:41.968   373  2387 I resolv  : doQuery: rcode=0, ancount=8, return value=255
+12-14 13:46:41.975   373  2388 I resolv  : res_nsend: used send_dg 159 terrno: 0
+12-14 13:46:41.976   373  2388 I resolv  : doQuery: rcode=0, ancount=8, return value=159
+12-14 13:46:41.977  1427  2383 D TrafficStats: tagSocket(139) with statsTag=0xffffffff, statsUid=-1
+12-14 13:46:41.994   373  2416 I resolv  : res_nsend: used send_dg 260 terrno: 0
+12-14 13:46:41.994   373  2818 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb40000758ac62c50
+12-14 13:46:41.994   373  2818 I resolv  : doQuery: rcode=0, ancount=8, return value=260
+12-14 13:46:41.994   373  2416 I resolv  : doQuery: rcode=0, ancount=8, return value=260
+12-14 13:46:41.994   373  3053 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb40000758ac62c50
+12-14 13:46:41.994   373  3053 I resolv  : doQuery: rcode=0, ancount=8, return value=260
+12-14 13:46:41.994   373  3441 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb40000758ac62c50
+12-14 13:46:41.994   373  3441 I resolv  : doQuery: rcode=0, ancount=8, return value=260
+12-14 13:46:42.092   373  2417 I resolv  : res_nsend: used send_dg 164 terrno: 0
+12-14 13:46:42.092   373  3442 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb40000752ac674b0
+12-14 13:46:42.092   373  3442 I resolv  : doQuery: rcode=0, ancount=8, return value=164
+12-14 13:46:42.092   373  3054 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb40000752ac674b0
+12-14 13:46:42.092   373  3054 I resolv  : doQuery: rcode=0, ancount=8, return value=164
+12-14 13:46:42.092   373  2819 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb40000752ac674b0
+12-14 13:46:42.092   373  2819 I resolv  : doQuery: rcode=0, ancount=8, return value=164
+12-14 13:46:42.093   373  2417 I resolv  : doQuery: rcode=0, ancount=8, return value=164
+12-14 13:46:42.093  1522  1874 D TrafficStats: tagSocket(5) with statsTag=0x30001803, statsUid=-1
+12-14 13:46:42.094   373   418 E NetdUpdatable: Unsupported protocol: 1
+12-14 13:46:42.094  1522  1874 I TrafficStats: tagSocketFd(5, 805312515, -1) failed with errno-93
+12-14 13:46:42.094  1271  2121 D TrafficStats: tagSocket(192) with statsTag=0x1203, statsUid=10144
+12-14 13:46:42.094  2075  2376 D TrafficStats: tagSocket(117) with statsTag=0x1803, statsUid=10144
+12-14 13:46:42.097  1271  2121 D TrafficStats: tagSocket(239) with statsTag=0x1203, statsUid=10144
+12-14 13:46:42.098  2075  2376 D TrafficStats: tagSocket(120) with statsTag=0x1803, statsUid=10144
+12-14 13:46:42.106   373  3438 I resolv  : res_nsend: used send_dg 63 terrno: 0
+12-14 13:46:42.106   373  3438 I resolv  : doQuery: rcode=0, ancount=1, return value=63
+12-14 13:46:42.106  1271  2121 D TrafficStats: tagSocket(167) with statsTag=0x6001, statsUid=10144
+12-14 13:46:42.189   571   616 I incfs-dataloaderconnector: Reported status back to IncrementalService. DataLoaderId=3, status=0
+12-14 13:46:42.227  1271  2121 D TrafficStats: tagSocket(240) with statsTag=0x6001, statsUid=10144
+12-14 13:46:42.282   373  2769 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:46:42.350  1271  2121 D TrafficStats: tagSocket(242) with statsTag=0x1203, statsUid=10144
+12-14 13:46:42.350  2075  2376 D TrafficStats: tagSocket(121) with statsTag=0x1803, statsUid=10144
+12-14 13:46:42.408  1271  2121 D TrafficStats: tagSocket(235) with statsTag=0x6001, statsUid=10144
+12-14 13:46:42.422   373  2835 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:46:42.426   373  2836 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:46:42.556  1506  1506 D CompatChangeReporter: Compat change id reported: 311402873; UID 10093; state: ENABLED
+12-14 13:46:42.556  1506  1506 D CompatChangeReporter: Compat change id reported: 323349338; UID 10093; state: ENABLED
+12-14 13:46:42.567   373   420 I netd    : tetherGetStats() -> {[]} <0.88ms>
+12-14 13:46:42.630  3072  3125 D WM-NetworkStateTracker: Network capabilities changed: [ Transports: WIFI Capabilities: NOT_METERED&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_ROAMING&FOREGROUND&NOT_CONGESTED&NOT_SUSPENDED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED LinkUpBandwidth>=12000Kbps LinkDnBandwidth>=30000Kbps TransportInfo: <SSID: <unknown ssid>, BSSID: 02:00:00:00:00:00, MAC: 02:00:00:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 18Mbps, Tx Link speed: 18Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: -1, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: -1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none><none>MLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>> SignalStrength: -50 UnderlyingNetworks: Null]
+12-14 13:46:42.631  1271  1751 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-14 13:46:42.631  1271  1751 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+12-14 13:46:42.795   373  2967 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:46:42.802   373  2968 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:46:42.820   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 13:46:42.820   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 13:46:42.820   571   871 D InetDiagMessage: Destroyed live tcp sockets for uids={10152} in 0ms
+12-14 13:46:42.820   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 13:46:42.821   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 13:46:42.821   571   871 D InetDiagMessage: Destroyed live tcp sockets for uids={20152} in 1ms
+12-14 13:46:42.855  1522  1699 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-14 13:46:42.858  1522  1699 I Icing   : Indexing done com.google.android.gms-apps
+12-14 13:46:42.858  1522  1699 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-14 13:46:42.860  1522  1699 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-14 13:46:42.860  1522  1699 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-14 13:46:42.860  1522  1699 I Icing   : Indexing done com.google.android.gms-apps
+12-14 13:46:42.862  1522  1699 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-14 13:46:42.862  1522  1699 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-14 13:46:43.073  1427  1427 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, true)
+12-14 13:46:43.073  1427  1427 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-14 13:46:43.073  1427  1427 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-14 13:46:43.075  1427  1427 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-14 13:46:43.092  1427  1433 W putmethod.latin: Cleared Reference was only reachable from finalizer (only reported once)
+12-14 13:46:43.107  1427  1435 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2024022600_2[2]
+12-14 13:46:43.107  1427  1435 W SP      : File ref is being finalized but wasn't closed, file: main_en_us_2024022600_2[2]
+12-14 13:46:43.165   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 13:46:43.166   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 13:46:43.166   571   871 D InetDiagMessage: Destroyed live tcp sockets for uids={10114} in 1ms
+12-14 13:46:43.166   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 13:46:43.166   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 13:46:43.166   571   871 D InetDiagMessage: Destroyed live tcp sockets for uids={20114} in 0ms
+12-14 13:46:43.554  1427  1724 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():120 Create keyboard group manager listenable future in fxu
+12-14 13:46:43.555  1427  1427 I NetworkInfoNotification: NetworkInfoNotification$Listener.onReceive():107 onNetworkAvailable: networkState = NON_METERED, isAirplaneModeOn = false
+12-14 13:46:43.555  1427  1723 I EmojifyExtensionImpl: EmojifyExtensionImpl.onCreate():599 Creating Emojify extension ehb@3416f97.
+12-14 13:46:43.555  1427  1723 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():83 parseKeyboardGroupDef() 2132214040 -> 0_resource_name_obfuscated : WaitTime = 1 ms : RunTime = 1 ms
+12-14 13:46:43.556  1427  1427 I NetworkInfoNotification: NetworkInfoNotification$Listener.onReceive():107 onNetworkAvailable: networkState = NON_METERED, isAirplaneModeOn = false
+12-14 13:46:43.558  1427  1777 I NetworkInfoNotification: NetworkInfoNotification$Listener.onReceive():107 onNetworkAvailable: networkState = NON_METERED, isAirplaneModeOn = false
+12-14 13:46:43.560  1427  1707 I Environment: Environment.isPackageInstalled():234 com.bitstrips.imoji is not installed
+12-14 13:46:43.561  1427  1707 W AndroidCreativeStickerFetcherFactory: AndroidCreativeStickerFetcherFactory.createFetcher():19 Empty host or api key
+12-14 13:46:43.567  1153  1153 D BootBroadcastReceiver: refresh periodic job from action=com.android.settings.battery.action.PERIODIC_JOB_RECHECK
+12-14 13:46:43.568  1153  1156 W ndroid.settings: Missing inline cache for void com.android.settings.fuelgauge.batteryusage.bugreport.BatteryUsageLogUtils.writeLog(android.content.Context, com.android.settings.fuelgauge.BatteryUsageHistoricalLogEntry$Action, java.lang.String)
+12-14 13:46:43.569  1153  1153 D PeriodicJobManager: schedule next alarm job at Dec 14, 2026, 14:00:00
+12-14 13:46:43.589  1153  1159 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk' with 1 weak references
+12-14 13:46:43.589  1153  1159 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/DevicePersonalizationPrebuiltPixel2021-aiai_20240329.00_RC16/DevicePersonalizationPrebuiltPixel2021-aiai_20240329.00_RC16.apk' with 1 weak references
+12-14 13:46:43.589  1153  1159 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/WellbeingPrebuilt/WellbeingPrebuilt.apk' with 1 weak references
+12-14 13:46:43.589  1153  1159 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/Traceur/Traceur.apk' with 1 weak references
+12-14 13:46:43.589  1153  1159 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/SafetyHubPrebuilt/SafetyHubPrebuilt.apk' with 1 weak references
+12-14 13:46:43.589  1153  1159 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/GoogleTTS/GoogleTTS.apk' with 1 weak references
+12-14 13:46:43.589  1153  1159 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/app/AccessibilityMenu/AccessibilityMenu.apk' with 1 weak references
+12-14 13:46:43.589  1153  1159 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '/product/overlay/AccessibilityMenu__sdk_gphone64_arm64__auto_generated_rro_product.apk' with 1 weak references
+12-14 13:46:43.589  1153  1159 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/talkback/talkback.apk' with 1 weak references
+12-14 13:46:43.589  1153  1159 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/EmulatorTalkBackOverlay/EmulatorTalkBackOverlay.apk' with 1 weak references
+12-14 13:46:43.590  1153  1159 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/AndroidAutoStubPrebuilt/AndroidAutoStubPrebuilt.apk' with 1 weak references
+12-14 13:46:43.590  1153  1159 W ndroid.settings: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.extservices/priv-app/GoogleExtServices@350820300/GoogleExtServices.apk' with 1 weak references
+12-14 13:46:43.624   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 13:46:43.624   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 13:46:43.624   571   871 D InetDiagMessage: Destroyed live tcp sockets for uids={10145} in 0ms
+12-14 13:46:43.624   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 13:46:43.624   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 13:46:43.624   571   871 D InetDiagMessage: Destroyed live tcp sockets for uids={20145} in 1ms
+12-14 13:46:43.625  1568  1881 W A       : CompleteServer request has failed and can't show offline suggestions.
+12-14 13:46:43.625  1568  1881 W A       : kotlinx.coroutines.dt: Timed out waiting for 2000 ms
+12-14 13:46:43.625  1568  1881 W A       : 	at kotlinx.coroutines.du.run(PG:42)
+12-14 13:46:43.625  1568  1881 W A       : 	at com.google.apps.tiktok.f.y.run(PG:3)
+12-14 13:46:43.625  1568  1881 W A       : 	at com.google.apps.tiktok.tracing.fk.run(PG:24)
+12-14 13:46:43.625  1568  1881 W A       : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-14 13:46:43.625  1568  1881 W A       : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-14 13:46:43.625  1568  1881 W A       : 	at com.google.common.n.c.c.run(PG:50)
+12-14 13:46:43.625  1568  1881 W A       : 	at com.google.android.libraries.k.e.run(PG:8)
+12-14 13:46:43.625  1568  1881 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-14 13:46:43.625  1568  1881 W A       : 	at com.google.android.libraries.k.d.b.run(PG:74)
+12-14 13:46:43.626  1204  2626 E OneSearchSuggestProvider: Unable to get suggestions from AGA
+12-14 13:46:43.626  1204  2626 E OneSearchSuggestProvider: io.grpc.StatusRuntimeException: CANCELLED
+12-14 13:46:43.626  1204  2626 E OneSearchSuggestProvider: 	at k3.e.a(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:77)
+12-14 13:46:43.626  1204  2626 E OneSearchSuggestProvider: 	at i3.l.b(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:43)
+12-14 13:46:43.626  1204  2626 E OneSearchSuggestProvider: 	at i3.l.a(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:27)
+12-14 13:46:43.626  1204  2626 E OneSearchSuggestProvider: 	at i3.z.run(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:7)
+12-14 13:46:43.626  1204  2626 E OneSearchSuggestProvider: 	at i3.m2.run(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:19)
+12-14 13:46:43.626  1204  2626 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 13:46:43.626  1204  2626 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 13:46:43.626  1204  2626 E OneSearchSuggestProvider: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 13:46:43.627  1204  1204 D SearchTargetUtil: query= size=0
+12-14 13:46:43.680  1568  1744 W A       : CompleteServer request has failed and can't show offline suggestions.
+12-14 13:46:43.680  1568  1744 W A       : kotlinx.coroutines.dt: Timed out waiting for 2000 ms
+12-14 13:46:43.680  1568  1744 W A       : 	at kotlinx.coroutines.du.run(PG:42)
+12-14 13:46:43.680  1568  1744 W A       : 	at com.google.apps.tiktok.f.y.run(PG:3)
+12-14 13:46:43.680  1568  1744 W A       : 	at com.google.apps.tiktok.tracing.fk.run(PG:24)
+12-14 13:46:43.680  1568  1744 W A       : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-14 13:46:43.680  1568  1744 W A       : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-14 13:46:43.680  1568  1744 W A       : 	at com.google.common.n.c.c.run(PG:50)
+12-14 13:46:43.680  1568  1744 W A       : 	at com.google.android.libraries.k.e.run(PG:8)
+12-14 13:46:43.680  1568  1744 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-14 13:46:43.680  1568  1744 W A       : 	at com.google.android.libraries.k.d.b.run(PG:74)
+12-14 13:46:43.681  1204  2626 E OneSearchSuggestProvider: Unable to get suggestions from AGA
+12-14 13:46:43.681  1204  2626 E OneSearchSuggestProvider: io.grpc.StatusRuntimeException: CANCELLED
+12-14 13:46:43.681  1204  2626 E OneSearchSuggestProvider: 	at k3.e.a(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:77)
+12-14 13:46:43.681  1204  2626 E OneSearchSuggestProvider: 	at i3.l.b(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:43)
+12-14 13:46:43.681  1204  2626 E OneSearchSuggestProvider: 	at i3.l.a(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:27)
+12-14 13:46:43.681  1204  2626 E OneSearchSuggestProvider: 	at i3.z.run(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:7)
+12-14 13:46:43.681  1204  2626 E OneSearchSuggestProvider: 	at i3.m2.run(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:19)
+12-14 13:46:43.681  1204  2626 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 13:46:43.681  1204  2626 E OneSearchSuggestProvider: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 13:46:43.681  1204  2626 E OneSearchSuggestProvider: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 13:46:43.682  1204  1204 D SearchTargetUtil: query= size=0
+12-14 13:46:43.778   373  2034 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:46:43.779   373  2033 I resolv  : res_nsend: used send_dg 0 terrno: 110
+12-14 13:46:43.780  1067  1067 W DnsResolver: resNetworkResult:android.system.ErrnoException: resNetworkResult failed: ETIMEDOUT (Connection timed out)
+12-14 13:46:43.780  1067  1067 W DnsResolver: resNetworkResult:android.system.ErrnoException: resNetworkResult failed: ETIMEDOUT (Connection timed out)
+12-14 13:46:43.781  1067  2032 D NetworkMonitor/100: PROBE_DNS connectivitycheck.gstatic.com 10012ms FAIL in type ADDRCONFIG android.net.DnsResolver$DnsException: android.system.ErrnoException: resNetworkResult failed: ETIMEDOUT (Connection timed out)
+12-14 13:46:43.785  1067  2031 D NetworkMonitor/100: PROBE_DNS www.google.com 10019ms FAIL in type ADDRCONFIG android.net.DnsResolver$DnsException: android.system.ErrnoException: resNetworkResult failed: ETIMEDOUT (Connection timed out)
+12-14 13:46:43.788   373  3547 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+12-14 13:46:43.788   373  3548 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 13:46:43.788   373  3549 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 13:46:43.795   373  3550 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+12-14 13:46:43.795   373  3551 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 13:46:43.795   373  3551 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb40000758ac63190
+12-14 13:46:43.795   373  3551 I resolv  : doQuery: rcode=0, ancount=8, return value=256
+12-14 13:46:43.795   373  3552 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 13:46:43.836  2993  3553 D ProfileInstaller: Installing profile for com.google.android.configupdater
+12-14 13:46:43.931   373  3554 I resolv  : GetAddrInfoHandler::run: {100 262244 100 983140 10143 0}
+12-14 13:46:43.932   373  3556 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 13:46:43.933   373  3556 I resolv  : resolv_cache_lookup: Waiting for previous request
+12-14 13:46:43.933   373  3555 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 13:46:43.933   373  3555 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0xb40000758ac63190
+12-14 13:46:43.933   373  3555 I resolv  : doQuery: rcode=0, ancount=8, return value=256
+12-14 13:46:43.994  1271  2080 I NearbySharing: FastInitiation warming period has ended [CONTEXT service_id=194 ]
+12-14 13:46:44.558  1568  1758 W A       : Account id is not cached
+12-14 13:46:44.558  1568  1758 W A       : Account id is not cached
+12-14 13:46:44.558  1568  1758 W A       : Account id is not cached
+12-14 13:46:44.558  1568  1758 W A       : Account id is not cached
+12-14 13:46:44.559  1568  1758 W A       : Account id is not cached
+12-14 13:46:44.561  1568  1758 W A       : Account id is not cached
+12-14 13:46:44.717  1271  2768 E WakeLock: GCM_HB_ALARM release without a matched acquire!
+12-14 13:46:44.717  1271  2768 W WakeLock: GCM_HB_ALARM counter does not exist
+12-14 13:46:44.718  1271  2768 I AlarmManager: setExactAndAllowWhileIdle [name: GCM_CONN_ALARM type: 2 triggerAtMillis: 44590]
+12-14 13:46:45.118  1522  2723 W SingleHostAsyncVerifier: Error performing check:  [CONTEXT service_id=244 ]
+12-14 13:46:45.118  1522  2723 W SingleHostAsyncVerifier: gbzz: DEADLINE_EXCEEDED: Deadline CallOptions will be exceeded in 7.920254709s. 
+12-14 13:46:45.118  1522  2723 W SingleHostAsyncVerifier: 	at gbzy.h(:com.google.android.gms@242335038@24.23.35 (190400-646585959):3)
+12-14 13:46:45.118  1522  2723 W SingleHostAsyncVerifier: 	at anbi.u(:com.google.android.gms@242335038@24.23.35 (190400-646585959):29)
+12-14 13:46:45.118  1522  2723 W SingleHostAsyncVerifier: 	at anbi.f(:com.google.android.gms@242335038@24.23.35 (190400-646585959):57)
+12-14 13:46:45.118  1522  2723 W SingleHostAsyncVerifier: 	at dhgf.a(:com.google.android.gms@242335038@24.23.35 (190400-646585959):39)
+12-14 13:46:45.118  1522  2723 W SingleHostAsyncVerifier: 	at dhfi.c(:com.google.android.gms@242335038@24.23.35 (190400-646585959):7)
+12-14 13:46:45.118  1522  2723 W SingleHostAsyncVerifier: 	at dhfi.a(:com.google.android.gms@242335038@24.23.35 (190400-646585959):3)
+12-14 13:46:45.118  1522  2723 W SingleHostAsyncVerifier: 	at ajis.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):5)
+12-14 13:46:45.118  1522  2723 W SingleHostAsyncVerifier: 	at angs.c(:com.google.android.gms@242335038@24.23.35 (190400-646585959):50)
+12-14 13:46:45.118  1522  2723 W SingleHostAsyncVerifier: 	at angs.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):76)
+12-14 13:46:45.118  1522  2723 W SingleHostAsyncVerifier: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 13:46:45.118  1522  2723 W SingleHostAsyncVerifier: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 13:46:45.118  1522  2723 W SingleHostAsyncVerifier: 	at anmg.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):8)
+12-14 13:46:45.118  1522  2723 W SingleHostAsyncVerifier: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 13:46:45.120  1522  2443 W SingleHostAsyncVerifier: Error performing check:  [CONTEXT service_id=244 ]
+12-14 13:46:45.120  1522  2443 W SingleHostAsyncVerifier: gbzz: DEADLINE_EXCEEDED: Deadline CallOptions will be exceeded in 7.845658333s. 
+12-14 13:46:45.120  1522  2443 W SingleHostAsyncVerifier: 	at gbzy.h(:com.google.android.gms@242335038@24.23.35 (190400-646585959):3)
+12-14 13:46:45.120  1522  2443 W SingleHostAsyncVerifier: 	at anbi.u(:com.google.android.gms@242335038@24.23.35 (190400-646585959):29)
+12-14 13:46:45.120  1522  2443 W SingleHostAsyncVerifier: 	at anbi.f(:com.google.android.gms@242335038@24.23.35 (190400-646585959):57)
+12-14 13:46:45.120  1522  2443 W SingleHostAsyncVerifier: 	at dhgf.a(:com.google.android.gms@242335038@24.23.35 (190400-646585959):39)
+12-14 13:46:45.120  1522  2443 W SingleHostAsyncVerifier: 	at dhfi.c(:com.google.android.gms@242335038@24.23.35 (190400-646585959):7)
+12-14 13:46:45.120  1522  2443 W SingleHostAsyncVerifier: 	at dhfi.a(:com.google.android.gms@242335038@24.23.35 (190400-646585959):3)
+12-14 13:46:45.120  1522  2443 W SingleHostAsyncVerifier: 	at ajis.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):5)
+12-14 13:46:45.120  1522  2443 W SingleHostAsyncVerifier: 	at angs.c(:com.google.android.gms@242335038@24.23.35 (190400-646585959):50)
+12-14 13:46:45.120  1522  2443 W SingleHostAsyncVerifier: 	at angs.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):76)
+12-14 13:46:45.120  1522  2443 W SingleHostAsyncVerifier: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 13:46:45.120  1522  2443 W SingleHostAsyncVerifier: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 13:46:45.120  1522  2443 W SingleHostAsyncVerifier: 	at anmg.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):8)
+12-14 13:46:45.120  1522  2443 W SingleHostAsyncVerifier: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 13:46:45.224  1271  2297 W SemanticLocation: [Settings] Failed to getPlaceIndexCacheEncryptionKey [CONTEXT service_id=173 ]
+12-14 13:46:45.224  1271  2297 W SemanticLocation: java.util.concurrent.TimeoutException: Waited 10000 milliseconds (plus 1 milliseconds, 97755 nanoseconds delay) for etvv@463684e[status=PENDING, info=[function=[ddbg@26f5d6f]]]
+12-14 13:46:45.224  1271  2297 W SemanticLocation: 	at etvr.get(:com.google.android.gms@242335038@24.23.35 (190400-646585959):52)
+12-14 13:46:45.224  1271  2297 W SemanticLocation: 	at ddcb.R(:com.google.android.gms@242335038@24.23.35 (190400-646585959):27)
+12-14 13:46:45.224  1271  2297 W SemanticLocation: 	at ddov.s(:com.google.android.gms@242335038@24.23.35 (190400-646585959):10)
+12-14 13:46:45.224  1271  2297 W SemanticLocation: 	at ddov.i(:com.google.android.gms@242335038@24.23.35 (190400-646585959):17)
+12-14 13:46:45.224  1271  2297 W SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.k(:com.google.android.gms@242335038@24.23.35 (190400-646585959):13)
+12-14 13:46:45.224  1271  2297 W SemanticLocation: 	at ddnv.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):1322)
+12-14 13:46:45.224  1271  2297 W SemanticLocation: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-14 13:46:45.224  1271  2297 W SemanticLocation: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-14 13:46:45.224  1271  2297 W SemanticLocation: 	at angs.c(:com.google.android.gms@242335038@24.23.35 (190400-646585959):50)
+12-14 13:46:45.224  1271  2297 W SemanticLocation: 	at angs.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):76)
+12-14 13:46:45.224  1271  2297 W SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 13:46:45.224  1271  2297 W SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 13:46:45.224  1271  2297 W SemanticLocation: 	at anmg.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):8)
+12-14 13:46:45.224  1271  2297 W SemanticLocation: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 13:46:45.224  1271  2193 W .gms.persistent: Long monitor contention with owner lowpool[7] (2297) at byte[] ddcb.R()(:com.google.android.gms@242335038@24.23.35 (190400-646585959):53) waiters=0 in etyx ddbg.a(java.lang.Object) for 9.991s
+12-14 13:46:45.240  1271  2297 W SemanticLocation: Failed to load ttl file, clearing index [CONTEXT service_id=173 ]
+12-14 13:46:45.251   373   420 I netd    : tetherGetStats() -> {[]} <0.62ms>
+12-14 13:46:45.260  1271  1278 W .gms.persistent: Missing inline cache for void com.google.android.location.internal.server.GoogleLocationChimeraService.a(android.content.Intent, boolean)
+12-14 13:46:45.260  1271  1278 W .gms.persistent: Missing inline cache for void com.google.android.location.internal.server.GoogleLocationChimeraService.a(android.content.Intent, boolean)
+12-14 13:46:45.261  1271  2297 D nativeloader: Load /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/arm64-v8a/libgeller_jni_lite_lib.so using ns product-clns-9 from class loader (caller=/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!classes6.dex): ok
+12-14 13:46:45.264  1271  2297 W SemanticLocation: [MDD] ModelBundleMetadata: File not found: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/default_model_bundle_metadata.pb: open failed: ENOENT (No such file or directory) [CONTEXT service_id=173 ]
+12-14 13:46:45.264  1271  2297 W SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/default_model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at java.io.FileInputStream.<init>(FileInputStream.java:179)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:774)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at ddho.k(:com.google.android.gms@242335038@24.23.35 (190400-646585959):5)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at ddhd.d(:com.google.android.gms@242335038@24.23.35 (190400-646585959):19)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at ddhd.<init>(:com.google.android.gms@242335038@24.23.35 (190400-646585959):13)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at ddov.j(:com.google.android.gms@242335038@24.23.35 (190400-646585959):18)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at ddov.h(:com.google.android.gms@242335038@24.23.35 (190400-646585959):184)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at ddov.b(:com.google.android.gms@242335038@24.23.35 (190400-646585959):8)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.m(:com.google.android.gms@242335038@24.23.35 (190400-646585959):91)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.p(:com.google.android.gms@242335038@24.23.35 (190400-646585959):248)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.h(:com.google.android.gms@242335038@24.23.35 (190400-646585959):69)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at ddnv.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):743)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at angs.c(:com.google.android.gms@242335038@24.23.35 (190400-646585959):50)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at angs.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):97)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at anmg.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):8)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:8591)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-14 13:46:45.264  1271  2297 W SemanticLocation: 	... 23 more
+12-14 13:46:45.265  1271  2297 W SemanticLocation: [MDD] ModelBundleMetadata: File not found: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory) [CONTEXT service_id=173 ]
+12-14 13:46:45.265  1271  2297 W SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at java.io.FileInputStream.<init>(FileInputStream.java:179)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:774)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at ddho.k(:com.google.android.gms@242335038@24.23.35 (190400-646585959):5)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at ddhd.c(:com.google.android.gms@242335038@24.23.35 (190400-646585959):65)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at ddhd.<init>(:com.google.android.gms@242335038@24.23.35 (190400-646585959):16)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at ddov.j(:com.google.android.gms@242335038@24.23.35 (190400-646585959):18)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at ddov.h(:com.google.android.gms@242335038@24.23.35 (190400-646585959):184)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at ddov.b(:com.google.android.gms@242335038@24.23.35 (190400-646585959):8)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.m(:com.google.android.gms@242335038@24.23.35 (190400-646585959):91)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.p(:com.google.android.gms@242335038@24.23.35 (190400-646585959):248)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at com.google.android.gms.semanticlocation.service.SemanticLocationChimeraService.h(:com.google.android.gms@242335038@24.23.35 (190400-646585959):69)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at ddnv.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):743)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at angs.c(:com.google.android.gms@242335038@24.23.35 (190400-646585959):50)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at angs.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):97)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at anmg.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):8)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:8591)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-14 13:46:45.265  1271  2297 W SemanticLocation: 	... 23 more
+12-14 13:46:45.274   373  2968 I resolv  : res_nsend: used send_dg 168 terrno: 0
+12-14 13:46:45.274   373  2968 I resolv  : doQuery: rcode=0, ancount=8, return value=168
+12-14 13:46:45.275  1271  2297 D nativeloader: Load /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/arm64-v8a/libsemanticlocation_inference_jni.so using ns product-clns-9 from class loader (caller=/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!classes3.dex): ok
+12-14 13:46:45.278  1522  2173 I GmsDebugLogger: [53] +tflite_dynamite:-1
+12-14 13:46:45.278  1271  2297 W SemanticLocation: [MDD] ModelBundleMetadata: File not found: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory) [CONTEXT service_id=173 ]
+12-14 13:46:45.278  1271  2297 W SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at java.io.FileInputStream.<init>(FileInputStream.java:179)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at android.app.ContextImpl.openFileInput(ContextImpl.java:774)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at android.content.ContextWrapper.openFileInput(ContextWrapper.java:251)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at ddho.k(:com.google.android.gms@242335038@24.23.35 (190400-646585959):5)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at ddhd.c(:com.google.android.gms@242335038@24.23.35 (190400-646585959):65)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at ddop.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):20)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at angs.c(:com.google.android.gms@242335038@24.23.35 (190400-646585959):50)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at angs.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):97)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at anmg.run(:com.google.android.gms@242335038@24.23.35 (190400-646585959):8)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at java.lang.Thread.run(Thread.java:1012)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at libcore.io.Linux.open(Native Method)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at android.app.ActivityThread$AndroidOs.open(ActivityThread.java:8591)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-14 13:46:45.278  1271  2297 W SemanticLocation: 	... 14 more
+12-14 13:46:45.604   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 13:46:45.605   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 13:46:45.605   571   871 D InetDiagMessage: Destroyed live tcp sockets for uids={10171} in 1ms
+12-14 13:46:45.635  3072  3125 D WM-NetworkStateTracker: Network capabilities changed: [ Transports: WIFI Capabilities: NOT_METERED&INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_ROAMING&FOREGROUND&NOT_CONGESTED&NOT_SUSPENDED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED LinkUpBandwidth>=12000Kbps LinkDnBandwidth>=30000Kbps TransportInfo: <SSID: <unknown ssid>, BSSID: 02:00:00:00:00:00, MAC: 02:00:00:00:00:00, IP: /10.0.2.16, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 1Mbps, Tx Link speed: 1Mbps, Max Supported Tx Link speed: 54Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Frequency: 2437MHz, Net ID: -1, Metered hint: false, score: 60, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: -1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none><none>MLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>> SignalStrength: -50 UnderlyingNetworks: Null]
+12-14 13:46:45.636  1271  1742 I ChimeraSrvcProxy: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl
+12-14 13:46:45.636  1271  1742 W .gms.persistent: Large reply transaction of 1056768 bytes, interface descriptor , code 1
+12-14 13:46:45.681   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 13:46:45.682   571   871 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 13:46:45.682   571   871 D InetDiagMessage: Destroyed live tcp sockets for uids={10113} in 1ms
+12-14 13:46:45.728  1568  1568 I BgTaskExecutorImpl: (REDACTED) Starting %s background task %s.
+12-14 13:46:45.734  1568  2144 W SearchServiceCore: Abort, client detached.
+12-14 13:46:45.734  1568  2144 W SearchServiceCore: Abort, client detached.
+12-14 13:46:45.740   571   864 W FileUtils: Failed to chmod(/data/misc/apexdata/com.android.wifi/WifiConfigStoreSoftAp.xml, 384): 
+12-14 13:46:45.740   571   864 W FileUtils: android.system.ErrnoException: chmod failed: ENOENT (No such file or directory)
+12-14 13:46:45.740   571   864 W FileUtils: 	at libcore.io.Linux.chmod(Native Method)
+12-14 13:46:45.740   571   864 W FileUtils: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:165)
+12-14 13:46:45.740   571   864 W FileUtils: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:83)
+12-14 13:46:45.740   571   864 W FileUtils: 	at android.system.Os.chmod(Os.java:119)
+12-14 13:46:45.740   571   864 W FileUtils: 	at com.android.server.wifi.util.FileUtils.chmod(FileUtils.java:44)
+12-14 13:46:45.740   571   864 W FileUtils: 	at com.android.server.wifi.WifiConfigStore$StoreFile.writeBufferedRawData(WifiConfigStore.java:864)
+12-14 13:46:45.740   571   864 W FileUtils: 	at com.android.server.wifi.WifiConfigStore.writeBufferedData(WifiConfigStore.java:431)
+12-14 13:46:45.740   571   864 W FileUtils: 	at com.android.server.wifi.WifiConfigStore.write(WifiConfigStore.java:386)
+12-14 13:46:45.740   571   864 W FileUtils: 	at com.android.server.wifi.WifiConfigManager.writeBufferedData(WifiConfigManager.java:3866)
+12-14 13:46:45.740   571   864 W FileUtils: 	at com.android.server.wifi.WifiConfigManager.-$$Nest$mwriteBufferedData(WifiConfigManager.java:0)
+12-14 13:46:45.740   571   864 W FileUtils: 	at com.android.server.wifi.WifiConfigManager$1.onAlarm(WifiConfigManager.java:136)
+12-14 13:46:45.740   571   864 W FileUtils: 	at android.app.AlarmManager$ListenerWrapper.run(AlarmManager.java:375)
+12-14 13:46:45.740   571   864 W FileUtils: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-14 13:46:45.740   571   864 W FileUtils: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-14 13:46:45.740   571   864 W FileUtils: 	at com.android.server.wifi.RunnerHandler.dispatchMessage(RunnerHandler.java:124)
+12-14 13:46:45.740   571   864 W FileUtils: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-14 13:46:45.740   571   864 W FileUtils: 	at android.os.Looper.loop(Looper.java:317)
+12-14 13:46:45.740   571   864 W FileUtils: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-14 13:46:45.744   571   864 W FileUtils: Failed to chmod(/data/misc_ce/0/apexdata/com.android.wifi/WifiConfigStoreNetworkSuggestions.xml, 384): 
+12-14 13:46:45.744   571   864 W FileUtils: android.system.ErrnoException: chmod failed: ENOENT (No such file or directory)
+12-14 13:46:45.744   571   864 W FileUtils: 	at libcore.io.Linux.chmod(Native Method)
+12-14 13:46:45.744   571   864 W FileUtils: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:165)
+12-14 13:46:45.744   571   864 W FileUtils: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:83)
+12-14 13:46:45.744   571   864 W FileUtils: 	at android.system.Os.chmod(Os.java:119)
+12-14 13:46:45.744   571   864 W FileUtils: 	at com.android.server.wifi.util.FileUtils.chmod(FileUtils.java:44)
+12-14 13:46:45.744   571   864 W FileUtils: 	at com.android.server.wifi.WifiConfigStore$StoreFile.writeBufferedRawData(WifiConfigStore.java:864)
+12-14 13:46:45.744   571   864 W FileUtils: 	at com.android.server.wifi.WifiConfigStore.writeBufferedData(WifiConfigStore.java:435)
+12-14 13:46:45.744   571   864 W FileUtils: 	at com.android.server.wifi.WifiConfigStore.write(WifiConfigStore.java:386)
+12-14 13:46:45.744   571   864 W FileUtils: 	at com.android.server.wifi.WifiConfigManager.writeBufferedData(WifiConfigManager.java:3866)
+12-14 13:46:45.744   571   864 W FileUtils: 	at com.android.server.wifi.WifiConfigManager.-$$Nest$mwriteBufferedData(WifiConfigManager.java:0)
+12-14 13:46:45.744   571   864 W FileUtils: 	at com.android.server.wifi.WifiConfigManager$1.onAlarm(WifiConfigManager.java:136)
+12-14 13:46:45.744   571   864 W FileUtils: 	at android.app.AlarmManager$ListenerWrapper.run(AlarmManager.java:375)
+12-14 13:46:45.744   571   864 W FileUtils: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-14 13:46:45.744   571   864 W FileUtils: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-14 13:46:45.744   571   864 W FileUtils: 	at com.android.server.wifi.RunnerHandler.dispatchMessage(RunnerHandler.java:124)
+12-14 13:46:45.744   571   864 W FileUtils: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-14 13:46:45.744   571   864 W FileUtils: 	at android.os.Looper.loop(Looper.java:317)
+12-14 13:46:45.744   571   864 W FileUtils: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-14 13:46:45.746   571   864 D WifiConfigStore: Writing to stores completed in 9 ms.
+12-14 13:46:46.328  1153  1153 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@0@com.android.settings>
+12-14 13:46:46.437  3168  3476 V ClearcutMetricXmitter: Transmission is done.

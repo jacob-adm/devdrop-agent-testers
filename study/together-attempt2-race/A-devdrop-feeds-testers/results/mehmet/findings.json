@@ -1,0 +1,14 @@
+{
+  "score": 1,
+  "reproduced": "unclear",
+  "evidence": ["02", "03", "04"],
+  "note": "bug_report.md was not found, so no reported steps were done. The app crashed on 2 of 2 launches (NumberFormatException \"hourly\"); unknown whether this is the reported bug.",
+  "issues": [
+    {
+      "title": "App crashes on launch: NumberFormatException for \"hourly\" in Main.onCreate",
+      "severity": "blocker",
+      "screen": "Launch",
+      "screens": ["02", "03", "04"]
+    }
+  ]
+}

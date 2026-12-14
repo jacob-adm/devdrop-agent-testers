@@ -1,0 +1,14 @@
+{
+  "score": 1,
+  "reproduced": "yes",
+  "evidence": ["02", "03"],
+  "note": "Tapped the app icon once after the update to versionCode 2; it closed at launch with NumberFormatException for \"hourly\" (Main.onCreate). Layout and text fields could not be tested.",
+  "issues": [
+    {
+      "title": "App closes at launch after updating to versionCode 2 (NumberFormatException: \"hourly\")",
+      "severity": "blocker",
+      "screen": "Launch",
+      "screens": ["02", "03"]
+    }
+  ]
+}
