@@ -1,0 +1,56 @@
+devdrop 0.5.0 on macOS 26.7.3, 2026-12-14T18:03Z
+
+$ devdrop devices --to android
+ID             NAME           PLATFORM  KIND      MAKER   MODEL               OS           STATE
+emulator-5554  devdrop_api35  android   emulator  Google  sdk_gphone64_arm64  15 (API 35)  ready
+emulator-5556  devdrop_api37  android   emulator  Google  sdk_gphone64_arm64  17 (API 37)  ready
+[exit 0]
+
+## 1. One build on every device: install, open, screenshot, log
+$ devdrop install apks/hello.apk --to android --clean --launch --screenshot out/shots/hello --logs out/logs/hello
+ok       emulator-5556 devdrop_api37  launch  (5.7s)
+         log: out/logs/hello/emulator-5556.log
+         screenshot: out/shots/hello/emulator-5556.png
+ok       emulator-5554 devdrop_api35  launch  (5.7s)
+         log: out/logs/hello/emulator-5554.log
+         screenshot: out/shots/hello/emulator-5554.png
+2 ok, 0 skipped, 0 failed
+[exit 0]
+
+## 2. An app that dies right after launch
+$ devdrop install apks/crash.apk --to android --clean --launch --logs out/logs/crash
+failed   emulator-5554 devdrop_api35  running: app exited within 5s: java.lang.RuntimeException: crash at launch  (5.4s)
+         log: out/logs/crash/emulator-5554.log
+failed   emulator-5556 devdrop_api37  running: app exited within 5s: java.lang.RuntimeException: crash at launch  (5.4s)
+         log: out/logs/crash/emulator-5556.log
+0 ok, 0 skipped, 2 failed
+[exit 1]
+
+## 3. A crash that only appears when the new build is installed over the old one
+$ devdrop install apks/update-old.apk --to android --clean --launch --logs out/logs/update-old
+ok       emulator-5554 devdrop_api35  launch  (5.5s)
+         log: out/logs/update-old/emulator-5554.log
+ok       emulator-5556 devdrop_api37  launch  (5.5s)
+         log: out/logs/update-old/emulator-5556.log
+2 ok, 0 skipped, 0 failed
+[exit 0]
+
+$ devdrop install apks/update-new.apk --to android --launch --logs out/logs/update-new
+failed   emulator-5554 devdrop_api35  running: app exited within 5s: java.lang.NumberFormatException: For input string: "hourly"  (5.5s)
+         log: out/logs/update-new/emulator-5554.log
+failed   emulator-5556 devdrop_api37  running: app exited within 5s: java.lang.NumberFormatException: For input string: "hourly"  (5.6s)
+         log: out/logs/update-new/emulator-5556.log
+0 ok, 0 skipped, 2 failed
+[exit 1]
+
+## 3b. Control: the same new build on a clean install starts normally
+$ devdrop install apks/update-new.apk --to android --clean --launch --screenshot out/shots/update-new-clean --logs out/logs/update-new-clean
+ok       emulator-5554 devdrop_api35  launch  (5.7s)
+         log: out/logs/update-new-clean/emulator-5554.log
+         screenshot: out/shots/update-new-clean/emulator-5554.png
+ok       emulator-5556 devdrop_api37  launch  (5.8s)
+         log: out/logs/update-new-clean/emulator-5556.log
+         screenshot: out/shots/update-new-clean/emulator-5556.png
+2 ok, 0 skipped, 0 failed
+[exit 0]
+

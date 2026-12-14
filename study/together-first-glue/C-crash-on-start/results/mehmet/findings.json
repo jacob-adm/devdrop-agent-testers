@@ -1,0 +1,9 @@
+{
+  "score": 0,
+  "reproduced": "yes",
+  "evidence": ["02", "03"],
+  "note": "Tapped the 'crash' icon in the app drawer; the app crashed at once with 'RuntimeException: crash at launch' (Main.java:6) and no screen appeared.",
+  "issues": [
+    {"title": "App crashes at launch (RuntimeException in Main.onCreate)", "severity": "blocker", "screen": "Launch", "screens": ["02", "03"]}
+  ]
+}

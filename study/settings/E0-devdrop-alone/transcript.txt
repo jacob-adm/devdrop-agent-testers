@@ -1,0 +1,17 @@
+$ devdrop install apks/settings-old.apk --to android --clean --launch --logs settings/E0-devdrop-alone/logs-old
+ok       emulator-5554 devdrop_api35  launch  (6.4s)
+         log: settings/E0-devdrop-alone/logs-old/emulator-5554.log
+1 ok, 0 skipped, 0 failed
+[exit 0]
+
+$ adb shell cat /data/data/dev.devdrop.proof.settings/shared_prefs/settings.xml   # what the app saved
+cat: /data/data/dev.devdrop.proof.settings/shared_prefs/settings.xml: No such file or directory
+[exit 1]
+
+$ devdrop install apks/settings-new.apk --to android --launch --screenshot settings/E0-devdrop-alone/shots --logs settings/E0-devdrop-alone/logs-new
+ok       emulator-5554 devdrop_api35  launch  (6.4s)
+         log: settings/E0-devdrop-alone/logs-new/emulator-5554.log
+         screenshot: settings/E0-devdrop-alone/shots/emulator-5554.png
+1 ok, 0 skipped, 0 failed
+[exit 0]
+

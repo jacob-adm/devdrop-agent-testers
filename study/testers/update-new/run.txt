@@ -1,0 +1,10 @@
+fresh emulator: 0 third-party packages before install
+Package read from the APK (differs from app_id)
+Performing Streamed Install
+Success
+Night mode: yes
+mehmet: finished (24 turns, $0.18)
+trace: 6 steps, 0 typed texts kept apart, 0 commands left out
+trace: 3 taps: 3 by name, 0 by id, 0 by position, 0 at a place inside the element
+Agent finished (exit 0),       23 files
+[run_agent.sh exit 0]

@@ -1,0 +1,22 @@
+0	screen	results/mehmet/01.xml	1080	2400
+1797273637	adb	shell	input	tap	910	1970
+0	screen	results/mehmet/02.xml	1080	2400
+0	screen	results/mehmet/03.xml	1080	2400
+1797273650	adb	shell	input	tap	240	370
+0	screen	results/mehmet/04.xml	1080	2400
+1797273653	adb	shell	input	tap	440	515
+0	screen	results/mehmet/05.xml	1080	2400
+1797273658	adb	shell	input	swipe	540	1800	540	600	400
+0	screen	results/mehmet/06.xml	1080	2400
+1797273660	adb	shell	input	swipe	540	1300	540	1300	1200
+0	screen	results/mehmet/07.xml	1080	2400
+1797273667	keyboard	hidden
+1797273667	adb	shell	input	keyevent	KEYCODE_BACK
+0	screen	results/mehmet/08.xml	1080	2400
+1797273673	adb	shell	input	tap	910	1970
+0	screen	results/mehmet/09.xml	1080	2400
+0	screen	results/mehmet/10.xml	1080	2400
+1797273677	adb	shell	input	keyevent	KEYCODE_APP_SWITCH
+0	screen	results/mehmet/11.xml	1080	2400
+1797273688	adb	shell	input	tap	540	1200
+0	screen	results/mehmet/12.xml	1080	2400

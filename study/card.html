@@ -1,0 +1,52 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}
+body{margin:0;width:1200px;height:1500px;background:#0d1117;color:#e6edf3;font:18px/1.35 -apple-system,Helvetica,sans-serif;padding:40px 44px}
+h1{font-size:38px;line-height:1.15;margin:0 0 8px;letter-spacing:-.5px}
+h1 .dd{color:#7ee787} h1 .mat{color:#d2a8ff}
+.lede{color:#8b949e;font-size:19px;margin-bottom:26px}
+table{width:100%;border-collapse:separate;border-spacing:8px;margin:0 -8px}
+th{font-size:17px;padding:10px 12px;border-radius:8px;color:#0d1117;text-align:left}
+th.t{background:none;color:#8b949e;padding-left:0}
+th.dd{background:#7ee787} th.mat{background:#d2a8ff} th.both{background:linear-gradient(90deg,#7ee787,#d2a8ff)}
+td{vertical-align:top;background:#161b22;border-radius:8px;padding:12px 14px;font-size:16px;width:25%}
+td.t{background:none;padding-left:0;font-weight:600;font-size:18px;color:#f0f6fc}
+.y,.n,.x{font-weight:700;font-size:19px;display:block;margin-bottom:4px}
+.y{color:#7ee787} .n{color:#ff7b72} .x{color:#6e7681}
+q{font-family:Menlo,monospace;font-size:13.5px;color:#c9d1d9;quotes:none;display:block}
+small{color:#8b949e;font-size:14px;display:block;margin-top:4px}
+.flow{margin:22px 0 18px;font:600 17px -apple-system,Helvetica,sans-serif;display:flex;align-items:center;gap:8px;flex-wrap:nowrap}
+.flow span{padding:7px 11px;border-radius:6px;color:#0d1117;white-space:nowrap}
+.f1{background:#7ee787} .f2{background:#e3b341} .f3{background:#d2a8ff}
+.shots{display:flex;gap:26px;align-items:flex-start}
+figure{margin:0;width:240px} figure img{width:240px;border-radius:10px;border:2px solid #30363d;display:block}
+figcaption{font-size:14.5px;color:#c9d1d9;margin-top:7px;line-height:1.3}
+figcaption b{color:#f0f6fc}
+.side{flex:1;font-size:15px;color:#8b949e;line-height:1.45;padding-top:4px}
+.side b{color:#c9d1d9}
+</style></head><body>
+<h1><span class="dd">devdrop</span> + <span class="mat">mobile-agent-testers</span>:<br>the same apps, each tool alone, then together</h1>
+<div class="lede">Android emulators, 14 Dec 2026. Text in <span style="font-family:Menlo,monospace;color:#c9d1d9">this font</span> is copied from the runs' own output.</div>
+<table>
+<tr><th class="t">Test app</th><th class="dd">devdrop alone</th><th class="mat">mobile-agent-testers alone</th><th class="both">together</th></tr>
+<tr><td class="t">Crashes on start</td>
+ <td><span class="y">✓ caught</span><q>app exited within 5s: java.lang.RuntimeException: crash at launch</q><small>both emulators</small></td>
+ <td><span class="y">✓ caught</span><q>App crashes at launch, every time tried (blocker)</q></td>
+ <td><span class="y">✓ reproduced</span><q>"reproduced": "yes"</q><small>from devdrop's bug report</small></td></tr>
+<tr><td class="t">Crashes only after updating over the old version</td>
+ <td><span class="y">✓ caught</span><q>NumberFormatException: For input string: "hourly"</q><small>both emulators; the same build on a clean install: ok</small></td>
+ <td><span class="n">✗ missed</span><q>no crashes or errors were logged</q><small>its emulator starts empty: no old version to update</small></td>
+ <td><span class="y">✓ reproduced</span><q>"reproduced": "yes"</q><small>control, same report on a phone that never had the old version: <q style="display:inline">"unclear"</q>, no crash, and the install looked fresh to it, not an update</small></td></tr>
+<tr><td class="t">Only text hidden on Android 15</td>
+ <td><span class="x">not checked</span><small>devdrop checks that the app keeps running, not what it shows</small></td>
+ <td><span class="y">✓ caught</span><q>The screen's only content, "update 2.0", cannot be seen (blocker)</q></td>
+ <td><span class="x">nothing to hand over</span><q>devdrop reported no failure: nothing to reproduce</q><small>devdrop passed it, so only the agent finds this</small></td></tr>
+</table>
+<div class="flow">Together:
+ <span class="f1">devdrop --json</span>→<span class="f2">45-line script</span>→<span class="f2">bug_report.md</span>→<span class="f3">testers' reproduce mode</span>→<span class="f3">"Reproduced: yes"</span></div>
+<div class="shots">
+ <figure><img src="card-crash.png"><figcaption><b>Crash on start.</b> The agent's screenshot: "crash keeps stopping" (the persona's phone is in Turkish).</figcaption></figure>
+ <figure><img src="card-hidden.png"><figcaption><b>Hidden text.</b> The app runs, but its only text, "update 2.0", can't be seen.</figcaption></figure>
+ <figure><img src="card-reproduced.png"><figcaption><b>Together.</b> devdrop found the update crash and put the old version back. Their script installed the update, the agent opened it: "update-new keeps stopping".</figcaption></figure>
+ <div class="side"><b>How it ran.</b> devdrop 0.5.0 on two emulators (Android 15, 17). mobile-agent-testers at commit 9c921cb: its own run_agent.sh, unmodified, on this Mac with a wiped Android 15 emulator, persona "mehmet", Sonnet, $0.82 for the five agent runs shown.<br><br><b>Built for this demo:</b> the test apps and the glue script. The hidden text is a bug in my test app.<br><br><b>Not shown:</b> a fourth test, where the agent's typing in an old version was meant to set up an update crash for devdrop. It was not caught: the agent cleared the field before it finished. It is in the full record, with two earlier attempts.</div>
+</div>
+</body></html>

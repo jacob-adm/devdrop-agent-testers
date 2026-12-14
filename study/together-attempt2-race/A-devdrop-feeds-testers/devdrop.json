@@ -1,0 +1,32 @@
+{
+  "results": [
+    {
+      "installed": {
+        "version_code": 2,
+        "cert_ids": [
+          "5d2d679a"
+        ]
+      },
+      "running": true,
+      "log": "together/A-devdrop-feeds-testers/devdrop-logs/emulator-5554.log",
+      "id": "emulator-5554",
+      "name": "devdrop_api35",
+      "platform": "android",
+      "kind": "emulator",
+      "manufacturer": "Google",
+      "model": "sdk_gphone64_arm64",
+      "os_version": "15",
+      "api": 35,
+      "page_size": 4096,
+      "result": "ok",
+      "stage": "launch",
+      "reason": "",
+      "warnings": [],
+      "seconds": 5.7,
+      "artifact": "apks/update-new.apk"
+    }
+  ],
+  "ok": 1,
+  "skipped": 0,
+  "failed": 0
+}

@@ -1,0 +1,10 @@
+{
+  "score": 3,
+  "issues": [
+    {"title": "Content area stays light in dark theme", "severity": "major", "screen": "Main", "screens": ["03", "04", "05", "06", "07", "09", "10", "12"]},
+    {"title": "Screen text is in English on a tr-TR phone", "severity": "major", "screen": "Main", "screens": ["03", "04", "05", "06", "07", "09", "10", "12"]},
+    {"title": "Settings screen has no controls; the refresh interval cannot be changed (confirm whether intended)", "severity": "major", "screen": "Main", "screens": ["03", "04", "05", "06", "07"]},
+    {"title": "Placeholder app name 'settings-new' and default Android icon", "severity": "minor", "screen": "Launcher and Main", "screens": ["01", "02", "03", "11"]},
+    {"title": "Grey body text looks faint, like disabled text (contrast not measured)", "severity": "cosmetic", "screen": "Main", "screens": ["03", "12"]}
+  ]
+}

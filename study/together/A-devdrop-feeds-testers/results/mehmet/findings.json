@@ -1,0 +1,10 @@
+{
+  "score": 1,
+  "reproduced": "yes",
+  "evidence": ["03", "04"],
+  "note": "Opened the updated app (versionCode 2) from the launcher: it crashed with NumberFormatException \"hourly\", and crashed again on a second launch with the 'keeps stopping' dialog.",
+  "issues": [
+    {"title": "App crashes at every launch after updating to versionCode 2 (NumberFormatException: \"hourly\")", "severity": "blocker", "screen": "Launch", "screens": ["02", "03", "04"]},
+    {"title": "Launcher shows 'update-new' with the default Android icon", "severity": "cosmetic", "screen": "Launcher", "screens": ["02", "04"]}
+  ]
+}

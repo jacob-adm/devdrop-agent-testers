@@ -1,0 +1,4 @@
+#!/bin/zsh
+# Their agent's `claude -p`, without the operator's own CLAUDE.md, hooks and settings.
+unset CLAUDECODE
+exec /opt/homebrew/bin/claude --setting-sources project "$@"

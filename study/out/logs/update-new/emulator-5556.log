@@ -1,0 +1,689 @@
+--------- beginning of main
+12-14 13:04:10.839  1033  1098 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=151 windowingMode=1 user=0 lastActiveTime=268945] null, [id=150 windowingMode=1 user=0 lastActiveTime=274470] null, [id=152 windowingMode=1 user=0 lastActiveTime=279966] null]
+12-14 13:04:10.839   645   655 I system_server: Background concurrent mark compact GC freed 16MB AllocSpace bytes, 23(516KB) LOS objects, 38% free, 38MB/62MB, paused 18.677ms,3.256ms total 231.598ms
+12-14 13:04:10.844   645   645 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 13:04:10.845   645   645 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 13:04:10.845   645   645 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 13:04:10.845   645   645 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 13:04:10.846   499   750 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0xb40000756d62edf0) with descriptor: '(not cached)'
+12-14 13:04:10.856  5760  5760 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-14 13:04:10.867  5760  5760 D nativeloader: Configuring clns-9 for other apk /data/app/~~FKnr3bwARdX-6K78RlpiYg==/dev.devdrop.proof.update-CbpTEwA05EJ1T1N3f9TQIg==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~FKnr3bwARdX-6K78RlpiYg==/dev.devdrop.proof.update-CbpTEwA05EJ1T1N3f9TQIg==/lib/arm64, permitted_path=/data:/mnt/expand:/data/user/0/dev.devdrop.proof.update
+12-14 13:04:10.868  5760  5760 D CompatChangeReporter: Compat change id reported: 202956589; UID 10245; state: ENABLED
+12-14 13:04:10.875  5760  5760 V GraphicsEnvironment: Currently set values for:
+12-14 13:04:10.875  5760  5760 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-14 13:04:10.875  5760  5760 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-14 13:04:10.875  5760  5760 V GraphicsEnvironment: dev.devdrop.proof.update is not listed in per-application setting
+12-14 13:04:10.875  5760  5760 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-14 13:04:10.876  5760  5760 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-14 13:04:10.892   501   501 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color,raw:cmd package resolve-activity --brief -c android.intent.category.LAUNCHER dev.devdrop.proof.update'
+12-14 13:04:10.898  5760  5760 D AndroidRuntime: Shutting down VM
+--------- beginning of crash
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: FATAL EXCEPTION: main
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: Process: dev.devdrop.proof.update, PID: 5760
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: java.lang.RuntimeException: Unable to start activity ComponentInfo{dev.devdrop.proof.update/dev.devdrop.proof.update.Main}
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4575)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4781)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:224)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:133)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:103)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:80)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3032)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at android.os.Handler.dispatchMessageImpl(Handler.java:142)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:397)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: Caused by: java.lang.NumberFormatException: For input string: "hourly"
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at java.lang.Integer.parseInt(Integer.java:779)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at java.lang.Integer.parseInt(Integer.java:895)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at dev.devdrop.proof.update.Main.onCreate(Main.java:6)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:9340)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:9318)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1543)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4559)
+12-14 13:04:10.898  5760  5760 E AndroidRuntime: 	... 14 more
+12-14 13:04:10.900  5760  5774 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-14 13:04:10.900  5760  5774 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-14 13:04:10.900  5760  5774 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-14 13:04:10.905  5760  5774 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-14 13:04:10.909  5760  5774 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-14 13:04:10.913  5760  5760 I Process : Sending signal. PID: 5760 SIG: 9
+12-14 13:04:10.919   645   981 E libbinder.IPCThreadState: Binder transaction failure. id: 291496, cmd: BR_DEAD_REPLY (29189), error: -22 (Invalid argument)
+12-14 13:04:10.919   645   981 W Process : Unable to open /proc/5704/status
+12-14 13:04:10.921   437   437 I Zygote  : Process 5760 exited due to signal 9 (Killed)
+12-14 13:04:10.927  1033  1033 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 13:04:10.927   645   677 I libprocessgroup: Removed cgroup /sys/fs/cgroup/apps/uid_10245/pid_5760
+12-14 13:04:10.929   501   501 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color,raw:am start -n dev.devdrop.proof.update/.Main'
+12-14 13:04:10.933  1033  1098 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=151 windowingMode=1 user=0 lastActiveTime=268945] null, [id=150 windowingMode=1 user=0 lastActiveTime=274470] null, [id=152 windowingMode=1 user=0 lastActiveTime=280079] null]
+12-14 13:04:10.941  5505  5505 D ViewRootImpl: Skipping stats log for color mode
+12-14 13:04:10.944   645   981 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10245, packageName = null, attributionTag = null, token = android.os.Binder@14cd158, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 13:04:10.947   907  1151 I incfs-mounts: [incfs] Loaded incremental-fs mount info: 4 instances, 8 mount points
+12-14 13:04:10.949   907  1153 D SplashScreenView: Build android.window.SplashScreenView{1f8282 V.E...... ......ID 0,0-0,0}
+12-14 13:04:10.949   907  1153 D SplashScreenView: Icon: view: android.widget.ImageView{9ba5d93 V.ED..... ......I. 0,0-0,0 #1020575 android:id/splashscreen_icon_view} drawable: com.android.wm.shell.startingsurface.SplashscreenIconDrawableFactory$ImmobileIconDrawable@f8ed1d0 size: 420
+12-14 13:04:10.949   907  1153 D SplashScreenView: Branding: view: android.view.View{a9ce5c9 G.ED..... ......I. 0,0-0,0 #1020574 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-14 13:04:10.956  1033  1033 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 13:04:10.956  5505  5505 I Surface : Creating surface for consumer unnamed-5505-1 with slotExpansion=1 for 64 slots
+12-14 13:04:10.957  5505  5505 I Surface : Creating surface for consumer VRI[Main]#1(BLAST Consumer)1 with slotExpansion=1 for 64 slots
+12-14 13:04:10.961   499   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 13:04:10.964   645  1114 W InputChannel-JNI: Channel already disposed.
+12-14 13:04:10.965   645   669 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10245, packageName = null, attributionTag = null, token = android.os.Binder@14cd158, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-14 13:04:10.965  1033  1033 D RecentsView: onTaskDisplayChanged: 153, new displayId = 0
+12-14 13:04:10.967  1033  1033 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 13:04:10.967  1033  1033 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 13:04:10.971   437   437 D Zygote  : Forked child process 5789
+12-14 13:04:10.974  5789  5789 I libprocessgroup: Created cgroup /sys/fs/cgroup/apps/uid_10245/pid_5789
+12-14 13:04:10.979  1032  1188 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+12-14 13:04:10.979  1032  1188 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+12-14 13:04:10.979  1032  1188 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-14 13:04:10.979  1032  1188 V SatelliteController: satelliteConfigParser is not ready
+12-14 13:04:10.979  1032  1188 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-14 13:04:10.980  1032  1188 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-14 13:04:10.980  1032  1188 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-14 13:04:10.980  1032  1188 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-14 13:04:10.980  1032  1188 V SatelliteController: satelliteConfigParser is not ready
+12-14 13:04:10.980  1032  1188 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-14 13:04:10.980  1032  1188 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-14 13:04:10.980  1032  1188 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-14 13:04:10.980  1032  1188 V SatelliteController: satelliteConfigParser is not ready
+12-14 13:04:10.980  1032  1188 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-14 13:04:10.980  1032  1188 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+12-14 13:04:10.980  1032  1188 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-14 13:04:10.980  1032  1188 V SatelliteController: satelliteConfigParser is not ready
+12-14 13:04:10.980  1032  1188 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-14 13:04:10.980  1032  1188 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-14 13:04:10.980  1032  1188 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-14 13:04:10.980  1032  1188 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-14 13:04:10.980  1032  1188 V SatelliteController: satelliteConfigParser is not ready
+12-14 13:04:10.980  1032  1188 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-14 13:04:10.980  1032  1188 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-14 13:04:10.980  1032  1188 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-14 13:04:10.980  1032  1188 V SatelliteController: satelliteConfigParser is not ready
+12-14 13:04:10.980  1032  1188 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-14 13:04:10.983   907  1151 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@7c9ed94
+12-14 13:04:10.985  5789  5789 I Zygote  : Process 5789 created for dev.devdrop.proof.update
+12-14 13:04:10.985  5789  5789 I op.proof.update: Using generational CollectorTypeCMC GC.
+12-14 13:04:10.992  5789  5789 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-14 13:04:11.000  5789  5789 D nativeloader: Configuring clns-9 for other apk /data/app/~~FKnr3bwARdX-6K78RlpiYg==/dev.devdrop.proof.update-CbpTEwA05EJ1T1N3f9TQIg==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~FKnr3bwARdX-6K78RlpiYg==/dev.devdrop.proof.update-CbpTEwA05EJ1T1N3f9TQIg==/lib/arm64, permitted_path=/data:/mnt/expand:/data/user/0/dev.devdrop.proof.update
+12-14 13:04:11.000  5789  5789 D CompatChangeReporter: Compat change id reported: 202956589; UID 10245; state: ENABLED
+12-14 13:04:11.009   907  1151 I Surface : Creating surface for consumer unnamed-907-27 with slotExpansion=1 for 64 slots
+12-14 13:04:11.009  5789  5789 V GraphicsEnvironment: Currently set values for:
+12-14 13:04:11.009  5789  5789 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-14 13:04:11.009  5789  5789 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-14 13:04:11.009  5789  5789 V GraphicsEnvironment: dev.devdrop.proof.update is not listed in per-application setting
+12-14 13:04:11.009  5789  5789 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-14 13:04:11.009   907  1151 I Surface : Creating surface for consumer VRI[update]#27(BLAST Consumer)27 with slotExpansion=1 for 64 slots
+12-14 13:04:11.010  5789  5789 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-14 13:04:11.023  5789  5789 D AndroidRuntime: Shutting down VM
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: FATAL EXCEPTION: main
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: Process: dev.devdrop.proof.update, PID: 5789
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: java.lang.RuntimeException: Unable to start activity ComponentInfo{dev.devdrop.proof.update/dev.devdrop.proof.update.Main}
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4575)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4781)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:224)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:133)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:103)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:80)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:3032)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at android.os.Handler.dispatchMessageImpl(Handler.java:142)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:397)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: Caused by: java.lang.NumberFormatException: For input string: "hourly"
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at java.lang.Integer.parseInt(Integer.java:779)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at java.lang.Integer.parseInt(Integer.java:895)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at dev.devdrop.proof.update.Main.onCreate(Main.java:6)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:9340)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at android.app.Activity.performCreate(Activity.java:9318)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1543)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4559)
+12-14 13:04:11.023  5789  5789 E AndroidRuntime: 	... 14 more
+12-14 13:04:11.049  5789  5802 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-14 13:04:11.049  5789  5802 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-14 13:04:11.053  5789  5802 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-14 13:04:11.058   645   800 D WifiConfigStore: Writing to stores completed in 13 ms.
+12-14 13:04:11.061  5789  5802 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-14 13:04:11.061  5789  5802 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-14 13:04:11.061   499   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 13:04:11.068  1581  5821 I Auth    : [SupervisedAccountIntentOperation] onHandleIntent: android.intent.action.PACKAGE_ADDED [CONTEXT service_id=42 ]
+12-14 13:04:11.070  1581  5815 I NearbyDiscovery: processGrantSlicePermission: dev.devdrop.proof.update [CONTEXT service_id=265 ]
+12-14 13:04:11.079  1237  5807 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_REMOVED [CONTEXT service_id=17 ]
+12-14 13:04:11.080  1237  5819 I ProximityAuth: [RecentAppsMediator] Package added: (user=UserHandle{0}) dev.devdrop.proof.update
+12-14 13:04:11.092   645   667 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@899fd87
+12-14 13:04:11.096  1581  5809 W SQLiteLog: (28) double-quoted string literal: "dev.devdrop.proof.update"
+12-14 13:04:11.099  1237  5820 I FontLog : Package dev.devdrop.proof.update has no metadata [CONTEXT service_id=132 ]
+12-14 13:04:11.105  1237  4203 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 280 [CONTEXT service_id=218 ]
+12-14 13:04:11.106  1658  1658 W MediaProvider: WorkProfileOwnerApps cache is empty
+12-14 13:04:11.106  1658  1658 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@774653a[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 13:04:11.106  1658  1658 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@774653a[Locked by thread main]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 13:04:11.107  1658  1658 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@774653a[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-14 13:04:11.109  1237  5829 I TapAndPay: deviceSupportsHce has detected emulator [CONTEXT service_id=79 ]
+12-14 13:04:11.114   645   667 I Surface : Creating surface for consumer unnamed-645-16 with slotExpansion=1 for 64 slots
+12-14 13:04:11.116  1033  1033 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 13:04:11.117   645   667 I Surface : Creating surface for consumer VRI[update]#2(BLAST Consumer)2 with slotExpansion=1 for 64 slots
+12-14 13:04:11.119   645  4645 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-14 13:04:11.122  1033  1098 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=151 windowingMode=1 user=0 lastActiveTime=268945] null, [id=150 windowingMode=1 user=0 lastActiveTime=280115] null, [id=153 windowingMode=1 user=0 lastActiveTime=280197] null]
+12-14 13:04:11.126  1237  5829 I TapAndPay: NfcAdapter is null while obtaining CardEmulation instance. [CONTEXT service_id=79 ]
+12-14 13:04:11.127   645  4645 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-14 13:04:11.127   645  4645 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-14 13:04:11.129  1237  5407 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 46 uptime_millis: 46 exec_start_elapsed_seconds: 280 [CONTEXT service_id=218 ]
+12-14 13:04:11.135  1704  2309 W AiAiBesties: providePipelineSetup: Error fetching APK Info for [com.google.android.apps.pixel.relationships].
+12-14 13:04:11.135  1704  2309 W AiAiBesties: android.content.pm.PackageManager$NameNotFoundException: com.google.android.apps.pixel.relationships
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:293)
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:253)
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:247)
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at jls.a(PG:36)
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at web.a(PG:98)
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at wei.p(PG:80)
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at wei.e(PG:7)
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at wdh.run(PG:5)
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at adyv.a(PG:3)
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at adxy.run(PG:19)
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at adyw.run(PG:5)
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:323)
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at mtj.run(PG:221)
+12-14 13:04:11.135  1704  2309 W AiAiBesties: 	at java.lang.Thread.run(Thread.java:1572)
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.googlequicksearchbox is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.search.assistant.verticals.ambient.standalone is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.gms is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.deskclock is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.wellbeing is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.messaging is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.maps is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.dialer is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.recorder is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin.dev is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin.canary is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.whatsapp is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested package jp.naver.line.android is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested package org.thoughtcrime.securesms is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.miphone.aiai.autofill.testapps.autofillapp is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.miphone.aiai.translate.testapps.chatapp is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.gm/com.google.android.gm.ConversationListActivityGmail is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.gm/com.google.android.gm.ComposeActivityGmail is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.android.chrome/com.google.android.apps.chrome.Main is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity is in the allowlist
+12-14 13:04:11.141  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.youtube/com.google.android.apps.youtube.app.watchwhile.WatchWhileActivity is in the allowlist
+12-14 13:04:11.142  1704  2309 W AiAiBesties: providePipelineSetup: Error fetching APK Info for [com.google.android.apps.pixel.relationships].
+12-14 13:04:11.142  1704  2309 W AiAiBesties: android.content.pm.PackageManager$NameNotFoundException: com.google.android.apps.pixel.relationships
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:293)
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:253)
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:247)
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at jls.a(PG:36)
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at web.a(PG:98)
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at wei.p(PG:80)
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at wei.e(PG:7)
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at wdh.run(PG:5)
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at adyv.a(PG:3)
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at adxy.run(PG:19)
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at adyw.run(PG:5)
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:323)
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at mtj.run(PG:221)
+12-14 13:04:11.142  1704  2309 W AiAiBesties: 	at java.lang.Thread.run(Thread.java:1572)
+12-14 13:04:11.162   499   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.googlequicksearchbox is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.search.assistant.verticals.ambient.standalone is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.gms is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.deskclock is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.wellbeing is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.messaging is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.maps is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.dialer is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.recorder is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin.dev is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin.canary is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.whatsapp is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested package jp.naver.line.android is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested package org.thoughtcrime.securesms is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.miphone.aiai.autofill.testapps.autofillapp is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.miphone.aiai.translate.testapps.chatapp is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.gm/com.google.android.gm.ConversationListActivityGmail is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.gm/com.google.android.gm.ComposeActivityGmail is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.android.chrome/com.google.android.apps.chrome.Main is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity is in the allowlist
+12-14 13:04:11.174  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.youtube/com.google.android.apps.youtube.app.watchwhile.WatchWhileActivity is in the allowlist
+12-14 13:04:11.175  1704  2309 W AiAiBesties: providePipelineSetup: Error fetching APK Info for [com.google.android.apps.pixel.relationships].
+12-14 13:04:11.175  1704  2309 W AiAiBesties: android.content.pm.PackageManager$NameNotFoundException: com.google.android.apps.pixel.relationships
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:293)
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:253)
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:247)
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at jls.a(PG:36)
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at web.a(PG:98)
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at wei.p(PG:80)
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at wei.e(PG:7)
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at wdh.run(PG:5)
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at adyv.a(PG:3)
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at adxy.run(PG:19)
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at adyw.run(PG:5)
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:323)
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at mtj.run(PG:221)
+12-14 13:04:11.175  1704  2309 W AiAiBesties: 	at java.lang.Thread.run(Thread.java:1572)
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.googlequicksearchbox is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.search.assistant.verticals.ambient.standalone is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.gms is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.deskclock is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.wellbeing is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.messaging is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.maps is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.dialer is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.recorder is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin.dev is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin.canary is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.whatsapp is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested package jp.naver.line.android is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested package org.thoughtcrime.securesms is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.miphone.aiai.autofill.testapps.autofillapp is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.miphone.aiai.translate.testapps.chatapp is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.gm/com.google.android.gm.ConversationListActivityGmail is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.gm/com.google.android.gm.ComposeActivityGmail is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.android.chrome/com.google.android.apps.chrome.Main is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity is in the allowlist
+12-14 13:04:11.175  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.youtube/com.google.android.apps.youtube.app.watchwhile.WatchWhileActivity is in the allowlist
+12-14 13:04:11.178  1704  2309 W AiAiBesties: providePipelineSetup: Error fetching APK Info for [com.google.android.apps.pixel.relationships].
+12-14 13:04:11.178  1704  2309 W AiAiBesties: android.content.pm.PackageManager$NameNotFoundException: com.google.android.apps.pixel.relationships
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:293)
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:253)
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:247)
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at jls.a(PG:36)
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at web.a(PG:98)
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at wei.p(PG:80)
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at wei.e(PG:7)
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at wdh.run(PG:5)
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at adyv.a(PG:3)
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at adxy.run(PG:19)
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at adyw.run(PG:5)
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:323)
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at mtj.run(PG:221)
+12-14 13:04:11.178  1704  2309 W AiAiBesties: 	at java.lang.Thread.run(Thread.java:1572)
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.googlequicksearchbox is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.search.assistant.verticals.ambient.standalone is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.gms is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.deskclock is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.wellbeing is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.messaging is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.maps is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.dialer is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.recorder is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin.dev is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin.canary is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.whatsapp is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested package jp.naver.line.android is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested package org.thoughtcrime.securesms is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.miphone.aiai.autofill.testapps.autofillapp is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.miphone.aiai.translate.testapps.chatapp is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.gm/com.google.android.gm.ConversationListActivityGmail is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.gm/com.google.android.gm.ComposeActivityGmail is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.android.chrome/com.google.android.apps.chrome.Main is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity is in the allowlist
+12-14 13:04:11.179  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.youtube/com.google.android.apps.youtube.app.watchwhile.WatchWhileActivity is in the allowlist
+12-14 13:04:11.183  1704  2309 W AiAiBesties: providePipelineSetup: Error fetching APK Info for [com.google.android.apps.pixel.relationships].
+12-14 13:04:11.183  1704  2309 W AiAiBesties: android.content.pm.PackageManager$NameNotFoundException: com.google.android.apps.pixel.relationships
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:293)
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:253)
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:247)
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at jls.a(PG:36)
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at web.a(PG:98)
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at wei.p(PG:80)
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at wei.e(PG:7)
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at wdh.run(PG:5)
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at adyv.a(PG:3)
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at adxy.run(PG:19)
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at adyw.run(PG:5)
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:323)
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at mtj.run(PG:221)
+12-14 13:04:11.183  1704  2309 W AiAiBesties: 	at java.lang.Thread.run(Thread.java:1572)
+12-14 13:04:11.184  1581  1581 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.auth.api.credentials.fido.autoenroll.CryptauthKeyAutoEnrollmentService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-14 13:04:11.184  1581  1581 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.auth.api.credentials.fido.autoenroll.CryptauthKeyAutoEnrollmentService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-14 13:04:11.184  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.googlequicksearchbox is in the allowlist
+12-14 13:04:11.184  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.search.assistant.verticals.ambient.standalone is in the allowlist
+12-14 13:04:11.184  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.gms is in the allowlist
+12-14 13:04:11.184  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.deskclock is in the allowlist
+12-14 13:04:11.184  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.wellbeing is in the allowlist
+12-14 13:04:11.184  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.messaging is in the allowlist
+12-14 13:04:11.184  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.maps is in the allowlist
+12-14 13:04:11.184  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.dialer is in the allowlist
+12-14 13:04:11.184  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.recorder is in the allowlist
+12-14 13:04:11.184  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin is in the allowlist
+12-14 13:04:11.184  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin.dev is in the allowlist
+12-14 13:04:11.184  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin.canary is in the allowlist
+12-14 13:04:11.185  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.whatsapp is in the allowlist
+12-14 13:04:11.185  1704  2309 I AiAiVC  : Centralized allowlist: requested package jp.naver.line.android is in the allowlist
+12-14 13:04:11.185  1704  2309 I AiAiVC  : Centralized allowlist: requested package org.thoughtcrime.securesms is in the allowlist
+12-14 13:04:11.185  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.miphone.aiai.autofill.testapps.autofillapp is in the allowlist
+12-14 13:04:11.185  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.miphone.aiai.translate.testapps.chatapp is in the allowlist
+12-14 13:04:11.185  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.gm/com.google.android.gm.ConversationListActivityGmail is in the allowlist
+12-14 13:04:11.185  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.gm/com.google.android.gm.ComposeActivityGmail is in the allowlist
+12-14 13:04:11.185  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.android.chrome/com.google.android.apps.chrome.Main is in the allowlist
+12-14 13:04:11.185  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity is in the allowlist
+12-14 13:04:11.185  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.youtube/com.google.android.apps.youtube.app.watchwhile.WatchWhileActivity is in the allowlist
+12-14 13:04:11.187  1237  5829 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.api.credentials.fido.autoenroll.CryptauthKeyAutoEnrollmentService started execution. cause:5 exec_start_elapsed_seconds: 280 [CONTEXT service_id=218 ]
+12-14 13:04:11.194  1704  2309 W AiAiBesties: providePipelineSetup: Error fetching APK Info for [com.google.android.apps.pixel.relationships].
+12-14 13:04:11.194  1704  2309 W AiAiBesties: android.content.pm.PackageManager$NameNotFoundException: com.google.android.apps.pixel.relationships
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:293)
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:253)
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:247)
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at jls.a(PG:36)
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at web.a(PG:98)
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at wei.p(PG:80)
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at wei.e(PG:7)
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at wdh.run(PG:5)
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at adyv.a(PG:3)
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at adxy.run(PG:19)
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at adyw.run(PG:5)
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:323)
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at mtj.run(PG:221)
+12-14 13:04:11.194  1704  2309 W AiAiBesties: 	at java.lang.Thread.run(Thread.java:1572)
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.googlequicksearchbox is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.search.assistant.verticals.ambient.standalone is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.gms is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.deskclock is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.wellbeing is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.messaging is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.maps is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.dialer is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.recorder is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin.dev is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin.canary is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.whatsapp is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested package jp.naver.line.android is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested package org.thoughtcrime.securesms is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.miphone.aiai.autofill.testapps.autofillapp is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.miphone.aiai.translate.testapps.chatapp is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.gm/com.google.android.gm.ConversationListActivityGmail is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.gm/com.google.android.gm.ComposeActivityGmail is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.android.chrome/com.google.android.apps.chrome.Main is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity is in the allowlist
+12-14 13:04:11.195  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.youtube/com.google.android.apps.youtube.app.watchwhile.WatchWhileActivity is in the allowlist
+12-14 13:04:11.196  1704  2309 W AiAiBesties: providePipelineSetup: Error fetching APK Info for [com.google.android.apps.pixel.relationships].
+12-14 13:04:11.196  1704  2309 W AiAiBesties: android.content.pm.PackageManager$NameNotFoundException: com.google.android.apps.pixel.relationships
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:293)
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:253)
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:247)
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at jls.a(PG:36)
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at web.a(PG:98)
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at wei.p(PG:80)
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at wei.e(PG:7)
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at wdh.run(PG:5)
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at adyv.a(PG:3)
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at adxy.run(PG:19)
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at adyw.run(PG:5)
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:323)
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at mtj.run(PG:221)
+12-14 13:04:11.196  1704  2309 W AiAiBesties: 	at java.lang.Thread.run(Thread.java:1572)
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.googlequicksearchbox is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.search.assistant.verticals.ambient.standalone is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.gms is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.deskclock is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.wellbeing is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.messaging is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.maps is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.dialer is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.recorder is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin.dev is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin.canary is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.whatsapp is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested package jp.naver.line.android is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested package org.thoughtcrime.securesms is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.miphone.aiai.autofill.testapps.autofillapp is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.miphone.aiai.translate.testapps.chatapp is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.gm/com.google.android.gm.ConversationListActivityGmail is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.gm/com.google.android.gm.ComposeActivityGmail is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.android.chrome/com.google.android.apps.chrome.Main is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity is in the allowlist
+12-14 13:04:11.196  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.youtube/com.google.android.apps.youtube.app.watchwhile.WatchWhileActivity is in the allowlist
+12-14 13:04:11.196  1581  2016 I Auth.Api.Credentials: [ListAccountsWithUsernameOperation] Operation started. [CONTEXT service_id=399 ]
+12-14 13:04:11.199  1581  2016 I Auth.Api.Credentials: [ListAccountsWithUsernameOperation] Operation succeeded with result: []. [CONTEXT service_id=399 ]
+12-14 13:04:11.203  1704  2309 W AiAiBesties: providePipelineSetup: Error fetching APK Info for [com.google.android.apps.pixel.relationships].
+12-14 13:04:11.203  1704  2309 W AiAiBesties: android.content.pm.PackageManager$NameNotFoundException: com.google.android.apps.pixel.relationships
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:293)
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:253)
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:247)
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at jls.a(PG:36)
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at web.a(PG:98)
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at wei.p(PG:80)
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at wei.e(PG:7)
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at wdh.run(PG:5)
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at adyv.a(PG:3)
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at adxy.run(PG:19)
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at adyw.run(PG:5)
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:323)
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at mtj.run(PG:221)
+12-14 13:04:11.203  1704  2309 W AiAiBesties: 	at java.lang.Thread.run(Thread.java:1572)
+12-14 13:04:11.204  1237  5407 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:5 exec_start_elapsed_seconds: 280 [CONTEXT service_id=218 ]
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.googlequicksearchbox is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.search.assistant.verticals.ambient.standalone is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.gms is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.deskclock is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.wellbeing is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.messaging is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.maps is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.dialer is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.recorder is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin.dev is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin.canary is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.whatsapp is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested package jp.naver.line.android is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested package org.thoughtcrime.securesms is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.miphone.aiai.autofill.testapps.autofillapp is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.miphone.aiai.translate.testapps.chatapp is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.gm/com.google.android.gm.ConversationListActivityGmail is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.gm/com.google.android.gm.ComposeActivityGmail is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.android.chrome/com.google.android.apps.chrome.Main is in the allowlist
+12-14 13:04:11.204  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity is in the allowlist
+12-14 13:04:11.205  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.youtube/com.google.android.apps.youtube.app.watchwhile.WatchWhileActivity is in the allowlist
+12-14 13:04:11.205  1704  2309 W AiAiBesties: providePipelineSetup: Error fetching APK Info for [com.google.android.apps.pixel.relationships].
+12-14 13:04:11.205  1704  2309 W AiAiBesties: android.content.pm.PackageManager$NameNotFoundException: com.google.android.apps.pixel.relationships
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:293)
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:253)
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:247)
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at jls.a(PG:36)
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at web.a(PG:98)
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at wei.p(PG:80)
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at wei.e(PG:7)
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at wdh.run(PG:5)
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at adyv.a(PG:3)
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at adxy.run(PG:19)
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at adyw.run(PG:5)
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:520)
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:323)
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at mtj.run(PG:221)
+12-14 13:04:11.205  1704  2309 W AiAiBesties: 	at java.lang.Thread.run(Thread.java:1572)
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.googlequicksearchbox is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.search.assistant.verticals.ambient.standalone is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.gms is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.deskclock is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.wellbeing is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.messaging is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.maps is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.dialer is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.recorder is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin.dev is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.inputmethod.latin.canary is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.whatsapp is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested package jp.naver.line.android is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested package org.thoughtcrime.securesms is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.miphone.aiai.autofill.testapps.autofillapp is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested package com.google.android.apps.miphone.aiai.translate.testapps.chatapp is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.gm/com.google.android.gm.ConversationListActivityGmail is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.gm/com.google.android.gm.ComposeActivityGmail is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.android.chrome/com.google.android.apps.chrome.Main is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity is in the allowlist
+12-14 13:04:11.206  1704  2309 I AiAiVC  : Centralized allowlist: requested component com.google.android.youtube/com.google.android.apps.youtube.app.watchwhile.WatchWhileActivity is in the allowlist
+12-14 13:04:11.212  1237  5582 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.api.credentials.fido.autoenroll.CryptauthKeyAutoEnrollmentService finished executing. cause:5 result: 1 elapsed_millis: 27 uptime_millis: 27 exec_start_elapsed_seconds: 280 [CONTEXT service_id=218 ]
+12-14 13:04:11.215  1581  1581 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.api.credentials.fido.autoenroll.CryptauthKeyAutoEnrollmentService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-14 13:04:11.222  1237  5829 I TapAndPay: Sending QUICK_ACCESS_WALLET_STATE_CHANGED broadcast to wallet app. [CONTEXT service_id=79 ]
+12-14 13:04:11.247  1237  5582 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:5 result: 1 elapsed_millis: 39 uptime_millis: 39 exec_start_elapsed_seconds: 280 [CONTEXT service_id=218 ]
+12-14 13:04:11.263   499   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 13:04:11.266  1237  5582 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService started execution. cause:5 exec_start_elapsed_seconds: 280 [CONTEXT service_id=218 ]
+12-14 13:04:11.272   907   915 I ndroid.systemui: Background concurrent mark compact GC freed 2700KB AllocSpace bytes, 4(304KB) LOS objects, 47% free, 26MB/50MB, paused 173us,642us total 122.361ms
+12-14 13:04:11.363   499   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 13:04:11.368  3183  5393 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-14 13:04:11.368  3183  5393 W libc    : Access denied finding property "service.adb.tls.port"
+12-14 13:04:11.368   645   660 D FileUtils: Rounded bytes from 4104716288 to 8000000000
+12-14 13:04:11.371   435  5838 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10220 0}
+12-14 13:04:11.384  1237  1237 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-14 13:04:11.393  1237  3001 W GmsUrlRequestImpl: [https://android.googleapis.com/auth/devicekey] Content-Type header is overwritten.
+12-14 13:04:11.405   435  5839 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10220 0}
+12-14 13:04:11.411   435  5840 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-14 13:04:11.411   435  5841 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-14 13:04:11.427   435  5840 I resolv  : res_nsend: used send_dg 264 terrno: 0
+12-14 13:04:11.430   435  5841 I resolv  : res_nsend: used send_dg 168 terrno: 0
+12-14 13:04:11.433   435  5840 I resolv  : doQuery: rcode=0, ancount=8, return value=264
+12-14 13:04:11.439   435  5841 I resolv  : doQuery: rcode=0, ancount=8, return value=168
+12-14 13:04:11.464   499   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 13:04:11.528   645   693 I incfs-dataloaderconnector: Reported status back to IncrementalService. DataLoaderId=397, status=0
+12-14 13:04:11.537  1033  1033 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 13:04:11.544  1033  1033 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 13:04:11.564   499   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 13:04:11.596  1237  3001 W GLSUser : [AppCertManager] Exception while requesting key: 
+12-14 13:04:11.596  1237  3001 W GLSUser : java.util.concurrent.ExecutionException: cwpv: Parsing Exception
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at hggp.j(:com.google.android.gms@261136035@26.11.36 (260400-892401869):21)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at hggy.u(:com.google.android.gms@261136035@26.11.36 (260400-892401869):71)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at amcd.b(:com.google.android.gms@261136035@26.11.36 (260400-892401869):439)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at amcb.b(:com.google.android.gms@261136035@26.11.36 (260400-892401869):29)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at ambw.a(:com.google.android.gms@261136035@26.11.36 (260400-892401869):1)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at ambz.a(:com.google.android.gms@261136035@26.11.36 (260400-892401869):58)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at ahaj.call(:com.google.android.gms@261136035@26.11.36 (260400-892401869):56)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at bikd.c(:com.google.android.gms@261136035@26.11.36 (260400-892401869):50)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at bikd.run(:com.google.android.gms@261136035@26.11.36 (260400-892401869):73)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1100)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at bipu.run(:com.google.android.gms@261136035@26.11.36 (260400-892401869):8)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at java.lang.Thread.run(Thread.java:1572)
+12-14 13:04:11.596  1237  3001 W GLSUser : Caused by: cwpv: Parsing Exception
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at cwra.a(:com.google.android.gms@261136035@26.11.36 (260400-892401869):15)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at hgjh.run(:com.google.android.gms@261136035@26.11.36 (260400-892401869):47)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at bikd.c(:com.google.android.gms@261136035@26.11.36 (260400-892401869):50)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at bikd.run(:com.google.android.gms@261136035@26.11.36 (260400-892401869):92)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	... 4 more
+12-14 13:04:11.596  1237  3001 W GLSUser : Caused by: iqep: Protocol message end-group tag did not match expected tag.
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at iqgq.a(:com.google.android.gms@261136035@26.11.36 (260400-892401869):62)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at iqfn.l(:com.google.android.gms@261136035@26.11.36 (260400-892401869):60)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at iqdo.s(:com.google.android.gms@261136035@26.11.36 (260400-892401869):19)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at iqbi.f(:com.google.android.gms@261136035@26.11.36 (260400-892401869):5)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at iqbi.c(:com.google.android.gms@261136035@26.11.36 (260400-892401869):1)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at iqbi.o(:com.google.android.gms@261136035@26.11.36 (260400-892401869):1)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at cwqz.a(:com.google.android.gms@261136035@26.11.36 (260400-892401869):15)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at cwre.call(:com.google.android.gms@261136035@26.11.36 (260400-892401869):8)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at bikd.c(:com.google.android.gms@261136035@26.11.36 (260400-892401869):50)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	at bikd.run(:com.google.android.gms@261136035@26.11.36 (260400-892401869):73)
+12-14 13:04:11.596  1237  3001 W GLSUser : 	... 4 more
+12-14 13:04:11.612  1237  5829 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService finished executing. cause:5 result: 3 elapsed_millis: 358 uptime_millis: 358 exec_start_elapsed_seconds: 280 [CONTEXT service_id=218 ]
+12-14 13:04:11.635  1033  1098 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=151 windowingMode=1 user=0 lastActiveTime=268945] null, [id=153 windowingMode=1 user=0 lastActiveTime=280197] null, [id=150 windowingMode=1 user=0 lastActiveTime=280698] null]
+12-14 13:04:11.692  1033  1033 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 13:04:11.693   499   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 13:04:11.693   499   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 13:04:11.772   907   907 D VRI[PackageUpdateActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-14 13:04:11.793   499   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 13:04:11.802   907   907 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-14 13:04:11.803   907   907 D ViewRootImpl: Skipping stats log for color mode
+12-14 13:04:11.803   499   499 E BpTransactionCompletedListener: Failed to transact (-32)
+12-14 13:04:11.807  1033  1033 D RecentsView: onTaskRemoved: 152, not handling task stack changes
+12-14 13:04:11.807  1033  1033 D RecentsView: onTaskRemoved: 152, not handling task stack changes
+12-14 13:04:11.825  1033  1033 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-14 13:04:11.894   499   604 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-14 13:04:13.081   645   800 D WifiClientModeImpl[4106:wlan0]: updateLinkLayerStatsRssiSpeedFrequencyCapabilities rssi=-50 TxLinkspeed=48 freq=2437 RxLinkSpeed=2
+12-14 13:04:13.081   645   800 D WifiClientModeImpl[4106:wlan0]: reported txKbps 12000 rxKbps 30000
+12-14 13:04:13.081   645   800 D WifiDataStall: tx tput in kbps: 37000
+12-14 13:04:13.081   645   800 D WifiDataStall: rx tput in kbps: 37000
+12-14 13:04:13.082   645   800 V WifiConfigManager: Updating scan detail cache freq=2437 BSSID=02:15:b2:00:00:01 RSSI=-50 for "AndroidWifi"NONE
+12-14 13:04:13.082   645   800 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 13:04:13.082   645   800 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 13:04:13.082   645   800 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 13:04:13.082   645   800 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 13:04:13.088   645   800 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 13:04:13.089   645   800 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 13:04:13.089   645   800 D WifiThroughputPredictor:  utilization (LLS) 80 isBluetoothConnected: false final utilization: 80
+12-14 13:04:13.089   645   800 D WifiThroughputPredictor:  BW: 0 RSSI: -50 Nss: 1 Mode: 1 symDur: 4000 snrDb 30 bitPerTone: 4500 rate: 54 throughput: 37
+12-14 13:04:13.091   645   800 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-14 13:04:13.091   645   800 D WifiScoreCard: BSSID update SIGNAL_POLL ID: 1750076570 SSID: "AndroidWifi", BSSID: 02:15:b2:00:00:01, MAC: 02:15:b6:00:00:00, IP: /10.0.2.17, Security type: 0, Supplicant state: COMPLETED, Wi-Fi standard: legacy, RSSI: -50, Link speed: 48Mbps, Tx Link speed: 48Mbps, Max Supported Tx Link speed: 54Mbps, Calculated Tx : 0Mbps, Rx Link speed: 2Mbps, Max Supported Rx Link speed: 54Mbps, Calculated Rx : 0Mbps, Frequency: 2437MHz, Net ID: 0, Metered hint: false, score: 100, isUsable: true, CarrierMerged: false, SubscriptionId: -1, IsPrimary: 1, Trusted: true, Restricted: false, Ephemeral: false, OEM paid: false, OEM private: false, OSU AP: false, FQDN: <none>, Provider friendly name: <none>, Requesting package name: <none>"AndroidWifi"openMLO Information: , Is TID-To-Link negotiation supported by the AP: false, AP MLD Address: <none>, AP MLO Link Id: <none>, AP MLO Affiliated links: <none>, Vendor Data: <none>
+12-14 13:04:13.091   645   800 D WifiScoreCard: txRate: 5 txSpeed: 48
+12-14 13:04:13.091   645   800 D WifiScoreCard: network update SIGNAL_POLL "AndroidWifi" ID: 217332982 RSSI -50 txSpeed 48
+12-14 13:04:13.091   645   800 D WifiClientModeImpl[4106:wlan0]:  ClientModeImpl$L2ConnectedState screen=on 1 0 "AndroidWifi" 02:15:b2:00:00:01 rssi=-50 f=2437 sc=100 link=48 tx=4.2, 0.0, 0.0 rx=4.2 bcn=0 [on:0 tx:0 rx:0 period:3015] from screen [on:0 period:1975123363] score=100
+12-14 13:04:13.092   645  1906 I WifiService: getWifiEnabledState uid=10199 state=3
+12-14 13:04:13.092   645   806 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 13:04:13.092   645   806 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 13:04:13.092   645   806 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-14 13:04:13.094   645  1766 I WifiService: getConnectionInfo uid=10220
+12-14 13:04:13.094   645  1766 V WifiService: Clearing REDACT_FOR_LOCAL_MAC_ADDRESS for com.google.android.gms(uid=10220)
+12-14 13:04:13.095   645  1766 V WifiPermissionsUtil: checkCallersLocationPermission(com.google.android.gms): ok because uid 10220 has app-op android:fine_location
+12-14 13:04:13.095   645  1766 V WifiService: Clearing REDACT_FOR_ACCESS_FINE_LOCATION for com.google.android.gms(uid=10220)
+12-14 13:04:13.095  1237  1656 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+12-14 13:04:13.095  1237  1656 W libbinder.Binder: Large reply transaction of 1056768 bytes, interface descriptor , function: UNKNOWN_FUNCTION_NAME, code: 1, flags: 17
+12-14 13:04:14.939   645   806 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 13:04:14.939   645   806 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 13:04:14.939   645   806 D InetDiagMessage: Destroyed live tcp sockets for uids={10124} in 1ms
+12-14 13:04:14.991   645   806 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 13:04:14.991   645   806 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 13:04:14.991   645   806 D InetDiagMessage: Destroyed live tcp sockets for uids={10173} in 0ms
+12-14 13:04:15.012   645   806 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 13:04:15.013   645   806 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 13:04:15.013   645   806 D InetDiagMessage: Destroyed live tcp sockets for uids={10219} in 0ms
+12-14 13:04:15.021   645   806 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 13:04:15.021   645   806 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 13:04:15.022   645   806 D InetDiagMessage: Destroyed live tcp sockets for uids={10112} in 0ms
+12-14 13:04:15.151   645   806 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-14 13:04:15.151   645   806 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-14 13:04:15.151   645   806 D InetDiagMessage: Destroyed live tcp sockets for uids={10120} in 1ms
+12-14 13:04:15.993   501   501 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color,raw:pidof dev.devdrop.proof.update'
+12-14 13:04:16.020   501   501 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color:export ANDROID_LOG_TAGS=''; exec logcat '-d' '-b' 'main' '-b' 'crash' '-v' 'threadtime''

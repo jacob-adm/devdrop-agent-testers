@@ -1,0 +1,10 @@
+{
+  "score": 2,
+  "reproduced": "no",
+  "evidence": ["03", "10", "13"],
+  "note": "Opened the app from the dock, after Back, after a cold start and from the app drawer: no crash, empty crash log. The earlier versionCode 1 install and first open were not verified.",
+  "issues": [
+    {"title": "Main screen looks empty: \"update 2.0\" text is invisible in dark theme", "severity": "major", "screen": "Main", "screens": ["03", "05", "10", "13"]},
+    {"title": "App is shown as \"update-new\" with the default Android icon", "severity": "cosmetic", "screen": "Launcher and title bar", "screens": ["01", "03"]}
+  ]
+}

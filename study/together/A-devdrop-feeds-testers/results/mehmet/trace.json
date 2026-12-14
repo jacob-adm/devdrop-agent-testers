@@ -1,0 +1,92 @@
+{
+  "schema": "ecr.trace/0",
+  "id": "mehmet-20261214T184819",
+  "adapter": {
+    "id": "mobile-maestro"
+  },
+  "persona": {
+    "id": "mehmet",
+    "profile": "Engineer, 33, reads Turkish, types names with İ, ş and ğ, tries odd input.",
+    "goal": "Fill every text field with Turkish characters, emoji and very long text.",
+    "locale": "tr-TR",
+    "context": {
+      "platform": "android",
+      "device": "Pixel 8, Android 15",
+      "fontScale": 1.0,
+      "theme": "dark"
+    }
+  },
+  "params": [],
+  "invariants": [],
+  "steps": [
+    {
+      "id": "s1",
+      "action": {
+        "kind": "launchApp",
+        "appId": "dev.devdrop.proof.update",
+        "clearState": true
+      },
+      "checkpoints": []
+    },
+    {
+      "id": "s2",
+      "action": {
+        "kind": "swipe",
+        "direction": "UP",
+        "from": "50%,71%",
+        "to": "50%,21%"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "01",
+        "from": [
+          540,
+          1700
+        ],
+        "to": [
+          540,
+          500
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "update-new"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "02",
+        "point": [
+          169,
+          2203
+        ],
+        "bounds": [
+          46,
+          2040,
+          293,
+          2366
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    }
+  ],
+  "evidence": {
+    "lastScreen": "04"
+  },
+  "provenance": {
+    "exploredAt": "2026-12-14T18:48:19Z",
+    "agent": "mobile-agent-testers",
+    "model": "claude-sonnet-5-5"
+  }
+}

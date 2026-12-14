@@ -1,0 +1,11 @@
+{
+  "score": 1,
+  "issues": [
+    {
+      "title": "App crashes at launch: RuntimeException \"crash at launch\" in Main.onCreate (Main.java:6)",
+      "severity": "blocker",
+      "screen": "Launch",
+      "screens": ["02", "03"]
+    }
+  ]
+}

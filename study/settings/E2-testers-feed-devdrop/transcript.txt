@@ -1,0 +1,22 @@
+$ adb shell pm list packages -3 | tr -d '\r' | grep -c .   # apps on the emulator
+0
+
+$ PERSONA=mehmet ... BRIEF=AGENT_BRIEF.md bash scripts/android/run_agent.sh   # mobile-agent-testers, app.apk = settings-old.apk
+Performing Streamed Install
+Success
+Night mode: yes
+mehmet: finished (46 turns, $0.37)
+trace: 70 steps, 5 typed texts kept apart, 5 commands left out (keycombination, am force-stop)
+trace: 10 taps: 6 by name, 0 by id, 4 by position, 1 at a place inside the element
+Agent finished (exit 0),       62 files
+[exit 0]
+
+$ adb shell cat /data/data/dev.devdrop.proof.settings/shared_prefs/settings.xml   # what the app saved
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="refresh"></string>
+</map>
+[exit 0]
+
+$ devdrop install apks/settings-new.apk --to android --launch --logs settings/E2-testers-feed-devdrop/devdrop-logs --json > settings/E2-testers-feed-devdrop/devdrop.json
+[exit 0]

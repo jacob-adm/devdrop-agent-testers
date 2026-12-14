@@ -1,0 +1,232 @@
+{
+  "schema": "ecr.trace/0",
+  "id": "mehmet-20261214T184155",
+  "adapter": {
+    "id": "mobile-maestro"
+  },
+  "persona": {
+    "id": "mehmet",
+    "profile": "Engineer, 33, reads Turkish, types names with İ, ş and ğ, tries odd input.",
+    "goal": "Fill every text field with Turkish characters, emoji and very long text.",
+    "locale": "tr-TR",
+    "context": {
+      "platform": "android",
+      "device": "Pixel 8, Android 15",
+      "fontScale": 1.0,
+      "theme": "dark"
+    }
+  },
+  "params": [],
+  "invariants": [],
+  "steps": [
+    {
+      "id": "s1",
+      "action": {
+        "kind": "launchApp",
+        "appId": "dev.devdrop.proof.settings",
+        "clearState": true
+      },
+      "checkpoints": []
+    },
+    {
+      "id": "s2",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "settings-new"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "01",
+        "point": [
+          910,
+          1970
+        ],
+        "bounds": [
+          824,
+          1873,
+          997,
+          2068
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s3",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "Settings 2.0  Refreshing every 60 minutes"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "03",
+        "point": [
+          240,
+          370
+        ],
+        "bounds": [
+          0,
+          279,
+          1080,
+          2337
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s4",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "Settings 2.0  Refreshing every 60 minutes"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "04",
+        "point": [
+          440,
+          515
+        ],
+        "bounds": [
+          0,
+          279,
+          1080,
+          2337
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "action": {
+        "kind": "swipe",
+        "direction": "UP",
+        "from": "50%,75%",
+        "to": "50%,25%"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "05",
+        "from": [
+          540,
+          1800
+        ],
+        "to": [
+          540,
+          600
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s6",
+      "action": {
+        "kind": "longPressOn",
+        "target": {
+          "text": "Settings 2.0  Refreshing every 60 minutes"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "06",
+        "point": [
+          540,
+          1300
+        ],
+        "bounds": [
+          0,
+          279,
+          1080,
+          2337
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s7",
+      "action": {
+        "kind": "pressKey",
+        "key": "Back"
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "07"
+      }
+    },
+    {
+      "id": "s8",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "text": "settings-new"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "08",
+        "point": [
+          910,
+          1970
+        ],
+        "bounds": [
+          824,
+          1873,
+          997,
+          2068
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    },
+    {
+      "id": "s9",
+      "action": {
+        "kind": "tapOn",
+        "target": {
+          "point": "50%,50%"
+        }
+      },
+      "checkpoints": [],
+      "evidence": {
+        "screen": "11",
+        "point": [
+          540,
+          1200
+        ],
+        "size": [
+          1080,
+          2400
+        ]
+      }
+    }
+  ],
+  "evidence": {
+    "lastScreen": "12"
+  },
+  "provenance": {
+    "exploredAt": "2026-12-14T18:41:55Z",
+    "agent": "mobile-agent-testers",
+    "model": "claude-sonnet-5-5"
+  }
+}
