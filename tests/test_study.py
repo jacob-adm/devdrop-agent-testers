@@ -108,7 +108,7 @@ class EveryRunIsListed(unittest.TestCase):
 class FeedHandsOverOnlyFailures(unittest.TestCase):
     def feed(self, record, *extra):
         out = Path(tempfile.mkdtemp()) / "bug_report.md"
-        run = subprocess.run([sys.executable, "-I", "feed.py", record, str(out), *extra],
+        run = subprocess.run([sys.executable, "-I", "-X", "utf8", "feed.py", record, str(out), *extra],
                              cwd=STUDY, capture_output=True, text=True)
         return run, out
 
