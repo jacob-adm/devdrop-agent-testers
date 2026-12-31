@@ -18,7 +18,7 @@ Changes reach `main` only through pull requests.
 
 1. Fork the repository and create a branch.
 2. Make the change, then run `python3 -m unittest discover -s tests`.
-3. Open a pull request against `main`. CI runs the tests on Linux and macOS with Python 3.9 and
+3. Open a pull request against `main`. CI runs the tests on Linux, macOS and Windows with Python 3.9 and
    3.13. Pull requests are merged with a merge commit.
 
 The output of a run is published as it was written, apart from the path shortening described in
